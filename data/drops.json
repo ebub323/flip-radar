@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-11-28T13:00:00Z",
-  "summary": "Best flips: the Xbox Series X25 restock watch ($899.99 → ~$1,450, low confidence; resellers quote $1,500–1,800), Air Jordan 4 \"BIN 23\" (Dec 26, $355 → ~$550) and the Travis Scott × GTA 6 AF1 (released Nov 19–21, $130 → ~$260 as StockX asks slide to ~$240–250). The AJ4 Bred (Nov 27) is already slipping toward retail (StockX last sale ~$206), so it is no longer a cop. The Zelda Switch 2 saw three quick Amazon waves on Black Friday, and Nintendo points to a January 2027 restock; Pokémon 30th Celebration Binder and ex Tins land Dec 4.",
+  "lastRun": "2026-11-29T13:00:00Z",
+  "summary": "Best flips: the Xbox Series X25 restock watch ($899.99 → ~$1,450, low confidence), Air Jordan 4 \"BIN 23\" (Dec 26, $355 → ~$550) and the Pokémon 30th Celebration UPC restock watch ($179.99 → ~$300, TCGplayer market drifting down). The Corteiz × Nike Shox R419 \"Game Royal\" may drop Nov 30 per one UK listing ($190 → ~$280, not a cop at that price), and the Gran Turismo DualSense (Dec 10) is reportedly sold out at most European retailers before launch.",
   "drops": [
     {
       "brand": "Jordan",
@@ -53,7 +53,7 @@
       "name": "Air Jordan 11 \"Space Jam\" (2026)",
       "notes": "Dec 12 per Nice Kicks and Droplist (WWD says Dec 13), $235 on SNKRS and select retailers; huge holiday run, so a modest flip at best.",
       "releaseDate": "2026-12-12",
-      "resaleNote": "StockX shows a pre-release ask near $599 and a thin $800 last sale; the estimate assumes a big holiday GR run pulls it well below that, as with past Christmas AJ11s.",
+      "resaleNote": "StockX shows a pre-release ask of ~$599 (one $800 sale) but there is no sales history; Jordan 11 holiday retros are huge runs, so the estimate is kept near $300.",
       "retail": 235,
       "sku": "CT8012-900",
       "sources": [
@@ -88,9 +88,13 @@
         {
           "label": "Droplist",
           "url": "https://www.drop-list.com/sneakers/ct8012-900/"
+        },
+        {
+          "label": "StockX – AJ11 Space Jam 2026",
+          "url": "https://stockx.com/air-jordan-11-retro-space-jam-2026"
         }
       ],
-      "updated": "2026-11-28T13:00:00Z",
+      "updated": "2026-11-29T13:00:00Z",
       "where": "Nike SNKRS, DICK'S, Foot Locker",
       "id": "aj11-space-jam-2026",
       "buyLinks": [
@@ -540,7 +544,7 @@
       "name": "Air Force 1 Low \"GTA 6\" Pack",
       "notes": "Released Nov 19-21 via SNKRS and Cactus Jack; the GR pairs are now an aftermarket/restock play only. The Multi-Color pair (~10 StockX sales, $2.5k avg) is effectively not buyable at retail.",
       "releaseDate": "2026-11-19",
-      "resaleNote": "StockX lowest asks around $238–252 for Black and White Fire Pink with recent last sales of $378–479; asks keep sliding, so ~$260 median after fees is the realistic figure.",
+      "resaleNote": "StockX lowest asks still ~$238–252 for Black and White Fire Pink on Nov 29 (last sales $378–479 earlier); ~$260 median after the slide is the realistic figure.",
       "retail": 130,
       "sources": [
         {
@@ -580,7 +584,7 @@
           "url": "https://resellcalendar.com/news/news/travis-scott-gta-6-sneaker-air-force-1-drop-details/"
         }
       ],
-      "updated": "2026-11-28T13:00:00Z",
+      "updated": "2026-11-29T13:00:00Z",
       "where": "Nike SNKRS, Cactus Jack",
       "id": "ts-gta6-af1",
       "buyLinks": [
@@ -1119,7 +1123,7 @@
         }
       ],
       "firstSeen": "2026-11-19",
-      "updated": "2026-11-27T13:02:45Z"
+      "updated": "2026-11-29T13:00:00Z"
     },
     {
       "id": "pokemon-30th-celebration-binder",
@@ -1285,7 +1289,7 @@
           "url": "https://www.playstation.com/en-gb/accessories/dualsense-wireless-controller/buy-now/product/gran-turismo-limited-edition/"
         }
       ],
-      "notes": "Releases Dec 10 at $84.99 in limited quantities; no sell-out reports found yet. Only worth it if pre-orders sell out — otherwise skip.",
+      "notes": "Releases Dec 10 at $84.99 in limited quantities; no sell-out reports found yet. Only worth it if pre-orders sell out — otherwise skip. Nov 27: pre-orders reported gone at Amazon, MediaMarkt and others in Germany; Sony's own store still had stock.",
       "resaleNote": "No resale data yet; based on the GTA 6 DualSense comp ($130–$150 on eBay) discounted for much lower hype.",
       "sources": [
         {
@@ -1299,10 +1303,14 @@
         {
           "label": "Resell Calendar – GTA 6 DualSense comp",
           "url": "https://resellcalendar.com/news/news/gta-6-controller-playstation-dualsense-reseller-sold-out/"
+        },
+        {
+          "label": "News Minimalist",
+          "url": "https://www.newsminimalist.com/articles/gran-turismo-ps5-controller-nearly-sold-out-before-december-release-c7086ad1"
         }
       ],
       "firstSeen": "2026-11-23",
-      "updated": "2026-11-23T13:01:36Z"
+      "updated": "2026-11-29T13:00:00Z"
     },
     {
       "id": "xbox-series-x25",
@@ -1608,6 +1616,50 @@
       ],
       "firstSeen": "2026-11-27",
       "updated": "2026-11-28T13:00:00Z"
+    },
+    {
+      "id": "corteiz-shox-r419-game-royal",
+      "name": "Shox R419 \"Game Royal\"",
+      "brand": "Nike",
+      "collab": "Corteiz",
+      "sku": "IQ9951-400",
+      "category": "Sneakers",
+      "releaseDate": "2026-11-30",
+      "retail": 190,
+      "estResale": 280,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 4,
+      "method": "SNKRS",
+      "where": "Corteiz site first, then Nike SNKRS and select retailers",
+      "buyLinks": [
+        {
+          "label": "Nike SNKRS",
+          "url": "https://www.nike.com/launch"
+        },
+        {
+          "label": "Corteiz",
+          "url": "https://www.crtz.xyz"
+        }
+      ],
+      "notes": "Only a UK retailer listing (The Sole Supplier) gives a Nov 30 date; most outlets just say Holiday 2026, and price is reported as $180–190. Quick flip if it drops.",
+      "resaleNote": "Set a little above the Metallic Silver estimate since the blue pair is the louder colorway; no reliable aftermarket sales yet.",
+      "sources": [
+        {
+          "label": "Sneaker News",
+          "url": "https://sneakernews.com/2026/10/27/corteiz-nike-shox-r419-game-royal-iq9951-400/"
+        },
+        {
+          "label": "The Sole Supplier",
+          "url": "https://thesolesupplier.co.uk/release-dates/nike/shox/corteiz-x-nike-shox-r419-game-royal/"
+        },
+        {
+          "label": "Sole Retriever",
+          "url": "https://www.soleretriever.com/news/articles/corteiz-nike-shox-r419-release-date-holiday-2026"
+        }
+      ],
+      "firstSeen": "2026-11-29",
+      "updated": "2026-11-29T13:00:00Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-11-29T13:00:00Z",
-  "summary": "Best flips: the Xbox Series X25 restock watch ($899.99 → ~$1,450, low confidence), Air Jordan 4 \"BIN 23\" (Dec 26, $355 → ~$550) and the Pokémon 30th Celebration UPC restock watch ($179.99 → ~$300, TCGplayer market drifting down). The Corteiz × Nike Shox R419 \"Game Royal\" may drop Nov 30 per one UK listing ($190 → ~$280, not a cop at that price), and the Gran Turismo DualSense (Dec 10) is reportedly sold out at most European retailers before launch.",
+  "lastRun": "2026-11-30T13:00:00Z",
+  "summary": "Best flips: the Xbox Series X25 restock watch ($899.99 → ~$1,450, low confidence; Best Buy's Nov 25 restock sold out, Amazon invites still open), Air Jordan 4 \"BIN 23\" (Dec 26, $355 → ~$550) and the Pokémon 30th Celebration UPC ($179.99 → ~$300; Walmart's Cyber Monday drop ran Nov 30, TCGplayer ~$317–$356). The Corteiz × Nike Shox R419 \"Game Royal\" Nov 30 date could not be confirmed and is now an undated watch, and the AJ11 \"Space Jam\" (Dec 12) shows StockX asks of ~$328–$400 but is not a cop at $235 retail.",
   "drops": [
     {
       "brand": "Jordan",
@@ -24,9 +24,13 @@
         {
           "label": "WWD: December 2026 Air Jordan calendar",
           "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-release-date-calendar-december-2026-1239460421/"
+        },
+        {
+          "label": "Nice Kicks",
+          "url": "https://www.nicekicks.com/air-jordan-release-dates/"
         }
       ],
-      "updated": "2026-11-28T13:00:00Z",
+      "updated": "2026-11-30T13:00:00Z",
       "where": "Nike SNKRS, retailers",
       "id": "aj10-sacramento",
       "buyLinks": [
@@ -53,7 +57,7 @@
       "name": "Air Jordan 11 \"Space Jam\" (2026)",
       "notes": "Dec 12 per Nice Kicks and Droplist (WWD says Dec 13), $235 on SNKRS and select retailers; huge holiday run, so a modest flip at best.",
       "releaseDate": "2026-12-12",
-      "resaleNote": "StockX shows a pre-release ask of ~$599 (one $800 sale) but there is no sales history; Jordan 11 holiday retros are huge runs, so the estimate is kept near $300.",
+      "resaleNote": "StockX pre-release asks run ~$328–$400 by size (no completed sales yet); estimate discounted to ~$300 for a large holiday run.",
       "retail": 235,
       "sku": "CT8012-900",
       "sources": [
@@ -94,7 +98,7 @@
           "url": "https://stockx.com/air-jordan-11-retro-space-jam-2026"
         }
       ],
-      "updated": "2026-11-29T13:00:00Z",
+      "updated": "2026-11-30T13:00:00Z",
       "where": "Nike SNKRS, DICK'S, Foot Locker",
       "id": "aj11-space-jam-2026",
       "buyLinks": [
@@ -412,7 +416,7 @@
           "url": "https://www.sneakerfiles.com/release-dates/"
         }
       ],
-      "updated": "2026-11-28T13:00:00Z",
+      "updated": "2026-11-30T13:00:00Z",
       "where": "Nike, Foot Locker",
       "id": "lebron24-chosen1",
       "buyLinks": [
@@ -807,6 +811,10 @@
         {
           "label": "Brickreport retiring Dec 2026",
           "url": "https://www.brickreport.io/blog/lego-sets-retiring-december-2026"
+        },
+        {
+          "label": "Brick Fanatics retiring list",
+          "url": "https://www.brickfanatics.com/every-lego-set-due-retired-in-2026-october-update"
         }
       ],
       "buyLinks": [
@@ -816,7 +824,7 @@
         }
       ],
       "firstSeen": "2026-11-18",
-      "updated": "2026-11-28T13:00:00Z"
+      "updated": "2026-11-30T13:00:00Z"
     },
     {
       "id": "lego-10341-artemis-sls",
@@ -1090,8 +1098,8 @@
           "url": "https://www.target.com"
         }
       ],
-      "notes": "Released Nov 6 at $179.99 per version; restock watch. Target and Best Buy show sold out online; Amazon has run ~6-minute restock waves (mostly 6-9pm local) in mid-November. Sell fast, prices are drifting down.",
-      "resaleNote": "TCGplayer market is about $299-309 (Day) and $334-342 (Night) and trending down from ~$525 in late October (PriceCharting); estimate uses the Day price.",
+      "notes": "Walmart ran a Cyber Monday online drop (reported as a draw/queue, limit up to 5) at 12am ET Nov 30, expected at $179.99 MSRP; keep watching Target, Pokémon Center and Walmart restocks. Avoid third-party listings at $224–$400.",
+      "resaleNote": "TCGplayer market ~$317–$320 (Day) and ~$345–$356 (Night) in recent snapshots; estimate held at ~$300 since restocks keep pushing prices down.",
       "sources": [
         {
           "label": "Pokémon.com",
@@ -1120,10 +1128,18 @@
         {
           "label": "Restock Buddy",
           "url": "https://restockbuddy.app/p/pokemon-tcg-30th-celebration-ultra-premium-collection/history"
+        },
+        {
+          "label": "TCGplayer UPC Night",
+          "url": "https://www.tcgplayer.com/product/704191"
+        },
+        {
+          "label": "Resell Calendar – Walmart Cyber Monday",
+          "url": "https://resellcalendar.com/news/news/walmart-cyber-monday-pokemon-30th-anniversary-upc-price-details-msrp/"
         }
       ],
       "firstSeen": "2026-11-19",
-      "updated": "2026-11-29T13:00:00Z"
+      "updated": "2026-11-30T13:00:00Z"
     },
     {
       "id": "pokemon-30th-celebration-binder",
@@ -1336,7 +1352,7 @@
           "url": "https://www.bestbuy.com"
         }
       ],
-      "notes": "Restock watch: Best Buy ran a Drops restock on Nov 25 and Amazon is selling invite-only. Each restock softens resale a little.",
+      "notes": "Best Buy's Nov 25 Drops restock sold out; Amazon request-an-invite is still open (lottery, no guarantee). Only ~25,000 units reportedly made.",
       "resaleNote": "Reseller outlets put sealed units at ~$1,500–1,800 (25,000 numbered units); kept at $1,450 to allow for weaker sources and more restocks.",
       "sources": [
         {
@@ -1366,10 +1382,14 @@
         {
           "label": "Resell Calendar",
           "url": "https://resellcalendar.com/news/news/x25-xbox-25-anniversary-console-restock-reseller-details/"
+        },
+        {
+          "label": "The Shortcut – X25 restock",
+          "url": "https://www.theshortcut.com/p/xbox-series-x25-limited-edition-restock-amazon-invites-still-open-as-best-buy-sells-out"
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-11-28T13:00:00Z"
+      "updated": "2026-11-30T13:00:00Z"
     },
     {
       "id": "aj4-pink-thunder",
@@ -1410,10 +1430,14 @@
         {
           "label": "HotNewHipHop",
           "url": "https://www.hotnewhiphop.com/1006812-air-jordan-4-pink-thunder-sneaker-news-3"
+        },
+        {
+          "label": "Nice Kicks",
+          "url": "https://www.nicekicks.com/air-jordan-release-dates/"
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-11-28T13:00:00Z"
+      "updated": "2026-11-30T13:00:00Z"
     },
     {
       "id": "aj8-knicks-2026",
@@ -1454,10 +1478,14 @@
         {
           "label": "WWD Footwear News",
           "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-release-date-calendar-december-2026-1239460421/"
+        },
+        {
+          "label": "Nice Kicks",
+          "url": "https://www.nicekicks.com/air-jordan-release-dates/"
         }
       ],
       "firstSeen": "2026-11-25",
-      "updated": "2026-11-28T13:00:00Z"
+      "updated": "2026-11-30T13:00:00Z"
     },
     {
       "id": "jaide-aj1-low-og",
@@ -1624,7 +1652,7 @@
       "collab": "Corteiz",
       "sku": "IQ9951-400",
       "category": "Sneakers",
-      "releaseDate": "2026-11-30",
+      "releaseDate": "",
       "retail": 190,
       "estResale": 280,
       "shipping": 15,
@@ -1642,7 +1670,7 @@
           "url": "https://www.crtz.xyz"
         }
       ],
-      "notes": "Only a UK retailer listing (The Sole Supplier) gives a Nov 30 date; most outlets just say Holiday 2026, and price is reported as $180–190. Quick flip if it drops.",
+      "notes": "No outlet confirms the Nov 30 date; most say Holiday 2026 and Sneaker Files lists Corteiz Shox R419 for Dec 31. Corteiz usually opens with an in-person pop-up before the online drop — watch corteiz.com.",
       "resaleNote": "Set a little above the Metallic Silver estimate since the blue pair is the louder colorway; no reliable aftermarket sales yet.",
       "sources": [
         {
@@ -1656,10 +1684,14 @@
         {
           "label": "Sole Retriever",
           "url": "https://www.soleretriever.com/news/articles/corteiz-nike-shox-r419-release-date-holiday-2026"
+        },
+        {
+          "label": "The Last Step",
+          "url": "https://www.thelaststep.fr/en/blogs/news/corteiz-nike-shox-r419"
         }
       ],
       "firstSeen": "2026-11-29",
-      "updated": "2026-11-29T13:00:00Z"
+      "updated": "2026-11-30T13:00:00Z"
     }
   ]
 }

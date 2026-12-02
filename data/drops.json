@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-11-30T13:00:00Z",
-  "summary": "Best flips: the Xbox Series X25 restock watch ($899.99 → ~$1,450, low confidence; Best Buy's Nov 25 restock sold out, Amazon invites still open), Air Jordan 4 \"BIN 23\" (Dec 26, $355 → ~$550) and the Pokémon 30th Celebration UPC ($179.99 → ~$300; Walmart's Cyber Monday drop ran Nov 30, TCGplayer ~$317–$356). The Corteiz × Nike Shox R419 \"Game Royal\" Nov 30 date could not be confirmed and is now an undated watch, and the AJ11 \"Space Jam\" (Dec 12) shows StockX asks of ~$328–$400 but is not a cop at $235 retail.",
+  "lastRun": "2026-12-02T13:00:00Z",
+  "summary": "Best flips: the Xbox Series X25 restock watch ($899.99 → ~$1,450, low confidence; sealed units reportedly sell $1,500–$1,800), Air Jordan 4 \"BIN 23\" (Dec 26, $355 → ~$550) and the Pokémon 30th Celebration UPC ($179.99 → ~$310; TCGplayer ~$318–$345, MSRP restocks last seconds). New this run: the SoleFly x Air Jordan 5 (Dec 5, raffle, $225 → ~$300) and the Nike Air Bakin High \"Black\" (Dec 3, SNKRS LEO, $170 → ~$220), both thin margins rather than cops. The AJ11 \"Space Jam\" (Dec 12) shows inflated early StockX asks (~$599) but is still estimated near $300.",
   "drops": [
     {
       "brand": "Jordan",
@@ -57,7 +57,7 @@
       "name": "Air Jordan 11 \"Space Jam\" (2026)",
       "notes": "Dec 12 per Nice Kicks and Droplist (WWD says Dec 13), $235 on SNKRS and select retailers; huge holiday run, so a modest flip at best.",
       "releaseDate": "2026-12-12",
-      "resaleNote": "StockX pre-release asks run ~$328–$400 by size (no completed sales yet); estimate discounted to ~$300 for a large holiday run.",
+      "resaleNote": "StockX shows a pre-release buy-now of ~$599 and a last sale of $800 on thin, size-skewed data; a big family-size holiday run should settle far lower, so the estimate stays ~$300.",
       "retail": 235,
       "sku": "CT8012-900",
       "sources": [
@@ -96,9 +96,13 @@
         {
           "label": "StockX – AJ11 Space Jam 2026",
           "url": "https://stockx.com/air-jordan-11-retro-space-jam-2026"
+        },
+        {
+          "label": "StockX – AJ11 Space Jam (2026)",
+          "url": "https://stockx.com/air-jordan-11-retro-space-jam-2026"
         }
       ],
-      "updated": "2026-11-30T13:00:00Z",
+      "updated": "2026-12-02T13:00:00Z",
       "where": "Nike SNKRS, DICK'S, Foot Locker",
       "id": "aj11-space-jam-2026",
       "buyLinks": [
@@ -236,7 +240,7 @@
       "hype": 4,
       "method": "SNKRS",
       "name": "Shox R419 \"Black\"",
-      "notes": "Part of the Holiday 2026 pack (SKU IQ9951-002). Still no confirmed date as of Nov 27; outlets expect staggered Corteiz-first drops like the Silver and Game Royal, and Sole Retriever lists $180 vs $190 elsewhere.",
+      "notes": "Black Widow colorway (IQ9951-002) still has no confirmed date beyond the 'Holiday 2026' pack window; Mystique released Nov 4 and Silver Nov 15/20. Watch Corteiz's site and SNKRS.",
       "releaseDate": "",
       "resaleNote": "Black colorways usually trade a little under the louder pairs; set below the Silver estimate.",
       "retail": 190,
@@ -254,7 +258,7 @@
           "url": "https://www.soleretriever.com/news/articles/corteiz-nike-shox-r419-release-date-holiday-2026"
         }
       ],
-      "updated": "2026-11-28T13:00:00Z",
+      "updated": "2026-12-02T13:00:00Z",
       "where": "Nike SNKRS, Corteiz site",
       "id": "corteiz-shox-r419-black",
       "buyLinks": [
@@ -427,45 +431,6 @@
         {
           "label": "Foot Locker",
           "url": "https://www.footlocker.com"
-        }
-      ],
-      "shipping": 15
-    },
-    {
-      "brand": "Salomon",
-      "category": "Sneakers",
-      "collab": "MM6 Maison Margiela",
-      "confidence": "low",
-      "estResale": 340,
-      "firstSeen": "2026-11-18",
-      "hype": 3,
-      "method": "FCFS",
-      "name": "XT-BOOT MM6 / ACS Pro MM6 (FW26 Drop 2)",
-      "notes": "Second half of the 8-style FW26 pack. Dropped yesterday; check if sizes are still on Salomon.com before buying.",
-      "releaseDate": "2026-11-17",
-      "resaleNote": "MM6 x Salomon trades a small premium in core sizes; boots sell slower than low-tops.",
-      "retail": 300,
-      "sources": [
-        {
-          "label": "Hypebeast",
-          "url": "https://hypebeast.com/2026/10/mm6-maison-margiela-salomon-unveil-8-pack-fw26-collection"
-        },
-        {
-          "label": "House of Heat",
-          "url": "https://houseofheat.co/salomon/mm6-maison-margiela-salomon-fall-winter-2026"
-        }
-      ],
-      "updated": "2026-11-18T12:00:00Z",
-      "where": "Salomon.com, MM6 boutiques",
-      "id": "mm6-salomon-fw26-drop2",
-      "buyLinks": [
-        {
-          "label": "Salomon",
-          "url": "https://www.salomon.com"
-        },
-        {
-          "label": "Maison Margiela",
-          "url": "https://www.maisonmargiela.com"
         }
       ],
       "shipping": 15
@@ -734,7 +699,7 @@
         }
       ],
       "firstSeen": "2026-11-18",
-      "updated": "2026-11-28T13:00:00Z"
+      "updated": "2026-12-02T13:00:00Z"
     },
     {
       "id": "lego-city-tower",
@@ -777,7 +742,7 @@
         }
       ],
       "firstSeen": "2026-11-18",
-      "updated": "2026-11-28T13:00:00Z"
+      "updated": "2026-12-02T13:00:00Z"
     },
     {
       "id": "lego-75192-millennium-falcon",
@@ -922,7 +887,7 @@
         }
       ],
       "firstSeen": "2026-11-18",
-      "updated": "2026-11-27T13:02:45Z"
+      "updated": "2026-12-02T13:00:00Z"
     },
     {
       "id": "aj4-bred-2026",
@@ -1074,7 +1039,7 @@
       "category": "Trading cards",
       "releaseDate": "",
       "retail": 179.99,
-      "estResale": 300,
+      "estResale": 310,
       "shipping": 10,
       "confidence": "medium",
       "hype": 5,
@@ -1098,8 +1063,8 @@
           "url": "https://www.target.com"
         }
       ],
-      "notes": "Walmart ran a Cyber Monday online drop (reported as a draw/queue, limit up to 5) at 12am ET Nov 30, expected at $179.99 MSRP; keep watching Target, Pokémon Center and Walmart restocks. Avoid third-party listings at $224–$400.",
-      "resaleNote": "TCGplayer market ~$317–$320 (Day) and ~$345–$356 (Night) in recent snapshots; estimate held at ~$300 since restocks keep pushing prices down.",
+      "notes": "No Pokémon Center restock announced; Amazon's Nov 18 restock lasted seconds. Buy only at $179.99 MSRP — a quick flip while new printing is not expected until 2027 (older, weaker source).",
+      "resaleNote": "TCGplayer market is ~$318 (Day) and ~$345 (Night) as of Dec 1, with Best Buy/GameStop third-party listings at $400–$420; MSRP restocks at Amazon last only seconds.",
       "sources": [
         {
           "label": "Pokémon.com",
@@ -1136,10 +1101,18 @@
         {
           "label": "Resell Calendar – Walmart Cyber Monday",
           "url": "https://resellcalendar.com/news/news/walmart-cyber-monday-pokemon-30th-anniversary-upc-price-details-msrp/"
+        },
+        {
+          "label": "TCGplayer – 30th UPC (Day)",
+          "url": "https://www.tcgplayer.com/product/704190/pokemon-me-30th-celebration-30th-celebration-ultra-premium-collection-day"
+        },
+        {
+          "label": "Carttactic restock tracker",
+          "url": "https://carttactic.com/news-pokemon-30th-celebration-restocks/"
         }
       ],
       "firstSeen": "2026-11-19",
-      "updated": "2026-11-30T13:00:00Z"
+      "updated": "2026-12-02T13:00:00Z"
     },
     {
       "id": "pokemon-30th-celebration-binder",
@@ -1190,7 +1163,7 @@
         }
       ],
       "firstSeen": "2026-11-20",
-      "updated": "2026-11-28T13:00:00Z"
+      "updated": "2026-12-02T13:00:00Z"
     },
     {
       "id": "aj4-bin23-2026",
@@ -1238,7 +1211,7 @@
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-11-27T13:02:45Z"
+      "updated": "2026-12-02T13:00:00Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -1353,7 +1326,7 @@
         }
       ],
       "notes": "Best Buy's Nov 25 Drops restock sold out; Amazon request-an-invite is still open (lottery, no guarantee). Only ~25,000 units reportedly made.",
-      "resaleNote": "Reseller outlets put sealed units at ~$1,500–1,800 (25,000 numbered units); kept at $1,450 to allow for weaker sources and more restocks.",
+      "resaleNote": "Reseller-focused sites report sealed X25s selling ~$1,500–$1,800 (asks up to $2,500+); weak sources, so the estimate is held at a conservative $1,450.",
       "sources": [
         {
           "label": "Gizmodo",
@@ -1386,10 +1359,14 @@
         {
           "label": "The Shortcut – X25 restock",
           "url": "https://www.theshortcut.com/p/xbox-series-x25-limited-edition-restock-amazon-invites-still-open-as-best-buy-sells-out"
+        },
+        {
+          "label": "Resell Calendar – X25 resale",
+          "url": "https://resellcalendar.com/news/news/xbox-25th-anniversary-console-series-x-reseller-scalper/"
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-11-30T13:00:00Z"
+      "updated": "2026-12-02T13:00:00Z"
     },
     {
       "id": "aj4-pink-thunder",
@@ -1437,7 +1414,7 @@
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-11-30T13:00:00Z"
+      "updated": "2026-12-02T13:00:00Z"
     },
     {
       "id": "aj8-knicks-2026",
@@ -1485,7 +1462,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "updated": "2026-11-30T13:00:00Z"
+      "updated": "2026-12-02T13:00:00Z"
     },
     {
       "id": "jaide-aj1-low-og",
@@ -1643,7 +1620,7 @@
         }
       ],
       "firstSeen": "2026-11-27",
-      "updated": "2026-11-28T13:00:00Z"
+      "updated": "2026-12-02T13:00:00Z"
     },
     {
       "id": "corteiz-shox-r419-game-royal",
@@ -1692,6 +1669,90 @@
       ],
       "firstSeen": "2026-11-29",
       "updated": "2026-11-30T13:00:00Z"
+    },
+    {
+      "id": "aj5-solefly-2026",
+      "name": "SoleFly x Air Jordan 5 Retro \"Black Aurora Green\"",
+      "brand": "Jordan",
+      "collab": "SoleFly",
+      "sku": "IU0734-001",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-05",
+      "retail": 225,
+      "estResale": 300,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 3,
+      "method": "Raffle",
+      "where": "SoleFly raffle (opened Nov 27), possibly Nike SNKRS and select Jordan retailers",
+      "buyLinks": [
+        {
+          "label": "SoleFly",
+          "url": "https://solefly.com"
+        },
+        {
+          "label": "Nike SNKRS",
+          "url": "https://www.nike.com/launch"
+        }
+      ],
+      "notes": "Dec 5 date comes from Sole Retriever and House of Heat after earlier October reports; no Nike confirmation yet. Boutique collab with limited supply, but resale margin is thin at $225 retail.",
+      "resaleNote": "StockX shows a pre-release ask of ~$394 (undated snapshot); boutique Jordan 5 collabs usually settle well below early asks, so ~$300 is assumed.",
+      "sources": [
+        {
+          "label": "Sole Retriever – SoleFly AJ5 date",
+          "url": "https://www.soleretriever.com/news/articles/solefly-x-air-jordan-5-retro-release-date-december-2026"
+        },
+        {
+          "label": "House of Heat",
+          "url": "https://houseofheat.co/jordan/solefly-air-jordan-5-iu0734-001-release-date"
+        },
+        {
+          "label": "Sneaker News",
+          "url": "https://sneakernews.com/2026/11/09/solefly-air-jordan-5-black-aurora-green-anthracite-iu0734-001/"
+        }
+      ],
+      "firstSeen": "2026-12-02",
+      "updated": "2026-12-02T13:00:00Z"
+    },
+    {
+      "id": "air-bakin-high-black",
+      "name": "Nike Air Bakin High SP \"Black\"",
+      "brand": "Nike",
+      "collab": "",
+      "sku": "IQ5365-001",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-03",
+      "retail": 170,
+      "estResale": 220,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 3,
+      "method": "SNKRS",
+      "where": "Nike SNKRS (LEO launch) and select Nike retailers",
+      "buyLinks": [
+        {
+          "label": "Nike SNKRS",
+          "url": "https://www.nike.com/launch/t/air-bakin-high-sp-black"
+        }
+      ],
+      "notes": "Dec 3 on SNKRS; sources disagree on the time (10 AM ET vs 3 PM), so check the app. A Let Everyone Order launch means wide supply, so treat it as a small quick flip at best.",
+      "resaleNote": "Flight Club lowest ask ~$232 as of Dec 1 and a single StockX sale at $298; a LEO run should settle near ~$220.",
+      "sources": [
+        {
+          "label": "Nike SNKRS launch page",
+          "url": "https://www.nike.com/launch/t/air-bakin-high-sp-black"
+        },
+        {
+          "label": "Sneaker News",
+          "url": "https://sneakernews.com/2026/11/13/nike-air-bakin-black-iq5365-001/"
+        },
+        {
+          "label": "Just Drops",
+          "url": "https://justdrops.com/release/nike/10-05-nike-m-air-bakin-high-bk-wh/IQ5365-001"
+        }
+      ],
+      "firstSeen": "2026-12-02",
+      "updated": "2026-12-02T13:00:00Z"
     }
   ]
 }

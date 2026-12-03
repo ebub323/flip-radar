@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-02T13:00:00Z",
-  "summary": "Best flips: the Xbox Series X25 restock watch ($899.99 → ~$1,450, low confidence; sealed units reportedly sell $1,500–$1,800), Air Jordan 4 \"BIN 23\" (Dec 26, $355 → ~$550) and the Pokémon 30th Celebration UPC ($179.99 → ~$310; TCGplayer ~$318–$345, MSRP restocks last seconds). New this run: the SoleFly x Air Jordan 5 (Dec 5, raffle, $225 → ~$300) and the Nike Air Bakin High \"Black\" (Dec 3, SNKRS LEO, $170 → ~$220), both thin margins rather than cops. The AJ11 \"Space Jam\" (Dec 12) shows inflated early StockX asks (~$599) but is still estimated near $300.",
+  "lastRun": "2026-12-03T13:03:01Z",
+  "summary": "Best flips: the Supreme x Virgil Abloh Foundation Pan-African Box Logo hoodie (today, Dec 3, ~$168 → ~$320, FCFS at 11am ET), the Air Jordan 4 \"BIN 23\" (Dec 26, $355 → ~$550) and the Xbox Series X25 restock watch ($899.99 → ~$1,450, low confidence; no December restock confirmed yet). The Pokémon 30th Celebration UPC ($179.99 → ~$310) is still a cop if MSRP stock appears, and the 30th Celebration binder, ex tins and Unova Heavy Hitters land tomorrow (Dec 4). AJ11 \"Space Jam\" (Dec 12) pre-release asks have fallen to ~$330, so it stays a thin flip near $320.",
   "drops": [
     {
       "brand": "Jordan",
@@ -30,7 +30,7 @@
           "url": "https://www.nicekicks.com/air-jordan-release-dates/"
         }
       ],
-      "updated": "2026-11-30T13:00:00Z",
+      "updated": "2026-12-03T13:03:01Z",
       "where": "Nike SNKRS, retailers",
       "id": "aj10-sacramento",
       "buyLinks": [
@@ -50,14 +50,14 @@
       "category": "Sneakers",
       "collab": "",
       "confidence": "medium",
-      "estResale": 300,
+      "estResale": 320,
       "firstSeen": "2026-11-18",
       "hype": 4,
       "method": "SNKRS",
       "name": "Air Jordan 11 \"Space Jam\" (2026)",
-      "notes": "Dec 12 per Nice Kicks and Droplist (WWD says Dec 13), $235 on SNKRS and select retailers; huge holiday run, so a modest flip at best.",
+      "notes": "Dec 12 per Complex, Sneaker News and Nice Kicks (WWD says Dec 13), $235 on SNKRS and select retailers; huge holiday run, so a thin flip at best.",
       "releaseDate": "2026-12-12",
-      "resaleNote": "StockX shows a pre-release buy-now of ~$599 and a last sale of $800 on thin, size-skewed data; a big family-size holiday run should settle far lower, so the estimate stays ~$300.",
+      "resaleNote": "StockX now shows a lowest ask ~$328 and last sale ~$348 (earlier ~$599 asks have collapsed); a big family-size holiday run should land near $320.",
       "retail": 235,
       "sku": "CT8012-900",
       "sources": [
@@ -94,15 +94,11 @@
           "url": "https://www.drop-list.com/sneakers/ct8012-900/"
         },
         {
-          "label": "StockX – AJ11 Space Jam 2026",
-          "url": "https://stockx.com/air-jordan-11-retro-space-jam-2026"
-        },
-        {
-          "label": "StockX – AJ11 Space Jam (2026)",
-          "url": "https://stockx.com/air-jordan-11-retro-space-jam-2026"
+          "label": "Complex: December 2026 Air Jordan calendar",
+          "url": "https://www.complex.com/sneakers/a/victor-deng/air-jordan-release-dates-december-2026-space-jam-jordan-11"
         }
       ],
-      "updated": "2026-12-02T13:00:00Z",
+      "updated": "2026-12-03T13:03:01Z",
       "where": "Nike SNKRS, DICK'S, Foot Locker",
       "id": "aj11-space-jam-2026",
       "buyLinks": [
@@ -742,7 +738,7 @@
         }
       ],
       "firstSeen": "2026-11-18",
-      "updated": "2026-12-02T13:00:00Z"
+      "updated": "2026-12-03T13:03:01Z"
     },
     {
       "id": "lego-75192-millennium-falcon",
@@ -887,7 +883,7 @@
         }
       ],
       "firstSeen": "2026-11-18",
-      "updated": "2026-12-02T13:00:00Z"
+      "updated": "2026-12-03T13:03:01Z"
     },
     {
       "id": "aj4-bred-2026",
@@ -1163,7 +1159,7 @@
         }
       ],
       "firstSeen": "2026-11-20",
-      "updated": "2026-12-02T13:00:00Z"
+      "updated": "2026-12-03T13:03:01Z"
     },
     {
       "id": "aj4-bin23-2026",
@@ -1208,10 +1204,14 @@
         {
           "label": "WWD: December 2026 Air Jordan calendar",
           "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-release-date-calendar-december-2026-1239460421/"
+        },
+        {
+          "label": "Sneaker News: Jordan release dates December 2026",
+          "url": "https://sneakernews.com/2026/11/30/jordan-release-dates-december-2026/"
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-02T13:00:00Z"
+      "updated": "2026-12-03T13:03:01Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -1325,7 +1325,7 @@
           "url": "https://www.bestbuy.com"
         }
       ],
-      "notes": "Best Buy's Nov 25 Drops restock sold out; Amazon request-an-invite is still open (lottery, no guarantee). Only ~25,000 units reportedly made.",
+      "notes": "No December restock confirmed as of early December; Best Buy's Nov 25 Drops restock sold out and Amazon's request-an-invite is a lottery. Only ~25,000 units reportedly made (unofficial).",
       "resaleNote": "Reseller-focused sites report sealed X25s selling ~$1,500–$1,800 (asks up to $2,500+); weak sources, so the estimate is held at a conservative $1,450.",
       "sources": [
         {
@@ -1359,14 +1359,10 @@
         {
           "label": "The Shortcut – X25 restock",
           "url": "https://www.theshortcut.com/p/xbox-series-x25-limited-edition-restock-amazon-invites-still-open-as-best-buy-sells-out"
-        },
-        {
-          "label": "Resell Calendar – X25 resale",
-          "url": "https://resellcalendar.com/news/news/xbox-25th-anniversary-console-series-x-reseller-scalper/"
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-12-02T13:00:00Z"
+      "updated": "2026-12-03T13:03:01Z"
     },
     {
       "id": "aj4-pink-thunder",
@@ -1414,7 +1410,7 @@
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-12-02T13:00:00Z"
+      "updated": "2026-12-03T13:03:01Z"
     },
     {
       "id": "aj8-knicks-2026",
@@ -1462,7 +1458,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "updated": "2026-12-02T13:00:00Z"
+      "updated": "2026-12-03T13:03:01Z"
     },
     {
       "id": "jaide-aj1-low-og",
@@ -1620,7 +1616,7 @@
         }
       ],
       "firstSeen": "2026-11-27",
-      "updated": "2026-12-02T13:00:00Z"
+      "updated": "2026-12-03T13:03:01Z"
     },
     {
       "id": "corteiz-shox-r419-game-royal",
@@ -1712,7 +1708,7 @@
         }
       ],
       "firstSeen": "2026-12-02",
-      "updated": "2026-12-02T13:00:00Z"
+      "updated": "2026-12-03T13:03:01Z"
     },
     {
       "id": "air-bakin-high-black",
@@ -1753,6 +1749,53 @@
       ],
       "firstSeen": "2026-12-02",
       "updated": "2026-12-02T13:00:00Z"
+    },
+    {
+      "id": "supreme-virgil-abloh-pan-african-bogo-hoodie",
+      "name": "Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Hooded Sweatshirt (White)",
+      "brand": "Supreme",
+      "collab": "Virgil Abloh Foundation",
+      "category": "Apparel",
+      "releaseDate": "2026-12-03",
+      "retail": 168,
+      "estResale": 320,
+      "shipping": 15,
+      "confidence": "medium",
+      "hype": 5,
+      "method": "FCFS",
+      "where": "Supreme online and Supreme stores, Week 16 (Thu Dec 3, 11am ET; Japan Dec 5)",
+      "buyLinks": [
+        {
+          "label": "Supreme",
+          "url": "https://www.supremenewyork.com/"
+        }
+      ],
+      "notes": "Drops today (Week 16); only the white Washed Box Logo hoodie carries the red/black/green flag logo, a motif tied to Virgil Abloh and Chief Keef that was never sold before. Retail not officially confirmed ($168 is the standard Box Logo hoodie price); quick flip, sells out in seconds.",
+      "resaleNote": "Standard Box Logo hoodies resell ~$200-$420 on StockX by color; this one-off Abloh piece should sit at the top of that range, and one early resale listing asks $349.",
+      "sources": [
+        {
+          "label": "Hypebeast",
+          "url": "https://hypebeast.com/2026/12/supreme-virgil-abloh-foundation-release-rare-pan-african-box-logo-sweatshirt-info"
+        },
+        {
+          "label": "SupremeCommunity: item page",
+          "url": "https://www.supremecommunity.com/season/fall-winter2026/virgil-abloh-pan-african-flag-box-logo-sweatshirt/"
+        },
+        {
+          "label": "SupremeCommunity Week 16 droplist",
+          "url": "https://www.supremecommunity.com/season/fall-winter2026/droplist/2026-12-03/"
+        },
+        {
+          "label": "StockX: Box Logo Hoodie FW25 Black (comp)",
+          "url": "https://stockx.com/supreme-box-logo-hooded-sweatshirt-fw25-black"
+        },
+        {
+          "label": "StockX: Box Logo Hoodie FW25 White (comp)",
+          "url": "https://stockx.com/supreme-box-logo-hooded-sweatshirt-fw25-white"
+        }
+      ],
+      "firstSeen": "2026-12-03",
+      "updated": "2026-12-03T13:03:01Z"
     }
   ]
 }

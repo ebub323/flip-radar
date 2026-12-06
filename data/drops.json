@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-05T13:00:00Z",
-  "summary": "Best flips: Air Jordan 4 \"BIN 23\" (Dec 26; $355 → ~$550), Nike Kobe 6 Protro \"Coals\" (reported Dec 25, not yet confirmed by Nike; $190 → ~$320) and the Pokémon 30th Celebration UPC if MSRP stock appears ($179.99 → ~$320). AJ11 \"Space Jam\" (Dec 12) has StockX offers around $273-$339, a thin flip after fees. Nintendo restocked the Zelda 40th Switch 2 Pro Controller today ($99.99, thin margin), and the Foamposite One \"Mummy\" raffles today at $240, which is a pass at that price.",
+  "lastRun": "2026-12-06T13:00:00Z",
+  "summary": "Best flips: Air Jordan 4 \"BIN 23\" (Dec 26, mostly raffles; $355 → ~$550), Nike Kobe 6 Protro \"Coals\" (now widely reported for Dec 25 with SNKRS early access Dec 15; $190 → ~$320) and the Pokémon 30th Celebration UPC if MSRP stock appears ($179.99 → ~$310). AJ11 \"Space Jam\" (Dec 12) still looks like a thin flip after fees. LEGO's X-Mansion (76294) was added as a long hold before its expected end-of-year retirement, and the Travis Scott Jumpman Jack \"Taupe Haze\" was dropped because it already released in 2024.",
   "drops": [
     {
       "brand": "Jordan",
@@ -57,7 +57,7 @@
       "name": "Air Jordan 11 \"Space Jam\" (2026)",
       "notes": "Dec 12 per Complex, Sneaker News and Nice Kicks (WWD says Dec 13), $235 on SNKRS and select retailers; huge holiday run, so a thin flip at best.",
       "releaseDate": "2026-12-12",
-      "resaleNote": "StockX offers on the 2026 pair (CT8012-900) sit around $273-$339 across sizes a week out; 2016 pairs trade only slightly above retail, so $320 is a mid-run estimate.",
+      "resaleNote": "StockX offers on CT8012-900 sit around $273-$339; early GOAT asks of $508-$552 are pre-release hype and ignored, and 2016 pairs trade only slightly above retail, so $320 is a mid-run estimate.",
       "retail": 235,
       "sku": "CT8012-900",
       "sources": [
@@ -106,7 +106,7 @@
           "url": "https://stockx.com/air-jordan-11-retro-space-jam-2026"
         }
       ],
-      "updated": "2026-12-05T13:00:00Z",
+      "updated": "2026-12-06T13:00:00Z",
       "where": "Nike SNKRS, DICK'S, Foot Locker",
       "id": "aj11-space-jam-2026",
       "buyLinks": [
@@ -379,41 +379,6 @@
         {
           "label": "Nike SNKRS",
           "url": "https://www.nike.com/launch"
-        }
-      ],
-      "shipping": 15
-    },
-    {
-      "brand": "Jordan",
-      "category": "Sneakers",
-      "collab": "Travis Scott",
-      "confidence": "low",
-      "estResale": 330,
-      "firstSeen": "2026-11-18",
-      "hype": 4,
-      "method": "SNKRS",
-      "name": "Jumpman Jack \"Taupe Haze\"",
-      "notes": "Only one aggregator lists Dec 31 so far.",
-      "releaseDate": "2026-12-31",
-      "resaleNote": "Earlier Jumpman Jack colorways resold roughly 50–80% over retail.",
-      "retail": 200,
-      "sources": [
-        {
-          "label": "WhenToCop",
-          "url": "https://www.whentocop.com/blog/collaboration-jordan-2026-a-suivre"
-        }
-      ],
-      "updated": "2026-12-05T13:00:00Z",
-      "where": "Nike SNKRS, Travis Scott site",
-      "id": "ts-jumpman-jack-taupe",
-      "buyLinks": [
-        {
-          "label": "Nike SNKRS",
-          "url": "https://www.nike.com/launch"
-        },
-        {
-          "label": "Cactus Jack",
-          "url": "https://shop.travisscott.com"
         }
       ],
       "shipping": 15
@@ -792,7 +757,7 @@
       "category": "Trading cards",
       "releaseDate": "",
       "retail": 179.99,
-      "estResale": 320,
+      "estResale": 310,
       "shipping": 10,
       "confidence": "medium",
       "hype": 5,
@@ -816,8 +781,8 @@
           "url": "https://www.target.com"
         }
       ],
-      "notes": "No Pokémon Center restock announced; Amazon's Nov 18 restock lasted seconds. Buy only at $179.99 MSRP — a quick flip while new printing is not expected until 2027 (older, weaker source).",
-      "resaleNote": "CardWire puts eBay sales at ~$321 and PriceCharting's Day UPC listings sit ~$300-330 (a weaker site claims a ~$400 median, ignored).",
+      "notes": "No Pokémon Center restock announced; Amazon has restocked dozens of times since Oct 19 but each lasts minutes, and Target/GameStop listings are above MSRP. Buy only at $179.99 MSRP for a quick flip.",
+      "resaleNote": "Swooper HQ shows TCGplayer market at ~$304 (Day) and ~$326 (Night) on Dec 4, and Amazon listed it at $309.99 on Dec 3; $310 blends both versions.",
       "sources": [
         {
           "label": "Pokémon.com",
@@ -866,10 +831,18 @@
         {
           "label": "CardWire",
           "url": "https://cardwire.com/article/pokemon-30th-celebration-prices"
+        },
+        {
+          "label": "Swooper HQ – UPC price tracker",
+          "url": "https://swooperhq.com/restock-data/30th-celebration-upc"
+        },
+        {
+          "label": "Archyde – Amazon restock above market",
+          "url": "https://www.archyde.com/amazon-restocks-pokemon-tcg-30th-celebration-ultra-premium-collection-above-market-price/"
         }
       ],
       "firstSeen": "2026-11-19",
-      "updated": "2026-12-05T13:00:00Z"
+      "updated": "2026-12-06T13:00:00Z"
     },
     {
       "id": "pokemon-30th-celebration-binder",
@@ -935,15 +908,15 @@
       "shipping": 15,
       "confidence": "low",
       "hype": 4,
-      "method": "SNKRS",
-      "where": "Nike SNKRS and select Jordan retailers",
+      "method": "Raffle",
+      "where": "Nike SNKRS plus raffles at select Tier-0 retailers (Solebox, BSTN, END. reported)",
       "buyLinks": [
         {
           "label": "Nike SNKRS",
           "url": "https://www.nike.com/launch"
         }
       ],
-      "notes": "Dec 26 at $355 per Sneaker Files, Just Fresh Kicks and Sneaker News (not confirmed by Jordan Brand); Sneaker Files estimates ~2,300 pairs, and outlets disagree on the style code (JA3588-200 vs IQ5497-200).",
+      "notes": "Dec 26 at $355 per Sneaker News, Nice Kicks and Athlon (not confirmed by Jordan Brand); about 2,300 numbered pairs reported, mostly via raffle, and outlets still disagree on the style code (JA3588-200 vs IQ5497-200).",
       "resaleNote": "Based on the tiny reported run and how past BIN 23 numbered releases traded far over retail; no live StockX market yet.",
       "sources": [
         {
@@ -973,10 +946,22 @@
         {
           "label": "Sneaker Files",
           "url": "https://www.sneakerfiles.com/air-jordan-4-bin-23"
+        },
+        {
+          "label": "Athlon Sports",
+          "url": "https://athlonsports.com/kicks/air-jordan-4-bin-23-ja3588-200-release-date"
+        },
+        {
+          "label": "Nice Kicks",
+          "url": "https://www.nicekicks.com/air-jordan-4-prm-bin-23-ja3588-200-drop/"
+        },
+        {
+          "label": "Sole Retriever",
+          "url": "https://www.soleretriever.com/sneaker-release-dates/jordan/nike-air-jordan-4/air-jordan-4-retro-bin23-ja3588-200"
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-05T13:00:00Z"
+      "updated": "2026-12-06T13:00:00Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -1591,7 +1576,7 @@
           "url": "https://www.nike.com/launch"
         }
       ],
-      "notes": "Reported for Dec 25 (Hypebeast, Sneakerfiles) but Nike has not confirmed; Sneakerfiles calls it a general release via SNKRS, Foot Locker and Hibbett, so supply may be wider than past Kobe Christmas pairs. Quick flip.",
+      "notes": "Dec 25 at 10am ET on SNKRS ($190; GS $125) per Sneaker News, Hypebeast and Just Drops, with SNKRS holiday-card early access from Dec 15; Sneakerfiles calls it a general release, so supply may be wider than past Kobe Christmas pairs. Quick flip.",
       "resaleNote": "Trimmed from $340 to $320 because of general-release reports; Kobe 6 Protro holiday colorways have historically held well above $190 retail.",
       "sources": [
         {
@@ -1613,10 +1598,14 @@
         {
           "label": "Sneakerfiles – Kobe 6 Protro Coals",
           "url": "https://www.sneakerfiles.com/nike-kobe-6-protro-coals/"
+        },
+        {
+          "label": "Sneaker News – Kobe Christmas Coals collection",
+          "url": "https://sneakernews.com/2026/12/03/nike-kobe-christmas-coals-collection/"
         }
       ],
       "firstSeen": "2026-12-04",
-      "updated": "2026-12-05T13:00:00Z"
+      "updated": "2026-12-06T13:00:00Z"
     },
     {
       "id": "tekken-nike-am1-low-poly-combo",
@@ -1687,7 +1676,7 @@
           "url": "https://www.gamestop.com/gaming-accessories/controllers/nintendo-switch-2/products/nintendo-switch-2-pro-controller-the-legend-of-zelda---40th-anniversary-edition/20037855.html"
         }
       ],
-      "notes": "Nintendo of America restocked it on its own store Dec 5; past runs sold out fast. Restocks push resale down, so this is a thin quick flip at best.",
+      "notes": "Nintendo's store had it Dec 4-5 and Best Buy restocked Zelda hardware Dec 1; Amazon has teased it repeatedly. More restocks push resale down, so this is a thin quick flip at best.",
       "resaleNote": "eBay sales ran $170-$200 in September and StockX last sold at $184, but those were pre-restock; $150 assumes prices soften with new supply.",
       "sources": [
         {
@@ -1701,10 +1690,14 @@
         {
           "label": "Resell Calendar – Zelda Switch 2 resale",
           "url": "https://resellcalendar.com/news/news/legend-of-zelda-switch-2-console-reseller-ocarina-of-time/"
+        },
+        {
+          "label": "The Shortcut – Zelda Pro Controller restock",
+          "url": "https://www.theshortcut.com/p/zelda-switch-2-pro-controller-restock-nintendo-store"
         }
       ],
       "firstSeen": "2026-12-05",
-      "updated": "2026-12-05T13:00:00Z"
+      "updated": "2026-12-06T13:00:00Z"
     },
     {
       "id": "foamposite-one-mummy-2026",
@@ -1741,6 +1734,42 @@
       ],
       "firstSeen": "2026-12-05",
       "updated": "2026-12-05T13:00:00Z"
+    },
+    {
+      "id": "lego-76294-x-mansion",
+      "name": "LEGO Marvel The X-Mansion (76294)",
+      "brand": "LEGO",
+      "collab": "Marvel",
+      "sku": "76294",
+      "category": "Toys & LEGO",
+      "releaseDate": "2026-12-31",
+      "retail": 329.99,
+      "estResale": 470,
+      "shipping": 30,
+      "confidence": "low",
+      "hype": 3,
+      "method": "FCFS",
+      "where": "LEGO.com, Target, Walmart, Amazon while stock lasts",
+      "buyLinks": [
+        {
+          "label": "LEGO.com",
+          "url": "https://www.lego.com/en-us/product/the-x-mansion-76294"
+        }
+      ],
+      "notes": "Expected to retire at the end of 2026 (tracker estimate, not a LEGO announcement). Long hold: buy at or below $329.99 retail and sell after retirement.",
+      "resaleNote": "BrickEconomy's October retiring guide lists a current value of ~$490 (48% over retail) and a 2-year projection of ~$578; $470 is a conservative 6-month figure.",
+      "sources": [
+        {
+          "label": "BrickEconomy – Best sets retiring in 2026 (October)",
+          "url": "https://www.brickeconomy.com/article/top-lego-sets-retiring-2026-investment-october"
+        },
+        {
+          "label": "BrickEconomy – Retiring soon",
+          "url": "https://www.brickeconomy.com/sets/retiring-soon"
+        }
+      ],
+      "firstSeen": "2026-12-06",
+      "updated": "2026-12-06T13:00:00Z"
     }
   ]
 }

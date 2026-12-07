@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-06T13:00:00Z",
-  "summary": "Best flips: Air Jordan 4 \"BIN 23\" (Dec 26, mostly raffles; $355 → ~$550), Nike Kobe 6 Protro \"Coals\" (now widely reported for Dec 25 with SNKRS early access Dec 15; $190 → ~$320) and the Pokémon 30th Celebration UPC if MSRP stock appears ($179.99 → ~$310). AJ11 \"Space Jam\" (Dec 12) still looks like a thin flip after fees. LEGO's X-Mansion (76294) was added as a long hold before its expected end-of-year retirement, and the Travis Scott Jumpman Jack \"Taupe Haze\" was dropped because it already released in 2024.",
+  "lastRun": "2026-12-07T13:00:00Z",
+  "summary": "Best flips: Air Jordan 4 \"BIN 23\" (Dec 26, mostly raffles; $355 → ~$550), Nike Kobe 6 Protro \"Coals\" (Dec 25 on SNKRS, with holiday-card early access from Dec 15; $190 → ~$320) and the Pokémon 30th Celebration UPC if MSRP stock appears ($179.99 → ~$310). The Jalen Brunson Kobe 3 Low (Dec 11) and AJ11 \"Space Jam\" (Dec 12) look like passes after fees. New watches: a rumored Travis Scott x CPFM Air Flea 1 for Jan 1, the Pokémon Center Flowing Fists ETB (Feb 6) and LEGO's Eiffel Tower as an end-of-year retirement hold.",
   "drops": [
     {
       "brand": "Jordan",
@@ -104,9 +104,17 @@
         {
           "label": "StockX – AJ11 Space Jam (2026)",
           "url": "https://stockx.com/air-jordan-11-retro-space-jam-2026"
+        },
+        {
+          "label": "Sneaker News – releases Dec 6-12",
+          "url": "https://sneakernews.com/2026/12/06/sneaker-releases-december-6-december-12-2026/"
+        },
+        {
+          "label": "DraftKings Network – December 2026 calendar",
+          "url": "https://dknetwork.draftkings.com/2026/11/30/december-2026-sneaker-release-dates/"
         }
       ],
-      "updated": "2026-12-06T13:00:00Z",
+      "updated": "2026-12-07T13:00:00Z",
       "where": "Nike SNKRS, DICK'S, Foot Locker",
       "id": "aj11-space-jam-2026",
       "buyLinks": [
@@ -483,7 +491,7 @@
         }
       ],
       "firstSeen": "2026-11-18",
-      "updated": "2026-12-05T13:00:00Z"
+      "updated": "2026-12-07T13:00:00Z"
     },
     {
       "id": "lego-city-tower",
@@ -1576,7 +1584,7 @@
           "url": "https://www.nike.com/launch"
         }
       ],
-      "notes": "Dec 25 at 10am ET on SNKRS ($190; GS $125) per Sneaker News, Hypebeast and Just Drops, with SNKRS holiday-card early access from Dec 15; Sneakerfiles calls it a general release, so supply may be wider than past Kobe Christmas pairs. Quick flip.",
+      "notes": "Dec 25 at 10am ET on SNKRS ($190; GS $125). Sneaker News reports Nike is sending SNKRS holiday cards Dec 3-14 with codes for a 24-hour early-access window starting Dec 15; Sneakerfiles calls it a general release, so supply may be wider than past Kobe Christmas pairs. Quick flip.",
       "resaleNote": "Trimmed from $340 to $320 because of general-release reports; Kobe 6 Protro holiday colorways have historically held well above $190 retail.",
       "sources": [
         {
@@ -1605,7 +1613,7 @@
         }
       ],
       "firstSeen": "2026-12-04",
-      "updated": "2026-12-06T13:00:00Z"
+      "updated": "2026-12-07T13:00:00Z"
     },
     {
       "id": "tekken-nike-am1-low-poly-combo",
@@ -1676,7 +1684,7 @@
           "url": "https://www.gamestop.com/gaming-accessories/controllers/nintendo-switch-2/products/nintendo-switch-2-pro-controller-the-legend-of-zelda---40th-anniversary-edition/20037855.html"
         }
       ],
-      "notes": "Nintendo's store had it Dec 4-5 and Best Buy restocked Zelda hardware Dec 1; Amazon has teased it repeatedly. More restocks push resale down, so this is a thin quick flip at best.",
+      "notes": "The Nintendo Store restocked it Dec 4 and sold out in about 15-20 minutes; Walmart and Best Buy restocks that week also sold out fast. Repeated restocks push resale down, so this is a thin quick flip at best.",
       "resaleNote": "eBay sales ran $170-$200 in September and StockX last sold at $184, but those were pre-restock; $150 assumes prices soften with new supply.",
       "sources": [
         {
@@ -1694,10 +1702,14 @@
         {
           "label": "The Shortcut – Zelda Pro Controller restock",
           "url": "https://www.theshortcut.com/p/zelda-switch-2-pro-controller-restock-nintendo-store"
+        },
+        {
+          "label": "Shattered – Dec 4 Nintendo Store restock window",
+          "url": "https://shattered.io/zelda-switch-2-pro-controller-restock-my-nintendo-store-15-20-minutes-dec-6/"
         }
       ],
       "firstSeen": "2026-12-05",
-      "updated": "2026-12-06T13:00:00Z"
+      "updated": "2026-12-07T13:00:00Z"
     },
     {
       "id": "foamposite-one-mummy-2026",
@@ -1770,6 +1782,166 @@
       ],
       "firstSeen": "2026-12-06",
       "updated": "2026-12-06T13:00:00Z"
+    },
+    {
+      "id": "kobe3-low-protro-brunson-arancia",
+      "name": "Nike Kobe 3 Low Protro \"Arancia\" (Jalen Brunson PE)",
+      "brand": "Nike",
+      "collab": "Jalen Brunson",
+      "sku": "JA7845-800",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-11",
+      "retail": 200,
+      "estResale": 215,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 3,
+      "method": "SNKRS",
+      "where": "Nike SNKRS and select retailers (Foot Locker did an NYC-only early drop Oct 20)",
+      "buyLinks": [
+        {
+          "label": "Nike SNKRS",
+          "url": "https://www.nike.com/launch"
+        },
+        {
+          "label": "Foot Locker",
+          "url": "https://www.footlocker.com"
+        }
+      ],
+      "notes": "Wide SNKRS release Dec 11 at 10am ET; most outlets say $200, a few say $190. Already sold in NYC in October, so supply is wider than a typical PE. Likely a pass.",
+      "resaleNote": "Reports say some sizes already trade near retail on StockX/GOAT after the October NYC drop; $215 assumes a small bump at best.",
+      "sources": [
+        {
+          "label": "Sneaker News",
+          "url": "https://sneakernews.com/2026/01/20/jalen-brunson-nike-kobe-3-low-protro/"
+        },
+        {
+          "label": "Sole Retriever – Foot Locker early release",
+          "url": "https://www.soleretriever.com/news/articles/foot-locker-jalen-brunson-nike-kobe-3-low-protro-arancia-pe-early-release"
+        },
+        {
+          "label": "Yahoo Shopping",
+          "url": "https://shopping.yahoo.com/style/shoes/articles/nike-kobe-3-low-protro-080101955.html"
+        },
+        {
+          "label": "Sneaker News – releases Dec 6-12",
+          "url": "https://sneakernews.com/2026/12/06/sneaker-releases-december-6-december-12-2026/"
+        }
+      ],
+      "firstSeen": "2026-12-07",
+      "updated": "2026-12-07T13:00:00Z"
+    },
+    {
+      "id": "travis-cpfm-air-flea-1",
+      "name": "Travis Scott x CPFM x Nike Air Flea 1",
+      "brand": "Nike",
+      "collab": "Travis Scott / Cactus Plant Flea Market",
+      "sku": "IX7250-200",
+      "category": "Sneakers",
+      "releaseDate": "2027-01-01",
+      "retail": 180,
+      "estResale": 260,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 4,
+      "method": "SNKRS",
+      "where": "Nike SNKRS, Travis Scott and CPFM sites (expected)",
+      "buyLinks": [
+        {
+          "label": "Nike SNKRS",
+          "url": "https://www.nike.com/launch"
+        }
+      ],
+      "notes": "Only one calendar (Sole Insider) lists Jan 1, 2027 at $180 so far; date and channels are unconfirmed. Watch for an official announcement.",
+      "resaleNote": "Rough guess from earlier Travis Scott and CPFM Nike collabs, which usually resell well above retail; no market data yet.",
+      "sources": [
+        {
+          "label": "Sole Insider – January 2027 releases",
+          "url": "https://soleinsider.com/sneaker-release-dates/january-2027"
+        }
+      ],
+      "firstSeen": "2026-12-07",
+      "updated": "2026-12-07T13:00:00Z"
+    },
+    {
+      "id": "pokemon-flowing-fists-pc-etb",
+      "name": "Pokémon TCG Mega Evolution: Flowing Fists – Pokémon Center Elite Trainer Box",
+      "brand": "The Pokémon Company",
+      "collab": "",
+      "sku": "",
+      "category": "Trading cards",
+      "releaseDate": "2027-02-06",
+      "retail": 59.99,
+      "estResale": 105,
+      "shipping": 8,
+      "confidence": "low",
+      "hype": 4,
+      "method": "FCFS",
+      "where": "Pokémon Center (exclusive ETB); standard ETB at GameStop, Target, Walmart",
+      "buyLinks": [
+        {
+          "label": "Pokémon Center",
+          "url": "https://www.pokemoncenter.com"
+        },
+        {
+          "label": "GameStop – standard ETB",
+          "url": "https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-mega-evolution-flowing-fists-elite-trainer-box/20040156.html"
+        }
+      ],
+      "notes": "Feb 6, 2027 release with prereleases from Jan 23; Pokémon Center preorders aren't open yet. A PC exclusive ETB at MSRP is the only version worth buying to flip.",
+      "resaleNote": "Preorder asks run $90-$131 (GameStop $89.99 for the standard box, Tabletop Meta $131 market), but preorder prices usually fall after release, so $105 is a cautious estimate.",
+      "sources": [
+        {
+          "label": "PokeInsider release calendar",
+          "url": "https://pokeinsider.com/pokemon-release-calendar/"
+        },
+        {
+          "label": "TrackaLacker – Flowing Fists",
+          "url": "https://www.trackalacker.com/articles/news/pokemon-flowing-fists-release-date-prices-chase-cards"
+        },
+        {
+          "label": "Tabletop Meta – 2027 schedule",
+          "url": "https://www.tabletopmeta.com/blog/pokemon-release-schedule-2027"
+        }
+      ],
+      "firstSeen": "2026-12-07",
+      "updated": "2026-12-07T13:00:00Z"
+    },
+    {
+      "id": "lego-10307-eiffel-tower",
+      "name": "LEGO Icons Eiffel Tower (10307)",
+      "brand": "LEGO",
+      "collab": "",
+      "sku": "10307",
+      "category": "Toys & LEGO",
+      "releaseDate": "2026-12-31",
+      "retail": 629.99,
+      "estResale": 860,
+      "shipping": 40,
+      "confidence": "low",
+      "hype": 2,
+      "method": "FCFS",
+      "where": "LEGO.com and LEGO Stores while stock lasts",
+      "buyLinks": [
+        {
+          "label": "LEGO.com",
+          "url": "https://www.lego.com/en-us/product/eiffel-tower-10307"
+        }
+      ],
+      "notes": "Expected to retire at the end of 2026. Huge, heavy box, so it's a slow long hold, not a quick flip; best bought with a LEGO.com discount or double points.",
+      "resaleNote": "BrickEconomy's 2026 retirement guide puts its current value near $858 and ranks it as its top retiring pick; thin margin at full retail after fees and shipping.",
+      "sources": [
+        {
+          "label": "BrickEconomy – best sets retiring 2026 (Aug)",
+          "url": "https://www.brickeconomy.com/article/top-lego-sets-retiring-2026-investment-august"
+        },
+        {
+          "label": "Brick Fanatics – biggest sets retiring end of 2026",
+          "url": "https://www.brickfanatics.com/the-10-biggest-lego-sets-retiring-end-of-2026"
+        }
+      ],
+      "firstSeen": "2026-12-07",
+      "updated": "2026-12-07T13:00:00Z"
     }
   ]
 }

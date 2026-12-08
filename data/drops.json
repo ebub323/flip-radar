@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-07T13:00:00Z",
-  "summary": "Best flips: Air Jordan 4 \"BIN 23\" (Dec 26, mostly raffles; $355 → ~$550), Nike Kobe 6 Protro \"Coals\" (Dec 25 on SNKRS, with holiday-card early access from Dec 15; $190 → ~$320) and the Pokémon 30th Celebration UPC if MSRP stock appears ($179.99 → ~$310). The Jalen Brunson Kobe 3 Low (Dec 11) and AJ11 \"Space Jam\" (Dec 12) look like passes after fees. New watches: a rumored Travis Scott x CPFM Air Flea 1 for Jan 1, the Pokémon Center Flowing Fists ETB (Feb 6) and LEGO's Eiffel Tower as an end-of-year retirement hold.",
+  "lastRun": "2026-12-08T13:00:00Z",
+  "summary": "Best flips: Air Jordan 4 \"BIN 23\" (Dec 26, mostly raffles; $355 → ~$600, with StockX pre-release sales near $700 on a 2,300-pair run), Nike Kobe 6 Protro \"Coals\" (Dec 25 on SNKRS and Hibbett; $190 → ~$320) and the Pokémon 30th Celebration UPC if MSRP stock appears ($179.99 → ~$310). The Zelda 40th Switch 2 restocked on Nintendo's store today and sold out again, with another wave promised for January. New today: the CPFM Air Flea 1 pack and PAISABOYS x SB P-Rod 1 (both Dec 8), which look like thin margins after fees.",
   "drops": [
     {
       "brand": "Jordan",
@@ -114,7 +114,7 @@
           "url": "https://dknetwork.draftkings.com/2026/11/30/december-2026-sneaker-release-dates/"
         }
       ],
-      "updated": "2026-12-07T13:00:00Z",
+      "updated": "2026-12-08T13:00:00Z",
       "where": "Nike SNKRS, DICK'S, Foot Locker",
       "id": "aj11-space-jam-2026",
       "buyLinks": [
@@ -200,7 +200,7 @@
           "url": "https://www.soleretriever.com/news/articles/corteiz-nike-shox-r419-release-date-holiday-2026"
         }
       ],
-      "updated": "2026-12-02T13:00:00Z",
+      "updated": "2026-12-08T13:00:00Z",
       "where": "Nike SNKRS, Corteiz site",
       "id": "corteiz-shox-r419-black",
       "buyLinks": [
@@ -440,7 +440,7 @@
       "hype": 5,
       "method": "FCFS",
       "where": "Nintendo Store, Best Buy, Target, Walmart",
-      "notes": "Nintendo's US store says the next restock isn't until January 2027; the matching Zelda Pro Controller last restocked Dec 1 and sells out even faster.",
+      "notes": "Nintendo restocked it on its US store on Dec 8 and it sold out within minutes again (limit one per customer); Nintendo says another restock comes in January 2027.",
       "resaleNote": "Reports put secondary prices near $900, but they come from smaller outlets; the estimate assumes prices soften once restocks land.",
       "sources": [
         {
@@ -470,6 +470,10 @@
         {
           "label": "Tom's Guide restock live",
           "url": "https://www.tomsguide.com/news/live/zelda-edition-switch-2-console-restock-live-updates"
+        },
+        {
+          "label": "Nintendo Insider – Dec 8 restock",
+          "url": "https://nintendo-insider.com/zelda-switch-2-console-restocked-on-the-nintendo-store"
         }
       ],
       "buyLinks": [
@@ -491,7 +495,7 @@
         }
       ],
       "firstSeen": "2026-11-18",
-      "updated": "2026-12-07T13:00:00Z"
+      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "lego-city-tower",
@@ -585,7 +589,7 @@
         }
       ],
       "firstSeen": "2026-11-18",
-      "updated": "2026-12-04T13:05:00Z"
+      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "lego-10341-artemis-sls",
@@ -912,7 +916,7 @@
       "category": "Sneakers",
       "releaseDate": "2026-12-26",
       "retail": 355,
-      "estResale": 550,
+      "estResale": 600,
       "shipping": 15,
       "confidence": "low",
       "hype": 4,
@@ -925,7 +929,7 @@
         }
       ],
       "notes": "Dec 26 at $355 per Sneaker News, Nice Kicks and Athlon (not confirmed by Jordan Brand); about 2,300 numbered pairs reported, mostly via raffle, and outlets still disagree on the style code (JA3588-200 vs IQ5497-200).",
-      "resaleNote": "Based on the tiny reported run and how past BIN 23 numbered releases traded far over retail; no live StockX market yet.",
+      "resaleNote": "StockX already shows pre-release sales around $700 (33 sales, $655 low); discounted for the 2,300-pair run since pre-release asks usually fall after launch.",
       "sources": [
         {
           "label": "Sneaker Bar Detroit",
@@ -966,10 +970,18 @@
         {
           "label": "Sole Retriever",
           "url": "https://www.soleretriever.com/sneaker-release-dates/jordan/nike-air-jordan-4/air-jordan-4-retro-bin23-ja3588-200"
+        },
+        {
+          "label": "StockX",
+          "url": "https://stockx.com/air-jordan-4-retro-bin-23"
+        },
+        {
+          "label": "Just Fresh Kicks",
+          "url": "https://justfreshkicks.com/air-jordan-4-bin23-ja3588-200/"
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-06T13:00:00Z"
+      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -1009,7 +1021,7 @@
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-11-24T17:18:42Z"
+      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "gt-30th-dualsense",
@@ -1057,7 +1069,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "updated": "2026-11-29T13:00:00Z"
+      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "xbox-series-x25",
@@ -1168,7 +1180,7 @@
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-12-05T13:00:00Z"
+      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "aj8-knicks-2026",
@@ -1220,7 +1232,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "updated": "2026-12-05T13:00:00Z"
+      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "jaide-aj1-low-og",
@@ -1260,7 +1272,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "updated": "2026-11-28T13:00:00Z"
+      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "kobe10-protro-duke",
@@ -1300,7 +1312,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "updated": "2026-11-25T13:25:02Z"
+      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "supreme-tnf-fw26-week15",
@@ -1426,7 +1438,7 @@
         }
       ],
       "firstSeen": "2026-11-29",
-      "updated": "2026-11-30T13:00:00Z"
+      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "aj5-solefly-2026",
@@ -1584,7 +1596,7 @@
           "url": "https://www.nike.com/launch"
         }
       ],
-      "notes": "Dec 25 at 10am ET on SNKRS ($190; GS $125). Sneaker News reports Nike is sending SNKRS holiday cards Dec 3-14 with codes for a 24-hour early-access window starting Dec 15; Sneakerfiles calls it a general release, so supply may be wider than past Kobe Christmas pairs. Quick flip.",
+      "notes": "Dec 25 at 10am ET on SNKRS and Hibbett for $190 (GS $125, PS $97) per Hypebeast and Just Fresh Kicks; Sole Retriever still says only Holiday 2026.",
       "resaleNote": "Trimmed from $340 to $320 because of general-release reports; Kobe 6 Protro holiday colorways have historically held well above $190 retail.",
       "sources": [
         {
@@ -1610,10 +1622,14 @@
         {
           "label": "Sneaker News – Kobe Christmas Coals collection",
           "url": "https://sneakernews.com/2026/12/03/nike-kobe-christmas-coals-collection/"
+        },
+        {
+          "label": "Just Fresh Kicks",
+          "url": "https://justfreshkicks.com/nike-kobe-6-protro-coals-io6261-001/"
         }
       ],
       "firstSeen": "2026-12-04",
-      "updated": "2026-12-07T13:00:00Z"
+      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "tekken-nike-am1-low-poly-combo",
@@ -1653,7 +1669,7 @@
         }
       ],
       "firstSeen": "2026-12-04",
-      "updated": "2026-12-04T13:05:00Z"
+      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "switch2-zelda-40th-pro-controller",
@@ -1778,10 +1794,14 @@
         {
           "label": "BrickEconomy – Retiring soon",
           "url": "https://www.brickeconomy.com/sets/retiring-soon"
+        },
+        {
+          "label": "Brick Report – retiring Dec 2026",
+          "url": "https://www.brickreport.io/blog/lego-sets-retiring-december-2026"
         }
       ],
       "firstSeen": "2026-12-06",
-      "updated": "2026-12-06T13:00:00Z"
+      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "kobe3-low-protro-brunson-arancia",
@@ -1829,7 +1849,7 @@
         }
       ],
       "firstSeen": "2026-12-07",
-      "updated": "2026-12-07T13:00:00Z"
+      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "travis-cpfm-air-flea-1",
@@ -1902,10 +1922,14 @@
         {
           "label": "Tabletop Meta – 2027 schedule",
           "url": "https://www.tabletopmeta.com/blog/pokemon-release-schedule-2027"
+        },
+        {
+          "label": "Screen Rant – January 2027 TCG",
+          "url": "https://screenrant.com/pokemon-tcg-release-january-2027-collection/"
         }
       ],
       "firstSeen": "2026-12-07",
-      "updated": "2026-12-07T13:00:00Z"
+      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "lego-10307-eiffel-tower",
@@ -1942,6 +1966,90 @@
       ],
       "firstSeen": "2026-12-07",
       "updated": "2026-12-07T13:00:00Z"
+    },
+    {
+      "id": "cpfm-air-flea-1-pack-2026",
+      "name": "Cactus Plant Flea Market x Nike Air Flea 1 (Barley / Cave Purple / Black)",
+      "brand": "Nike",
+      "collab": "Cactus Plant Flea Market",
+      "sku": "IU5238-700 / -500 / -001",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-08",
+      "retail": 180,
+      "estResale": 250,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 3,
+      "method": "Raffle",
+      "where": "CPFM website and Nike SNKRS (reported raffle)",
+      "buyLinks": [
+        {
+          "label": "Cactus Plant Flea Market",
+          "url": "https://cactusplantfleamarket.com"
+        },
+        {
+          "label": "Nike SNKRS",
+          "url": "https://www.nike.com/launch"
+        }
+      ],
+      "notes": "Sneaker News dates the three-colorway pack for Dec 8 at $180 each; other outlets only say December. The Barley pair was shelved in 2022, which adds some collector interest. Quick flip at best.",
+      "resaleNote": "Rough guess from earlier Air Flea 1 colorways, which traded modestly over retail; no live market for this pack yet. Separate from the rumored Travis Scott Air Flea 1 (IX7250-200).",
+      "sources": [
+        {
+          "label": "Sneaker News",
+          "url": "https://sneakernews.com/2026/11/30/cactus-plant-flea-market-nike-cpfm-flea-1-black-iu5238-001/"
+        },
+        {
+          "label": "Hypebeast",
+          "url": "https://hypebeast.com/2026/12/cactus-plant-flea-market-nike-cpfm-flea-1-black-iu5238-001-official-images-release-info"
+        },
+        {
+          "label": "Modern Notoriety",
+          "url": "https://modernnotoriety.com/cactus-plant-flea-market-nike-air-flea-1-release-date/"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "updated": "2026-12-08T13:00:00Z"
+    },
+    {
+      "id": "paisaboys-sb-prod-1",
+      "name": "PAISABOYS x Nike SB P-Rod 1",
+      "brand": "Nike SB",
+      "collab": "PAISABOYS",
+      "sku": "IU7852-300",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-08",
+      "retail": 135,
+      "estResale": 185,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 3,
+      "method": "SNKRS",
+      "where": "Nike SNKRS and Nike SB skate shops",
+      "buyLinks": [
+        {
+          "label": "Nike SNKRS",
+          "url": "https://www.nike.com/launch"
+        }
+      ],
+      "notes": "Sneaker News lists Dec 8 at $135; Sneaker Files and House of Heat only say Holiday 2026. Likely a thin margin after fees, so only worth it at retail with no extra cost.",
+      "resaleNote": "No market for this pair yet; based on general-release P-Rod 1 retros trading near retail (~$144 average for Light British Tan) plus a collab premium.",
+      "sources": [
+        {
+          "label": "Sneaker News",
+          "url": "https://sneakernews.com/2026/09/22/paisa-boys-nike-sb-p-rod-1-iu7852-300/"
+        },
+        {
+          "label": "Sneaker Files",
+          "url": "https://www.sneakerfiles.com/paisaboys-nike-sb-p-rod-1/"
+        },
+        {
+          "label": "StockX – P-Rod 1 Light British Tan (comparable)",
+          "url": "https://stockx.com/nike-sb-zoom-air-paul-rodriguez-1-light-british-tan"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "updated": "2026-12-08T13:00:00Z"
     }
   ]
 }

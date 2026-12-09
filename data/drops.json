@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-08T13:00:00Z",
-  "summary": "Best flips: Air Jordan 4 \"BIN 23\" (Dec 26, mostly raffles; $355 → ~$600, with StockX pre-release sales near $700 on a 2,300-pair run), Nike Kobe 6 Protro \"Coals\" (Dec 25 on SNKRS and Hibbett; $190 → ~$320) and the Pokémon 30th Celebration UPC if MSRP stock appears ($179.99 → ~$310). The Zelda 40th Switch 2 restocked on Nintendo's store today and sold out again, with another wave promised for January. New today: the CPFM Air Flea 1 pack and PAISABOYS x SB P-Rod 1 (both Dec 8), which look like thin margins after fees.",
+  "lastRun": "2026-12-09T13:00:00Z",
+  "summary": "Best flips: Air Jordan 4 \"BIN 23\" (Dec 26, mostly raffles; $355 → ~$600 on a reported 2,300-pair run), Nike Kobe 6 Protro \"Coals\" (Dec 25 on SNKRS, mailed-code early access from Dec 15; $190 → ~$300) and the Pokémon 30th Celebration UPC if MSRP stock appears ($179.99 → ~$310). New today: Corteiz confirmed the Shox R419 \"Black Widow\" for Dec 25 on corteiz.com via r419.com registration ($190 → ~$290, about $35 net so just short of a cop), and a Kith x New Balance 992 \"Kithmas\" is expected this month but looks like break-even. The Space Jam 11 (Dec 12) is a huge run, so its estimate was cut to ~$300, which is a loss after fees.",
   "drops": [
     {
       "brand": "Jordan",
@@ -50,14 +50,14 @@
       "category": "Sneakers",
       "collab": "",
       "confidence": "medium",
-      "estResale": 320,
+      "estResale": 300,
       "firstSeen": "2026-11-18",
       "hype": 4,
       "method": "SNKRS",
       "name": "Air Jordan 11 \"Space Jam\" (2026)",
       "notes": "Dec 12 per Complex, Sneaker News and Nice Kicks (WWD says Dec 13), $235 on SNKRS and select retailers; huge holiday run, so a thin flip at best.",
       "releaseDate": "2026-12-12",
-      "resaleNote": "StockX offers on CT8012-900 sit around $273-$339; early GOAT asks of $508-$552 are pre-release hype and ignored, and 2016 pairs trade only slightly above retail, so $320 is a mid-run estimate.",
+      "resaleNote": "StockX asks on CT8012-900 sit around $273-$339 and GS pairs average $268; pre-release GOAT asks of $500+ are ignored, and the huge holiday run caps adult pairs near $300.",
       "retail": 235,
       "sku": "CT8012-900",
       "sources": [
@@ -112,9 +112,13 @@
         {
           "label": "DraftKings Network – December 2026 calendar",
           "url": "https://dknetwork.draftkings.com/2026/11/30/december-2026-sneaker-release-dates/"
+        },
+        {
+          "label": "Can You Kick It – Space Jam price history",
+          "url": "https://www.canyoukicksit.com/blog/jordan-11-space-jam-price/"
         }
       ],
-      "updated": "2026-12-08T13:00:00Z",
+      "updated": "2026-12-09T13:00:00Z",
       "where": "Nike SNKRS, DICK'S, Foot Locker",
       "id": "aj11-space-jam-2026",
       "buyLinks": [
@@ -176,15 +180,15 @@
       "brand": "Nike",
       "category": "Sneakers",
       "collab": "Corteiz",
-      "confidence": "low",
+      "confidence": "medium",
       "estResale": 290,
       "firstSeen": "2026-11-18",
       "hype": 4,
-      "method": "SNKRS",
-      "name": "Shox R419 \"Black\"",
-      "notes": "Black Widow colorway (IQ9951-002) still has no confirmed date beyond the 'Holiday 2026' pack window; Mystique released Nov 4 and Silver Nov 15/20. Watch Corteiz's site and SNKRS.",
-      "releaseDate": "",
-      "resaleNote": "Black colorways usually trade a little under the louder pairs; set below the Silver estimate.",
+      "method": "Raffle",
+      "name": "Shox R419 \"Black Widow\"",
+      "notes": "Confirmed for Dec 25 at 4:19pm London / 11:19am ET on corteiz.com, with registration through r419.com, per Hypebeast and Sneakers Cartel; $190 reported but not official. A Corteiz-only drop means tighter supply than a SNKRS release.",
+      "releaseDate": "2026-12-25",
+      "resaleNote": "Black colorways usually trade a little under the louder Corteiz pairs; set just below the Silver estimate with no reliable sales yet.",
       "retail": 190,
       "sources": [
         {
@@ -198,19 +202,27 @@
         {
           "label": "Sole Retriever",
           "url": "https://www.soleretriever.com/news/articles/corteiz-nike-shox-r419-release-date-holiday-2026"
+        },
+        {
+          "label": "Hypebeast – Christmas Day release",
+          "url": "https://hypebeast.com/2026/12/corteiz-nike-confirm-christmas-day-release-shox-r419-black-widow-release-info"
+        },
+        {
+          "label": "Sneakers Cartel",
+          "url": "https://sneakerscartel.com/corteiz-x-nike-shox-r419-black-widow-confirmed-for-christmas-day/"
         }
       ],
-      "updated": "2026-12-08T13:00:00Z",
-      "where": "Nike SNKRS, Corteiz site",
+      "updated": "2026-12-09T13:00:00Z",
+      "where": "Corteiz online only (register at r419.com first)",
       "id": "corteiz-shox-r419-black",
       "buyLinks": [
         {
-          "label": "Nike SNKRS",
-          "url": "https://www.nike.com/launch"
+          "label": "Corteiz",
+          "url": "https://www.corteiz.com"
         },
         {
-          "label": "Corteiz",
-          "url": "https://www.crtz.xyz"
+          "label": "R419 registration",
+          "url": "https://r419.com"
         }
       ],
       "shipping": 15,
@@ -978,10 +990,14 @@
         {
           "label": "Just Fresh Kicks",
           "url": "https://justfreshkicks.com/air-jordan-4-bin23-ja3588-200/"
+        },
+        {
+          "label": "GOAT release guide",
+          "url": "https://www.goat.com/editorial/air-jordan-4-premio-bin-23-ja3588-200-release-guide"
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-08T13:00:00Z"
+      "updated": "2026-12-09T13:00:00Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -1415,6 +1431,10 @@
         {
           "label": "Corteiz",
           "url": "https://www.crtz.xyz"
+        },
+        {
+          "label": "Corteiz",
+          "url": "https://www.corteiz.com"
         }
       ],
       "notes": "No outlet confirms the Nov 30 date; most say Holiday 2026 and Sneaker Files lists Corteiz Shox R419 for Dec 31. Corteiz usually opens with an in-person pop-up before the online drop — watch corteiz.com.",
@@ -1438,7 +1458,7 @@
         }
       ],
       "firstSeen": "2026-11-29",
-      "updated": "2026-12-08T13:00:00Z"
+      "updated": "2026-12-09T13:00:00Z"
     },
     {
       "id": "aj5-solefly-2026",
@@ -1584,20 +1604,24 @@
       "category": "Sneakers",
       "releaseDate": "2026-12-25",
       "retail": 190,
-      "estResale": 320,
+      "estResale": 300,
       "shipping": 15,
       "confidence": "medium",
       "hype": 5,
       "method": "SNKRS",
-      "where": "Nike SNKRS (early access reported Dec 15), then select retailers",
+      "where": "Nike SNKRS (mailed SNKRS code early access from Dec 15), then SNKRS and Nike Basketball retailers Dec 25",
       "buyLinks": [
         {
           "label": "Nike SNKRS",
           "url": "https://www.nike.com/launch"
+        },
+        {
+          "label": "Hibbett",
+          "url": "https://www.hibbett.com"
         }
       ],
-      "notes": "Dec 25 at 10am ET on SNKRS and Hibbett for $190 (GS $125, PS $97) per Hypebeast and Just Fresh Kicks; Sole Retriever still says only Holiday 2026.",
-      "resaleNote": "Trimmed from $340 to $320 because of general-release reports; Kobe 6 Protro holiday colorways have historically held well above $190 retail.",
+      "notes": "Dec 25 at $190 on SNKRS and select Nike Basketball retailers; some SNKRS members get mailed codes for a 24-hour early access window starting Dec 15. Family sizing and wider retail point to a bigger run, so treat it as a quick flip.",
+      "resaleNote": "Trimmed to $300 because of the general-release reports; Kobe 6 Protro holiday colorways have historically held well above $190 retail.",
       "sources": [
         {
           "label": "Sole Retriever",
@@ -1626,10 +1650,14 @@
         {
           "label": "Just Fresh Kicks",
           "url": "https://justfreshkicks.com/nike-kobe-6-protro-coals-io6261-001/"
+        },
+        {
+          "label": "Sole Retriever – how to get Coals early",
+          "url": "https://www.soleretriever.com/news/articles/how-to-get-the-nike-kobe-6-protro-coals-early"
         }
       ],
       "firstSeen": "2026-12-04",
-      "updated": "2026-12-08T13:00:00Z"
+      "updated": "2026-12-09T13:00:00Z"
     },
     {
       "id": "tekken-nike-am1-low-poly-combo",
@@ -2050,6 +2078,42 @@
       ],
       "firstSeen": "2026-12-08",
       "updated": "2026-12-08T13:00:00Z"
+    },
+    {
+      "id": "kith-nb-992-kithmas-2026",
+      "name": "New Balance 992 \"Kithmas\"",
+      "brand": "New Balance",
+      "collab": "Kith",
+      "sku": "",
+      "category": "Sneakers",
+      "releaseDate": "",
+      "retail": 210,
+      "estResale": 270,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 3,
+      "method": "FCFS",
+      "where": "Kith stores and kith.com (Kithmas drop)",
+      "buyLinks": [
+        {
+          "label": "Kith",
+          "url": "https://kith.com"
+        }
+      ],
+      "notes": "Sneaker News and Sole Retriever expect a Made in USA 992 (possibly a pack) for Kithmas in December 2026; no date or price announced yet.",
+      "resaleNote": "Retail assumed near the $200-$210 Made in USA 992 price; earlier Kith 992 collabs resold modestly above retail, so likely only break-even after fees.",
+      "sources": [
+        {
+          "label": "Sneaker News",
+          "url": "https://sneakernews.com/2026/11/17/kith-new-balance-992-kithmas-2026/"
+        },
+        {
+          "label": "Sole Retriever",
+          "url": "https://www.soleretriever.com/news/articles/kith-x-new-balance-992-made-in-usa-kithmas-preview"
+        }
+      ],
+      "firstSeen": "2026-12-09",
+      "updated": "2026-12-09T13:00:00Z"
     }
   ]
 }

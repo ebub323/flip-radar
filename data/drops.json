@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-09T13:00:00Z",
-  "summary": "Best flips: Air Jordan 4 \"BIN 23\" (Dec 26, mostly raffles; $355 → ~$600 on a reported 2,300-pair run), Nike Kobe 6 Protro \"Coals\" (Dec 25 on SNKRS, mailed-code early access from Dec 15; $190 → ~$300) and the Pokémon 30th Celebration UPC if MSRP stock appears ($179.99 → ~$310). New today: Corteiz confirmed the Shox R419 \"Black Widow\" for Dec 25 on corteiz.com via r419.com registration ($190 → ~$290, about $35 net so just short of a cop), and a Kith x New Balance 992 \"Kithmas\" is expected this month but looks like break-even. The Space Jam 11 (Dec 12) is a huge run, so its estimate was cut to ~$300, which is a loss after fees.",
+  "lastRun": "2026-12-10T13:00:00Z",
+  "summary": "Best flips: Air Jordan 4 \"BIN 23\" (Dec 26, $355 → ~$600 on a reported 2,300-pair run, mostly raffles) and the Pokémon 30th Celebration UPC whenever MSRP stock appears ($179.99 → ~$290, TCGplayer market about $270-$315). Changes today: the Free The Youth x Air Jordan 3 slipped to Jan 22, 2027, and the Kobe 6 \"Coals\" (Dec 25) was trimmed to ~$280 because Sneaker Files lists it as a general release; the Kobe AF1 Low \"Coals\" (Dec 15, $150) was added as a roughly break-even watch. The Corteiz Shox R419 \"Black Widow\" (Dec 25, $190 → ~$290) is still just short of a cop at about $35 net.",
   "drops": [
     {
       "brand": "Jordan",
@@ -116,9 +116,13 @@
         {
           "label": "Can You Kick It – Space Jam price history",
           "url": "https://www.canyoukicksit.com/blog/jordan-11-space-jam-price/"
+        },
+        {
+          "label": "GOAT release guide",
+          "url": "https://www.goat.com/editorial/air-jordan-11-retro-space-jam-2026-ct8012-900-release-guide"
         }
       ],
-      "updated": "2026-12-09T13:00:00Z",
+      "updated": "2026-12-10T13:00:00Z",
       "where": "Nike SNKRS, DICK'S, Foot Locker",
       "id": "aj11-space-jam-2026",
       "buyLinks": [
@@ -210,9 +214,13 @@
         {
           "label": "Sneakers Cartel",
           "url": "https://sneakerscartel.com/corteiz-x-nike-shox-r419-black-widow-confirmed-for-christmas-day/"
+        },
+        {
+          "label": "Sneaker News",
+          "url": "https://sneakernews.com/2026/10/19/corteiz-nike-shox-r419/"
         }
       ],
-      "updated": "2026-12-09T13:00:00Z",
+      "updated": "2026-12-10T13:00:00Z",
       "where": "Corteiz online only (register at r419.com first)",
       "id": "corteiz-shox-r419-black",
       "buyLinks": [
@@ -781,7 +789,7 @@
       "category": "Trading cards",
       "releaseDate": "",
       "retail": 179.99,
-      "estResale": 310,
+      "estResale": 290,
       "shipping": 10,
       "confidence": "medium",
       "hype": 5,
@@ -805,8 +813,8 @@
           "url": "https://www.target.com"
         }
       ],
-      "notes": "No Pokémon Center restock announced; Amazon has restocked dozens of times since Oct 19 but each lasts minutes, and Target/GameStop listings are above MSRP. Buy only at $179.99 MSRP for a quick flip.",
-      "resaleNote": "Swooper HQ shows TCGplayer market at ~$304 (Day) and ~$326 (Night) on Dec 4, and Amazon listed it at $309.99 on Dec 3; $310 blends both versions.",
+      "notes": "MSRP $179.99 each (Day/Night); some retailers list $249.99 or more. No confirmed Pokémon Center restock; Target last restocked around Nov 25.",
+      "resaleNote": "TCGplayer market cited by trackers at about $269 (Day) to $317 (Night) on Dec 9; third-party tracker figures, so treat as approximate.",
       "sources": [
         {
           "label": "Pokémon.com",
@@ -866,7 +874,7 @@
         }
       ],
       "firstSeen": "2026-11-19",
-      "updated": "2026-12-06T13:00:00Z"
+      "updated": "2026-12-10T13:00:00Z"
     },
     {
       "id": "pokemon-30th-celebration-binder",
@@ -997,7 +1005,7 @@
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-09T13:00:00Z"
+      "updated": "2026-12-10T13:00:00Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -1006,7 +1014,7 @@
       "collab": "Free The Youth",
       "sku": "IU0737-001",
       "category": "Sneakers",
-      "releaseDate": "2026-12-11",
+      "releaseDate": "2027-01-22",
       "retail": 225,
       "estResale": 300,
       "shipping": 15,
@@ -1020,7 +1028,7 @@
           "url": "https://www.nike.com/launch"
         }
       ],
-      "notes": "Ghana-based collective's first Jordan; Free The Youth drops it Dec 4, wider SNKRS/NBHD release Dec 11 (Sneaker Bar Detroit). Price still TBA (~$225 expected); thin margin unless supply is small.",
+      "notes": "Sneaker News and Hypebeast now report a January 22, 2027 release (delayed from December) via Free The Youth, SNKRS and select retailers; a second colorway is tied to Spring 2027.",
       "resaleNote": "Estimate based on recent collab AJ3s settling roughly $50–$100 over retail; no live market yet.",
       "sources": [
         {
@@ -1034,10 +1042,14 @@
         {
           "label": "Sneaker Bar Detroit",
           "url": "https://sneakerbardetroit.com/free-the-youth-air-jordan-3/"
+        },
+        {
+          "label": "Sneaker News",
+          "url": "https://sneakernews.com/2026/12/02/free-the-youth-ghana-air-jordan-3-iu0737-001/"
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-08T13:00:00Z"
+      "updated": "2026-12-10T13:00:00Z"
     },
     {
       "id": "gt-30th-dualsense",
@@ -1604,7 +1616,7 @@
       "category": "Sneakers",
       "releaseDate": "2026-12-25",
       "retail": 190,
-      "estResale": 300,
+      "estResale": 280,
       "shipping": 15,
       "confidence": "medium",
       "hype": 5,
@@ -1620,8 +1632,8 @@
           "url": "https://www.hibbett.com"
         }
       ],
-      "notes": "Dec 25 at $190 on SNKRS and select Nike Basketball retailers; some SNKRS members get mailed codes for a 24-hour early access window starting Dec 15. Family sizing and wider retail point to a bigger run, so treat it as a quick flip.",
-      "resaleNote": "Trimmed to $300 because of the general-release reports; Kobe 6 Protro holiday colorways have historically held well above $190 retail.",
+      "notes": "Dec 25 at 10am ET on SNKRS; Sole Retriever reports a mailed-code SNKRS early access from Dec 15 (unconfirmed by Nike). Quick flip at best.",
+      "resaleNote": "Holiday Kobe 6 Protros resell well, but Sneaker Files calls this a general release (SNKRS, Foot Locker, Hibbett, Shiekh), so the estimate is trimmed.",
       "sources": [
         {
           "label": "Sole Retriever",
@@ -1657,7 +1669,7 @@
         }
       ],
       "firstSeen": "2026-12-04",
-      "updated": "2026-12-09T13:00:00Z"
+      "updated": "2026-12-10T13:00:00Z"
     },
     {
       "id": "tekken-nike-am1-low-poly-combo",
@@ -1728,7 +1740,7 @@
           "url": "https://www.gamestop.com/gaming-accessories/controllers/nintendo-switch-2/products/nintendo-switch-2-pro-controller-the-legend-of-zelda---40th-anniversary-edition/20037855.html"
         }
       ],
-      "notes": "The Nintendo Store restocked it Dec 4 and sold out in about 15-20 minutes; Walmart and Best Buy restocks that week also sold out fast. Repeated restocks push resale down, so this is a thin quick flip at best.",
+      "notes": "My Nintendo Store restocked it at $99.99 on Dec 4 (sold out in about 15-20 minutes) and again Dec 5; restocks have come on weekdays, so set alerts.",
       "resaleNote": "eBay sales ran $170-$200 in September and StockX last sold at $184, but those were pre-restock; $150 assumes prices soften with new supply.",
       "sources": [
         {
@@ -1750,10 +1762,14 @@
         {
           "label": "Shattered – Dec 4 Nintendo Store restock window",
           "url": "https://shattered.io/zelda-switch-2-pro-controller-restock-my-nintendo-store-15-20-minutes-dec-6/"
+        },
+        {
+          "label": "The Shortcut restock tracker",
+          "url": "https://www.theshortcut.com/p/zelda-switch-2-pro-controller-restock-tracker"
         }
       ],
       "firstSeen": "2026-12-05",
-      "updated": "2026-12-07T13:00:00Z"
+      "updated": "2026-12-10T13:00:00Z"
     },
     {
       "id": "foamposite-one-mummy-2026",
@@ -2114,6 +2130,42 @@
       ],
       "firstSeen": "2026-12-09",
       "updated": "2026-12-09T13:00:00Z"
+    },
+    {
+      "id": "kobe-af1-low-protro-coals",
+      "name": "Kobe Air Force 1 Low Protro \"Coals\"",
+      "brand": "Nike",
+      "collab": "Kobe Bryant",
+      "sku": "IV4920-001",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-15",
+      "retail": 150,
+      "estResale": 195,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 3,
+      "method": "SNKRS",
+      "where": "Nike SNKRS and select Nike retailers",
+      "buyLinks": [
+        {
+          "label": "Nike SNKRS",
+          "url": "https://www.nike.com/launch"
+        }
+      ],
+      "notes": "Just Fresh Kicks reports Dec 15 at 10am ET for $150; Sneaker News earlier said no date was set, so confirm on SNKRS. Part of the Coals holiday pack, likely a sizeable run.",
+      "resaleNote": "Estimate based on earlier Kobe AF1 Low Protros trading modestly above retail; roughly break-even after fees.",
+      "sources": [
+        {
+          "label": "Just Fresh Kicks",
+          "url": "https://justfreshkicks.com/nike-kobe-air-force-1-low-protro-coals-iv4920-001/"
+        },
+        {
+          "label": "Sneaker Files",
+          "url": "https://www.sneakerfiles.com/nike-kobe-air-force-1-low-coals/"
+        }
+      ],
+      "firstSeen": "2026-12-10",
+      "updated": "2026-12-10T13:00:00Z"
     }
   ]
 }

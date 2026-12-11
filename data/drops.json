@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-10T13:00:00Z",
-  "summary": "Best flips: Air Jordan 4 \"BIN 23\" (Dec 26, $355 → ~$600 on a reported 2,300-pair run, mostly raffles) and the Pokémon 30th Celebration UPC whenever MSRP stock appears ($179.99 → ~$290, TCGplayer market about $270-$315). Changes today: the Free The Youth x Air Jordan 3 slipped to Jan 22, 2027, and the Kobe 6 \"Coals\" (Dec 25) was trimmed to ~$280 because Sneaker Files lists it as a general release; the Kobe AF1 Low \"Coals\" (Dec 15, $150) was added as a roughly break-even watch. The Corteiz Shox R419 \"Black Widow\" (Dec 25, $190 → ~$290) is still just short of a cop at about $35 net.",
+  "lastRun": "2026-12-11T13:00:00Z",
+  "summary": "Best flips: Air Jordan 4 \"BIN 23\" (Dec 26, $355 → ~$600, about $130 net on a reported 2,300-pair, mostly-raffle run) and the Pokémon 30th Celebration UPC whenever MSRP stock appears ($179.99 → ~$300, about $60 net; Walmart third-party sellers list $316-$339). Today the UPC estimate went up to $300, and the Lil Yachty Concrete Boys AF1 Mid (Dec 16-18, $140) was added as a break-even watch. The Air Jordan 11 \"Space Jam\" drops tomorrow (Dec 12) but its huge run makes it a pass at ~$300.",
   "drops": [
     {
       "brand": "Jordan",
@@ -57,7 +57,7 @@
       "name": "Air Jordan 11 \"Space Jam\" (2026)",
       "notes": "Dec 12 per Complex, Sneaker News and Nice Kicks (WWD says Dec 13), $235 on SNKRS and select retailers; huge holiday run, so a thin flip at best.",
       "releaseDate": "2026-12-12",
-      "resaleNote": "StockX asks on CT8012-900 sit around $273-$339 and GS pairs average $268; pre-release GOAT asks of $500+ are ignored, and the huge holiday run caps adult pairs near $300.",
+      "resaleNote": "StockX shows a $273 lowest ask and $312 last sale on CT8012-900 (3-month avg $345 on pre-release trades); the huge holiday run should pull pairs back to about $300.",
       "retail": 235,
       "sku": "CT8012-900",
       "sources": [
@@ -122,7 +122,7 @@
           "url": "https://www.goat.com/editorial/air-jordan-11-retro-space-jam-2026-ct8012-900-release-guide"
         }
       ],
-      "updated": "2026-12-10T13:00:00Z",
+      "updated": "2026-12-11T13:00:00Z",
       "where": "Nike SNKRS, DICK'S, Foot Locker",
       "id": "aj11-space-jam-2026",
       "buyLinks": [
@@ -460,7 +460,7 @@
       "hype": 5,
       "method": "FCFS",
       "where": "Nintendo Store, Best Buy, Target, Walmart",
-      "notes": "Nintendo restocked it on its US store on Dec 8 and it sold out within minutes again (limit one per customer); Nintendo says another restock comes in January 2027.",
+      "notes": "$519.99 at Nintendo, Amazon, Target and Walmart; trackers report frequent quick restocks (Amazon last on Dec 10), so retail is gettable but the spread is thin.",
       "resaleNote": "Reports put secondary prices near $900, but they come from smaller outlets; the estimate assumes prices soften once restocks land.",
       "sources": [
         {
@@ -494,6 +494,10 @@
         {
           "label": "Nintendo Insider – Dec 8 restock",
           "url": "https://nintendo-insider.com/zelda-switch-2-console-restocked-on-the-nintendo-store"
+        },
+        {
+          "label": "TrackaLacker restock",
+          "url": "https://www.trackalacker.com/articles/news/nintendo-switch-2-zelda-40th-anniversary-restock"
         }
       ],
       "buyLinks": [
@@ -515,7 +519,7 @@
         }
       ],
       "firstSeen": "2026-11-18",
-      "updated": "2026-12-08T13:00:00Z"
+      "updated": "2026-12-11T13:00:00Z"
     },
     {
       "id": "lego-city-tower",
@@ -789,7 +793,7 @@
       "category": "Trading cards",
       "releaseDate": "",
       "retail": 179.99,
-      "estResale": 290,
+      "estResale": 300,
       "shipping": 10,
       "confidence": "medium",
       "hype": 5,
@@ -813,8 +817,8 @@
           "url": "https://www.target.com"
         }
       ],
-      "notes": "MSRP $179.99 each (Day/Night); some retailers list $249.99 or more. No confirmed Pokémon Center restock; Target last restocked around Nov 25.",
-      "resaleNote": "TCGplayer market cited by trackers at about $269 (Day) to $317 (Night) on Dec 9; third-party tracker figures, so treat as approximate.",
+      "notes": "MSRP $179.99 each (Day/Night); Amazon's $179.99 listing has restocked repeatedly since Oct 19, while Walmart third-party sellers list about $316-$339. No Pokémon Center restock date announced.",
+      "resaleNote": "Amazon (Dec 3) and Walmart third-party listings sit around $310-$339 and TCGplayer market about $270-$315, so ~$300 is a mid estimate; tracker/press figures, treat as approximate.",
       "sources": [
         {
           "label": "Pokémon.com",
@@ -871,10 +875,14 @@
         {
           "label": "Archyde – Amazon restock above market",
           "url": "https://www.archyde.com/amazon-restocks-pokemon-tcg-30th-celebration-ultra-premium-collection-above-market-price/"
+        },
+        {
+          "label": "Yahoo Shopping – Walmart restock",
+          "url": "https://shopping.yahoo.com/toys-games/articles/pok-mon-tcg-30th-celebration-112136360.html"
         }
       ],
       "firstSeen": "2026-11-19",
-      "updated": "2026-12-10T13:00:00Z"
+      "updated": "2026-12-11T13:00:00Z"
     },
     {
       "id": "pokemon-30th-celebration-binder",
@@ -1002,10 +1010,14 @@
         {
           "label": "GOAT release guide",
           "url": "https://www.goat.com/editorial/air-jordan-4-premio-bin-23-ja3588-200-release-guide"
+        },
+        {
+          "label": "Yahoo Shopping – BIN 23",
+          "url": "https://shopping.yahoo.com/style/shoes/articles/air-jordan-4-bin-23-165046298.html"
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-10T13:00:00Z"
+      "updated": "2026-12-11T13:00:00Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -1124,7 +1136,7 @@
         }
       ],
       "notes": "The Shortcut reported Best Buy would restock the X25 Limited Edition, but the piece is about four weeks old and no December date is confirmed; watch Best Buy.",
-      "resaleNote": "Reseller-focused sites report sealed X25s selling ~$1,500–$1,800 (asks up to $2,500+); weak sources, so the estimate is held at a conservative $1,450.",
+      "resaleNote": "eBay in-hand X25 listings sold around $1,450-$1,600 in mid/late November (seller listings, not verified final prices); estimate kept at $1,450.",
       "sources": [
         {
           "label": "Gizmodo",
@@ -1157,10 +1169,14 @@
         {
           "label": "The Shortcut – X25 restock",
           "url": "https://www.theshortcut.com/p/xbox-series-x25-limited-edition-restock-amazon-invites-still-open-as-best-buy-sells-out"
+        },
+        {
+          "label": "eBay – X25 in-hand listing",
+          "url": "https://www.ebay.com/itm/137930314510"
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-12-05T13:00:00Z"
+      "updated": "2026-12-11T13:00:00Z"
     },
     {
       "id": "aj4-pink-thunder",
@@ -2152,7 +2168,7 @@
           "url": "https://www.nike.com/launch"
         }
       ],
-      "notes": "Just Fresh Kicks reports Dec 15 at 10am ET for $150; Sneaker News earlier said no date was set, so confirm on SNKRS. Part of the Coals holiday pack, likely a sizeable run.",
+      "notes": "Just Fresh Kicks reports Dec 15 at 10am ET for $150, but Sneaker Files only says December and the Kobe AD Protro \"Coals\" is also tied to Dec 15, so confirm on SNKRS. Likely a sizeable run.",
       "resaleNote": "Estimate based on earlier Kobe AF1 Low Protros trading modestly above retail; roughly break-even after fees.",
       "sources": [
         {
@@ -2162,10 +2178,58 @@
         {
           "label": "Sneaker Files",
           "url": "https://www.sneakerfiles.com/nike-kobe-air-force-1-low-coals/"
+        },
+        {
+          "label": "House of Heat – Kobe AD Protro Coals",
+          "url": "https://houseofheat.co/nike/nike-kobe-ad-protro-coals-io8233-002"
         }
       ],
       "firstSeen": "2026-12-10",
-      "updated": "2026-12-10T13:00:00Z"
+      "updated": "2026-12-11T13:00:00Z"
+    },
+    {
+      "id": "lil-yachty-concrete-boys-af1-mid-red-blue",
+      "name": "Lil Yachty x Nike Air Force 1 Mid \"Concrete Boys\" (Team Scarlet/Deep Royal Blue)",
+      "brand": "Nike",
+      "collab": "Lil Yachty / Concrete Boys",
+      "sku": "IW9834-600",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-16",
+      "retail": 140,
+      "estResale": 190,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 3,
+      "method": "SNKRS",
+      "where": "Nike SNKRS and select retailers",
+      "buyLinks": [
+        {
+          "label": "Nike SNKRS",
+          "url": "https://www.nike.com/launch"
+        }
+      ],
+      "notes": "Reported Dec 16 by GOAT/SNKR Empire, Dec 18 by Sneaker Files and Sole Retriever; Nike hasn't confirmed. Fourth Concrete Boys AF1 collab; the earlier black/yellow Mid was a 1,000-pair ComplexCon exclusive, this one looks wider.",
+      "resaleNote": "Guess based on earlier Concrete Boys AF1s trading modestly over retail; no live StockX sales on IW9834-600 yet, so roughly break-even watch.",
+      "sources": [
+        {
+          "label": "House of Heat",
+          "url": "https://houseofheat.co/nike/lil-yachty-nike-air-force-1-mid-concrete-boys-red-blue-iw9834-600"
+        },
+        {
+          "label": "Sole Retriever",
+          "url": "https://www.soleretriever.com/sneaker-release-dates/nike/nike-air-force-1/nike-air-force-1-mid-lil-yachty-team-scarlet-royal-blue-iw9834-600"
+        },
+        {
+          "label": "Sneaker Files",
+          "url": "https://www.sneakerfiles.com/lil-yachty-concrete-boys-nike-us-force-1-mid-red-blue/"
+        },
+        {
+          "label": "StockX",
+          "url": "https://stockx.com/nike-air-force-1-mid-lil-yachty-concrete-boys-scarlet-deep-royal-blue"
+        }
+      ],
+      "firstSeen": "2026-12-11",
+      "updated": "2026-12-11T13:00:00Z"
     }
   ]
 }

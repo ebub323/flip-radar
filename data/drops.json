@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-14T13:30:43Z",
-  "summary": "Best flips: the Xbox Series X25 ($899.99 → ~$1,400, about $220 net) if Best Buy or Amazon picks you for an invite, and the Air Jordan 4 \"BIN 23\" (Dec 26, $355 → ~$600, about $130 net, very low raffle odds). Easiest to try this week is the Lil Yachty Us Force 1 Mid on Dec 16 ($140 → ~$240, about $45 net), trimmed because it now looks like a wider launch. New on the watch list: Target's $30 NeeDoh lava lamp (~$180, about $106 net), but it's out of stock online, so you'd need to catch a store restock.",
+  "lastRun": "2026-12-15T14:06:45Z",
+  "summary": "Best flips: the Xbox Series X25 ($899.99 → ~$1,400, about $220 net), now back in limited stock through a Best Buy invite-only sale, and the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$600, about $130 net, mostly raffles with very low odds). Easiest this week is the Lil Yachty Air Force 1 Mid on Dec 16 ($140 → ~$240, about $45 net). New today: the Kyle Wilson Nike SB Air Max 95 (Dec 19 on SNKRS, $190), listed as a watch only because the margin looks thin.",
   "drops": [
     {
       "brand": "Jordan",
@@ -276,7 +276,7 @@
           "url": "https://www.slnofficial.com/post/nike-and-homerun-release-the-air-trainer-sc-low-in-black-and-white-on-december-17"
         }
       ],
-      "updated": "2026-12-14T13:30:43Z",
+      "updated": "2026-12-15T14:06:45Z",
       "where": "Nike SNKRS, HOMERUN NYC",
       "id": "homerun-airtrainer-sc",
       "buyLinks": [
@@ -804,7 +804,7 @@
           "url": "https://www.nike.com/launch"
         }
       ],
-      "notes": "Dec 26 at $355 through SNKRS and a few select retailers, mostly by raffle. Reported as 2,300 individually numbered pairs, so the odds are very low. Jordan Brand has shown the shoe but not confirmed the date or price.",
+      "notes": "Dec 26 at $355; reports put the run around 2,300 pairs, almost all via raffle on SNKRS and Tier-0 shops (Solebox, BSTN, END). Quick flip if you win, but odds are very low.",
       "resaleNote": "StockX trades sit around $680 with a $655 low over 37 pre-release sales, and GOAT starts at $602; held at $600 because early prices usually fall after launch.",
       "sources": [
         {
@@ -866,10 +866,14 @@
         {
           "label": "Yahoo Shopping – BIN 23",
           "url": "https://shopping.yahoo.com/style/shoes/articles/air-jordan-4-bin-23-165046298.html"
+        },
+        {
+          "label": "Kicks Under Cost",
+          "url": "https://kicksundercost.com/news/air-jordan-4-bin-23-release-2026"
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-15T14:06:45Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -1052,7 +1056,7 @@
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-15T14:06:45Z"
     },
     {
       "id": "aj4-pink-thunder",
@@ -1104,7 +1108,7 @@
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-15T14:06:45Z"
     },
     {
       "id": "aj8-knicks-2026",
@@ -2162,7 +2166,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-15T14:06:45Z"
     },
     {
       "collab": "Virgil Abloh Archive",
@@ -2872,7 +2876,43 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-15T14:06:45Z"
+    },
+    {
+      "id": "kyle-wilson-sb-am95",
+      "name": "Nike SB Air Max 95 \"Kyle Wilson\"",
+      "brand": "Nike SB",
+      "collab": "Kyle Wilson",
+      "sku": "HF7545-003",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-19",
+      "retail": 190,
+      "estResale": 250,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 3,
+      "method": "SNKRS",
+      "where": "Select skate shops Dec 15, then SNKRS Dec 19",
+      "buyLinks": [
+        {
+          "label": "Nike SNKRS",
+          "url": "https://www.nike.com/launch/t/kyle-wilson-x-nike-sb-air-max-95-blackstadium-greenlight-lemon-twistvarsity-maize-na"
+        }
+      ],
+      "notes": "Skate shops got it Dec 15; the wider SNKRS drop is Dec 19. SB pro colorways on the AM95 sell steadily but the run looks fairly wide, so the margin is thin.",
+      "resaleNote": "Estimate based on earlier SB Air Max 95 collabs settling modestly above retail; no post-release sales yet.",
+      "sources": [
+        {
+          "label": "Sneaker Bar Detroit",
+          "url": "https://sneakerbardetroit.com/kyle-wilson-nike-sb-air-max-95-black-varsity-maize-hf7545-003/"
+        },
+        {
+          "label": "Sneaker News",
+          "url": "https://sneakernews.com/2026/10/19/kyle-wilson-nike-sb-air-max-95-hf7545-003/"
+        }
+      ],
+      "firstSeen": "2026-12-15",
+      "updated": "2026-12-15T14:06:45Z"
     }
   ]
 }

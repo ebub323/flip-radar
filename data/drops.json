@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-15T14:06:45Z",
-  "summary": "Best flips: the Xbox Series X25 ($899.99 → ~$1,400, about $220 net), now back in limited stock through a Best Buy invite-only sale, and the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$600, about $130 net, mostly raffles with very low odds). Easiest this week is the Lil Yachty Air Force 1 Mid on Dec 16 ($140 → ~$240, about $45 net). New today: the Kyle Wilson Nike SB Air Max 95 (Dec 19 on SNKRS, $190), listed as a watch only because the margin looks thin.",
+  "lastRun": "2026-12-16T14:41:57Z",
+  "summary": "Best flips: the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$600, about $130 net, ~2,300 pairs mostly by raffle) and the Xbox Series X25 restock watch ($899.99 → ~$1,400, about $220 net, Best Buy invite-only). Easiest today is the Lil Yachty Air Force 1 Mid on SNKRS (Dec 16, $140 → ~$260, about $60 net). The Kobe 6 Protro \"Coals\" (Dec 25, $190 → ~$300) is just under the cop line at about $44 net; the Corteiz Shox R419 \"Black Widow\" (Dec 25) looks near break-even.",
   "drops": [
     {
       "brand": "Jordan",
@@ -230,9 +230,13 @@
         {
           "label": "The Sole Supplier",
           "url": "https://thesolesupplier.co.uk/news/corteiz-and-nike-lock-in-a-christmas-day-drop-for-the-shox-r419-black-widow/"
+        },
+        {
+          "label": "Corteiz Community",
+          "url": "https://corteizcommunity.com/news/corteiz-nike-shox-r419-black-widow-release-date/"
         }
       ],
-      "updated": "2026-12-14T13:30:43Z",
+      "updated": "2026-12-16T14:41:57Z",
       "where": "Corteiz online only (register at r419.com first)",
       "id": "corteiz-shox-r419-black",
       "buyLinks": [
@@ -287,41 +291,6 @@
       ],
       "shipping": 15,
       "sku": "IV5571-001"
-    },
-    {
-      "brand": "Nike",
-      "category": "Sneakers",
-      "collab": "",
-      "confidence": "low",
-      "estResale": 205,
-      "firstSeen": "2026-11-18",
-      "hype": 2,
-      "method": "FCFS",
-      "name": "LeBron 24 \"Chosen 1s\"",
-      "notes": "General release signature shoe.",
-      "releaseDate": "2026-12-01",
-      "resaleNote": "Signature basketball GRs usually trade at or below retail.",
-      "retail": 200,
-      "sources": [
-        {
-          "label": "Sneaker Files calendar",
-          "url": "https://www.sneakerfiles.com/release-dates/"
-        }
-      ],
-      "updated": "2026-11-30T13:00:00Z",
-      "where": "Nike, Foot Locker",
-      "id": "lebron24-chosen1",
-      "buyLinks": [
-        {
-          "label": "Nike SNKRS",
-          "url": "https://www.nike.com/launch"
-        },
-        {
-          "label": "Foot Locker",
-          "url": "https://www.footlocker.com"
-        }
-      ],
-      "shipping": 15
     },
     {
       "brand": "adidas",
@@ -804,7 +773,7 @@
           "url": "https://www.nike.com/launch"
         }
       ],
-      "notes": "Dec 26 at $355; reports put the run around 2,300 pairs, almost all via raffle on SNKRS and Tier-0 shops (Solebox, BSTN, END). Quick flip if you win, but odds are very low.",
+      "notes": "Dec 26 at $355 (Kicksupply still calls date and price reported, not confirmed); about 2,300 numbered pairs, almost all via raffle on SNKRS and Tier-0 shops (Solebox, BSTN, END). Quick flip if you win, but odds are very low.",
       "resaleNote": "StockX trades sit around $680 with a $655 low over 37 pre-release sales, and GOAT starts at $602; held at $600 because early prices usually fall after launch.",
       "sources": [
         {
@@ -870,10 +839,14 @@
         {
           "label": "Kicks Under Cost",
           "url": "https://kicksundercost.com/news/air-jordan-4-bin-23-release-2026"
+        },
+        {
+          "label": "Kicksupply – holiday Jordan guide",
+          "url": "https://www.kicksupply.com/stories/holiday-2026-jordan-release-guide"
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-15T14:06:45Z"
+      "updated": "2026-12-16T14:41:57Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -1088,7 +1061,7 @@
         }
       ],
       "notes": "Confirmed for Dec 19 at $220 in women's-exclusive sizing (Sneaker News lists $215). Wide Jordan holiday release, so a watch rather than a cop.",
-      "resaleNote": "StockX shows a $250 last sale and a $267 average over 66 pre-release sales; a loss after fees.",
+      "resaleNote": "StockX shows a $265 last sale and a $253 three-month average; a loss after fees at $220 retail.",
       "sources": [
         {
           "label": "StockX",
@@ -1105,10 +1078,14 @@
         {
           "label": "Nice Kicks",
           "url": "https://www.nicekicks.com/air-jordan-release-dates/"
+        },
+        {
+          "label": "Complex – release guide Dec 14",
+          "url": "https://www.complex.com/sneakers/a/victor-deng/sneaker-release-guide-12-14-26-nike-foamposite-pro-dr-doom"
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-12-15T14:06:45Z"
+      "updated": "2026-12-16T14:41:57Z"
     },
     {
       "id": "aj8-knicks-2026",
@@ -1514,7 +1491,7 @@
         }
       ],
       "notes": "Dec 25 at 10am ET on SNKRS and at select Nike Basketball retailers. Members who were mailed a holiday card with a code get a 24-hour early window starting Dec 15. Quick flip at best.",
-      "resaleNote": "StockX shows a $385 last sale and a $325 highest bid over 92 pre-release sales (undated snapshot); $300 allows for a wide holiday release.",
+      "resaleNote": "StockX asks were around $320–325 as of Dec 14 (earlier last sale $563, likely an early-access outlier); $300 allows for the wide Christmas release.",
       "sources": [
         {
           "label": "CartTactic",
@@ -1555,10 +1532,14 @@
         {
           "label": "Sneaker Bar Detroit",
           "url": "https://sneakerbardetroit.com/nike-kobe-6-protro-coals/"
+        },
+        {
+          "label": "Nike Shoe Bot – Kobe 6 Coals",
+          "url": "https://www.nikeshoebot.com/kobe-6-coals/"
         }
       ],
       "firstSeen": "2026-12-04",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-16T14:41:57Z"
     },
     {
       "id": "tekken-nike-am1-low-poly-combo",
@@ -1582,7 +1563,7 @@
         }
       ],
       "notes": "Dec 18 at $160 through a SNKRS Reserve pre-order, per Sole Retriever. Reserve releases can be made to demand, which would cap resale.",
-      "resaleNote": "Sole Retriever showed live asks of $451 and $631, but those are pre-release asks with no confirmed sales; heavily discounted.",
+      "resaleNote": "The sister \"King\" pair (atmos exclusive, Dec 10, $160) shows a single StockX sale at $321 and a $295 top bid; the Low Poly is a SNKRS Reserve pre-order with likely more pairs, so held at $215.",
       "sources": [
         {
           "label": "Stupid Dope",
@@ -1603,10 +1584,18 @@
         {
           "label": "Sneaker Files",
           "url": "https://www.sneakerfiles.com/tekken-nike-air-max-1-king-combo/"
+        },
+        {
+          "label": "Sneaker News – King via atmos",
+          "url": "https://sneakernews.com/2026/12/09/tekken-nike-air-max-1-atmos-release-info/"
+        },
+        {
+          "label": "StockX – King comp",
+          "url": "https://stockx.com/nike-air-max-1-tekken-8-low-poly-combo-king"
         }
       ],
       "firstSeen": "2026-12-04",
-      "updated": "2026-12-13T13:42:07Z"
+      "updated": "2026-12-16T14:41:57Z"
     },
     {
       "id": "switch2-zelda-40th-pro-controller",
@@ -2121,7 +2110,7 @@
       "category": "Sneakers",
       "releaseDate": "2026-12-16",
       "retail": 140,
-      "estResale": 240,
+      "estResale": 260,
       "shipping": 15,
       "confidence": "low",
       "hype": 4,
@@ -2138,7 +2127,7 @@
         }
       ],
       "notes": "Dec 16 at 10am ET for $140 on SNKRS, plus select shops such as Lapstone & Hammer. Just Drops lists it as a Let Everyone Order launch, which usually means more pairs, so sell in the first days. Sneaker Files still says Dec 18.",
-      "resaleNote": "Lowest asks are $422 on GOAT (Dec 13) and $443 on Flight Club, but those are pre-release asks; StockX trades had already dipped to $250, so cut to $240 for the wider launch.",
+      "resaleNote": "StockX on release day shows a $349 lowest ask, $365 last sale and a $300 top bid; set at $260 to allow for the wider Let Everyone Order launch.",
       "sources": [
         {
           "label": "Just Drops",
@@ -2163,10 +2152,14 @@
         {
           "label": "StockX",
           "url": "https://stockx.com/nike-air-force-1-mid-lil-yachty-concrete-boys-scarlet-deep-royal-blue"
+        },
+        {
+          "label": "News USA Today – Dec 16 drop",
+          "url": "https://news-usa.today/concrete-boys-x-nike-air-force-1-mid-forever-i-love-atlanta-drops-dec-16-for-140/"
         }
       ],
       "firstSeen": "2026-12-11",
-      "updated": "2026-12-15T14:06:45Z"
+      "updated": "2026-12-16T14:41:57Z"
     },
     {
       "collab": "Virgil Abloh Archive",

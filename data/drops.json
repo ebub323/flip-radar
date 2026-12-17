@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-16T14:41:57Z",
-  "summary": "Best flips: the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$600, about $130 net, ~2,300 pairs mostly by raffle) and the Xbox Series X25 restock watch ($899.99 → ~$1,400, about $220 net, Best Buy invite-only). Easiest today is the Lil Yachty Air Force 1 Mid on SNKRS (Dec 16, $140 → ~$260, about $60 net). The Kobe 6 Protro \"Coals\" (Dec 25, $190 → ~$300) is just under the cop line at about $44 net; the Corteiz Shox R419 \"Black Widow\" (Dec 25) looks near break-even.",
+  "lastRun": "2026-12-17T13:02:25Z",
+  "summary": "Best flips: the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$560, about $94 net, ~2,300 pairs mostly by raffle) and the Xbox Series X25 invite restocks ($899.99 → ~$1,400, about $220 net). The Kobe 6 Protro \"Coals\" (Dec 25, $190 → ~$300) is just over the profit line at about $44 net but under 20% ROI; the Corteiz Shox R419 \"Black Widow\" (Dec 25) looks near break-even. New today: Lil Uzi Vert x Vans (Dec 17, small margin) and the Kobe 5 Protro \"Eagles\" (Jan 16); Zelda Switch 2 resale is softening after repeated Nintendo Store restocks.",
   "drops": [
     {
       "brand": "Jordan",
@@ -234,9 +234,13 @@
         {
           "label": "Corteiz Community",
           "url": "https://corteizcommunity.com/news/corteiz-nike-shox-r419-black-widow-release-date/"
+        },
+        {
+          "label": "Men's Journal",
+          "url": "https://www.mensjournal.com/style/corteiz-nike-shox-r419-black-widow-release-date-history"
         }
       ],
-      "updated": "2026-12-16T14:41:57Z",
+      "updated": "2026-12-17T13:02:25Z",
       "where": "Corteiz online only (register at r419.com first)",
       "id": "corteiz-shox-r419-black",
       "buyLinks": [
@@ -262,7 +266,7 @@
       "hype": 3,
       "method": "SNKRS",
       "name": "Air Trainer SC Low",
-      "notes": "Moved to Dec 17 at $120 on Nike's launch page. Calendars disagree on the time (10am or 3pm ET), so check the app. Small-shop collab, but SNKRS stock could thin the margin.",
+      "notes": "Releases today (Dec 17) at $120 on SNKRS; check the app for the exact time. Small-shop collab, but SNKRS stock could thin the margin.",
       "releaseDate": "2026-12-17",
       "resaleNote": "StockX shows only two pre-release sales, both at $349; that's too few to trust, so this is cut to $185.",
       "retail": 120,
@@ -280,7 +284,7 @@
           "url": "https://www.slnofficial.com/post/nike-and-homerun-release-the-air-trainer-sc-low-in-black-and-white-on-december-17"
         }
       ],
-      "updated": "2026-12-15T14:06:45Z",
+      "updated": "2026-12-17T13:02:25Z",
       "where": "Nike SNKRS, HOMERUN NYC",
       "id": "homerun-airtrainer-sc",
       "buyLinks": [
@@ -331,14 +335,14 @@
       "category": "Tech",
       "releaseDate": "",
       "retail": 519.99,
-      "estResale": 700,
+      "estResale": 650,
       "shipping": 20,
       "confidence": "low",
       "hype": 5,
       "method": "FCFS",
       "where": "Nintendo Store, Best Buy, Target, Walmart",
-      "notes": "$519.99 in brief restocks; the Nintendo Store sold out within minutes about a week ago. Nintendo says more stock is coming in January 2027, so any premium should shrink.",
-      "resaleNote": "Resell Calendar cites an average near $750 and PriceCharting eBay listings run about $600-$800; $700 allows for continued restocks.",
+      "notes": "$519.99 in brief restocks; the Nintendo Store sold out within minutes about a week ago. Nintendo says more stock is coming in January 2027, so any premium should shrink. The Shortcut counted 10 Nintendo Store restocks between Dec 7 and Dec 10, each lasting about 20 minutes, so supply is loosening.",
+      "resaleNote": "Cut to $650 because frequent Nintendo Store restocks (10 in four days, per The Shortcut) are pulling resale down from earlier highs.",
       "sources": [
         {
           "label": "Restockd tracker",
@@ -400,7 +404,7 @@
         }
       ],
       "firstSeen": "2026-11-18",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-17T13:02:25Z"
     },
     {
       "id": "lego-city-tower",
@@ -761,7 +765,7 @@
       "category": "Sneakers",
       "releaseDate": "2026-12-26",
       "retail": 355,
-      "estResale": 600,
+      "estResale": 560,
       "shipping": 15,
       "confidence": "low",
       "hype": 4,
@@ -774,7 +778,7 @@
         }
       ],
       "notes": "Dec 26 at $355 (Kicksupply still calls date and price reported, not confirmed); about 2,300 numbered pairs, almost all via raffle on SNKRS and Tier-0 shops (Solebox, BSTN, END). Quick flip if you win, but odds are very low.",
-      "resaleNote": "StockX trades sit around $680 with a $655 low over 37 pre-release sales, and GOAT starts at $602; held at $600 because early prices usually fall after launch.",
+      "resaleNote": "StockX pre-release trades sat around $655-680, but outlets split on demand (Athlon expects weak resale, Yahoo expects day-one markups); trimmed to $560 to allow for a post-launch slide.",
       "sources": [
         {
           "label": "GOAT listing",
@@ -843,10 +847,18 @@
         {
           "label": "Kicksupply – holiday Jordan guide",
           "url": "https://www.kicksupply.com/stories/holiday-2026-jordan-release-guide"
+        },
+        {
+          "label": "Stupid Dope – 2,300 pairs",
+          "url": "https://stupiddope.com/2026/12/air-jordan-4-bin-23-goes-western-with-only-2300-pairs-in-the-run/"
+        },
+        {
+          "label": "SiteSupply",
+          "url": "https://sitesupply.co/releases/air-jordan-4-retro-og-bin-23-ja3588-200"
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-16T14:41:57Z"
+      "updated": "2026-12-17T13:02:25Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -968,7 +980,7 @@
           "url": "https://www.bestbuy.com"
         }
       ],
-      "notes": "Best Buy and Amazon are still taking invite requests at $899.99. Asking costs nothing, and Best Buy gives chosen buyers 24 hours to purchase, but invites aren't guaranteed. Only 25,000 numbered units exist, so it's a quick flip if you get in.",
+      "notes": "Best Buy ran another invite-only restock around Dec 10-12 at $899.99 (24 hours to buy once invited); Amazon invite requests reported still open. Only 25,000 numbered units exist, so it's a quick flip if you get in.",
       "resaleNote": "Resell Calendar (Dec 14) puts recent eBay sales at $1,200-$1,500, and StockX showed a $1,387 three-month average when last checked.",
       "sources": [
         {
@@ -1026,10 +1038,14 @@
         {
           "label": "Resell Calendar: Best Buy invites (Dec 14)",
           "url": "https://resellcalendar.com/news/news/xbox-x25-anniversary-restock-best-buy-reseller/"
+        },
+        {
+          "label": "Zalebs – Dec 11-12 Best Buy invites",
+          "url": "https://zalebs.com/games/xbox-series-x25-restock-runs-december-1112-through-best-buy-invites/"
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-12-15T14:06:45Z"
+      "updated": "2026-12-17T13:02:25Z"
     },
     {
       "id": "aj4-pink-thunder",
@@ -1491,7 +1507,7 @@
         }
       ],
       "notes": "Dec 25 at 10am ET on SNKRS and at select Nike Basketball retailers. Members who were mailed a holiday card with a code get a 24-hour early window starting Dec 15. Quick flip at best.",
-      "resaleNote": "StockX asks were around $320–325 as of Dec 14 (earlier last sale $563, likely an early-access outlier); $300 allows for the wide Christmas release.",
+      "resaleNote": "StockX asks still swing from about $254 to $400+ before release (Dec 17 snapshots); $300 allows for the wide Christmas release.",
       "sources": [
         {
           "label": "CartTactic",
@@ -1536,10 +1552,14 @@
         {
           "label": "Nike Shoe Bot – Kobe 6 Coals",
           "url": "https://www.nikeshoebot.com/kobe-6-coals/"
+        },
+        {
+          "label": "Sports Illustrated",
+          "url": "https://www.si.com/fannation/sneakers/news/nike-kobe-6-coals-drops-on-christmas-day"
         }
       ],
       "firstSeen": "2026-12-04",
-      "updated": "2026-12-16T14:41:57Z"
+      "updated": "2026-12-17T13:02:25Z"
     },
     {
       "id": "tekken-nike-am1-low-poly-combo",
@@ -1611,7 +1631,7 @@
       "confidence": "low",
       "hype": 3,
       "method": "FCFS",
-      "where": "Nintendo Store (restocked Dec 5); watch Best Buy, Target and GameStop",
+      "where": "Nintendo Store (restocked Dec 4 and Dec 8); watch Best Buy, Target and GameStop",
       "buyLinks": [
         {
           "label": "Best Buy",
@@ -1626,7 +1646,7 @@
           "url": "https://www.gamestop.com/gaming-accessories/controllers/nintendo-switch-2/products/nintendo-switch-2-pro-controller-the-legend-of-zelda---40th-anniversary-edition/20037855.html"
         }
       ],
-      "notes": "My Nintendo Store restocked it at $99.99 on Dec 4 (sold out in about 15-20 minutes) and again Dec 5; restocks have come on weekdays, so set alerts.",
+      "notes": "My Nintendo Store restocked it at $99.99 on Dec 4 (about 15-20 minutes) and again Dec 8; restocks keep coming on weekdays, so set alerts, but frequent restocks are softening resale.",
       "resaleNote": "eBay sales ran $170-$200 in September and StockX last sold at $184, but those were pre-restock; $150 assumes prices soften with new supply.",
       "sources": [
         {
@@ -1655,7 +1675,7 @@
         }
       ],
       "firstSeen": "2026-12-05",
-      "updated": "2026-12-12T13:27:05Z"
+      "updated": "2026-12-17T13:02:25Z"
     },
     {
       "id": "foamposite-one-mummy-2026",
@@ -2906,6 +2926,98 @@
       ],
       "firstSeen": "2026-12-15",
       "updated": "2026-12-15T14:06:45Z"
+    },
+    {
+      "id": "lil-uzi-vert-vans-old-skool-36-pink-cosmos",
+      "name": "Vans LX Old Skool 36 & Authentic 44 \"Pink Cosmos\"",
+      "brand": "Vans",
+      "collab": "Lil Uzi Vert",
+      "sku": "VN0010X23TG",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-17",
+      "retail": 110,
+      "estResale": 175,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 3,
+      "method": "FCFS",
+      "where": "vans.com and select Vans retailers worldwide (Authentic 44 LX $100, Old Skool 36 LX $110)",
+      "buyLinks": [
+        {
+          "label": "Vans – Vans x Lil Uzi Vert",
+          "url": "https://www.vans.com/en-us/news/vans-x-lil-uzi-vert"
+        }
+      ],
+      "notes": "Lil Uzi Vert's first Vans collection drops today (Dec 17) on vans.com and at select retailers. Vans runs are usually large, so treat it as a small quick flip at best.",
+      "resaleNote": "StockX shows a $196 average and a $149-$375 range on the Old Skool, but those are thin pre-release sales; cut to $175 for Vans-size supply.",
+      "sources": [
+        {
+          "label": "Sneaker News",
+          "url": "https://sneakernews.com/2026/12/14/lil-uzi-vert-vans-authentic-old-skool/"
+        },
+        {
+          "label": "StockX – Old Skool 36",
+          "url": "https://stockx.com/vans-lx-old-skool-36-lil-uzi-vert-white-pink-cosmos"
+        },
+        {
+          "label": "StockX – Authentic 44",
+          "url": "https://stockx.com/vans-lx-authentic-44-lil-uzi-vert-pink-cosmos"
+        },
+        {
+          "label": "Vans",
+          "url": "https://www.vans.com/en-us/news/vans-x-lil-uzi-vert"
+        },
+        {
+          "label": "Hypebae",
+          "url": "https://hypebae.com/2026/12/vans-lil-uzi-vert-collab-authetic-44-lx-old-skool-36-sneakers-info-where-to-buy"
+        }
+      ],
+      "firstSeen": "2026-12-17",
+      "updated": "2026-12-17T13:02:25Z"
+    },
+    {
+      "id": "kobe5-protro-eagles",
+      "name": "Nike Kobe 5 Protro \"Eagles\"",
+      "brand": "Nike",
+      "collab": "",
+      "sku": "JF1792-300",
+      "category": "Sneakers",
+      "releaseDate": "2027-01-16",
+      "retail": 200,
+      "estResale": 265,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 3,
+      "method": "SNKRS",
+      "where": "Nike SNKRS and select Nike Basketball retailers",
+      "buyLinks": [
+        {
+          "label": "Nike SNKRS",
+          "url": "https://www.nike.com/launch"
+        }
+      ],
+      "notes": "Reported for Jan 16, 2027 at $200 (House of Heat says $190); not an official Eagles collab. Kobe Protros usually move, but this looks like a regular-size run, so margin is thin.",
+      "resaleNote": "Based on general Kobe Protro resale (Kobe 6s often near double retail, Kobe 5 GRs much lower); held at $265 until StockX data appears.",
+      "sources": [
+        {
+          "label": "Sneaker News",
+          "url": "https://sneakernews.com/2026/10/20/nike-kobe-5-protro-eagles-jf1792-300/"
+        },
+        {
+          "label": "Sole Retriever",
+          "url": "https://www.soleretriever.com/news/articles/nike-kobe-5-protro-eagles-in-hand-images"
+        },
+        {
+          "label": "Sneaker Files",
+          "url": "https://www.sneakerfiles.com/nike-kobe-5-protro-philadelphia-eagles/"
+        },
+        {
+          "label": "House of Heat",
+          "url": "https://houseofheat.co/nike/nike-kobe-5-protro-eagles-jf1792-300"
+        }
+      ],
+      "firstSeen": "2026-12-17",
+      "updated": "2026-12-17T13:02:25Z"
     }
   ]
 }

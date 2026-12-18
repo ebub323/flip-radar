@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-17T13:02:25Z",
-  "summary": "Best flips: the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$560, about $94 net, ~2,300 pairs mostly by raffle) and the Xbox Series X25 invite restocks ($899.99 → ~$1,400, about $220 net). The Kobe 6 Protro \"Coals\" (Dec 25, $190 → ~$300) is just over the profit line at about $44 net but under 20% ROI; the Corteiz Shox R419 \"Black Widow\" (Dec 25) looks near break-even. New today: Lil Uzi Vert x Vans (Dec 17, small margin) and the Kobe 5 Protro \"Eagles\" (Jan 16); Zelda Switch 2 resale is softening after repeated Nintendo Store restocks.",
+  "lastRun": "2026-12-18T14:08:58Z",
+  "summary": "Best flips: the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$560, about $94 net, ~2,300 pairs mostly by raffle) and the Xbox Series X25 invite restocks ($899.99 → ~$1,400, about $220 net). The Kobe 6 Protro \"Coals\" (Dec 25, $190 → ~$300) clears about $44 net but under 20% ROI, while the Corteiz Shox R419 \"Black Widow\" (Dec 25, 4:19pm UK on corteiz.com) looks near break-even. New today: Street Souk x Nike AF1 \"Slime Green\" (Dec 21, thin margin); estimates cut on the Dr. Doom Foamposite (general release, out today) and Kyle Wilson SB AM95 (Dec 19), both now likely losses.",
   "drops": [
     {
       "brand": "Jordan",
@@ -196,7 +196,7 @@
       "name": "Shox R419 \"Black Widow\"",
       "notes": "The \"Black Widow\" drops Dec 25 at 4:19pm London / 11:19am ET on corteiz.com. Register at r419.com first; signing up doesn't reserve a pair, and the price isn't official yet.",
       "releaseDate": "2026-12-25",
-      "resaleNote": "StockX shows a $244 last sale (undated snapshot), down from a $252 three-month average; roughly break-even at $250.",
+      "resaleNote": "StockX shows the Black averaging about $240 over three months on only 8 sales (Metallic Silver averages $291 on 80), so $250 is roughly break-even after fees.",
       "retail": 190,
       "sources": [
         {
@@ -238,9 +238,13 @@
         {
           "label": "Men's Journal",
           "url": "https://www.mensjournal.com/style/corteiz-nike-shox-r419-black-widow-release-date-history"
+        },
+        {
+          "label": "Captain Creps – Christmas Day drop",
+          "url": "https://captaincreps.com/corteiz-has-plans-for-your-christmas-afternoon-the-black-widow-shox-r419/"
         }
       ],
-      "updated": "2026-12-17T13:02:25Z",
+      "updated": "2026-12-18T14:08:58Z",
       "where": "Corteiz online only (register at r419.com first)",
       "id": "corteiz-shox-r419-black",
       "buyLinks": [
@@ -451,7 +455,7 @@
         }
       ],
       "firstSeen": "2026-11-18",
-      "updated": "2026-12-04T13:05:00Z"
+      "updated": "2026-12-18T14:08:58Z"
     },
     {
       "id": "lego-75192-millennium-falcon",
@@ -858,7 +862,7 @@
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-17T13:02:25Z"
+      "updated": "2026-12-18T14:08:58Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -902,7 +906,7 @@
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-18T14:08:58Z"
     },
     {
       "id": "gt-30th-dualsense",
@@ -1045,7 +1049,7 @@
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-12-17T13:02:25Z"
+      "updated": "2026-12-18T14:08:58Z"
     },
     {
       "id": "aj4-pink-thunder",
@@ -1101,7 +1105,7 @@
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-12-16T14:41:57Z"
+      "updated": "2026-12-18T14:08:58Z"
     },
     {
       "id": "aj8-knicks-2026",
@@ -1153,7 +1157,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-18T14:08:58Z"
     },
     {
       "id": "jaide-aj1-low-og",
@@ -1391,97 +1395,6 @@
       "updated": "2026-12-04T13:05:00Z"
     },
     {
-      "id": "air-bakin-high-black",
-      "name": "Nike Air Bakin High SP \"Black\"",
-      "brand": "Nike",
-      "collab": "",
-      "sku": "IQ5365-001",
-      "category": "Sneakers",
-      "releaseDate": "2026-12-03",
-      "retail": 170,
-      "estResale": 220,
-      "shipping": 15,
-      "confidence": "low",
-      "hype": 3,
-      "method": "SNKRS",
-      "where": "Nike SNKRS (LEO launch) and select Nike retailers",
-      "buyLinks": [
-        {
-          "label": "Nike SNKRS",
-          "url": "https://www.nike.com/launch/t/air-bakin-high-sp-black"
-        }
-      ],
-      "notes": "Dec 3 on SNKRS; sources disagree on the time (10 AM ET vs 3 PM), so check the app. A Let Everyone Order launch means wide supply, so treat it as a small quick flip at best.",
-      "resaleNote": "Flight Club lowest ask ~$232 as of Dec 1 and a single StockX sale at $298; a LEO run should settle near ~$220.",
-      "sources": [
-        {
-          "label": "Nike SNKRS launch page",
-          "url": "https://www.nike.com/launch/t/air-bakin-high-sp-black"
-        },
-        {
-          "label": "Sneaker News",
-          "url": "https://sneakernews.com/2026/11/13/nike-air-bakin-black-iq5365-001/"
-        },
-        {
-          "label": "Just Drops",
-          "url": "https://justdrops.com/release/nike/10-05-nike-m-air-bakin-high-bk-wh/IQ5365-001"
-        }
-      ],
-      "firstSeen": "2026-12-02",
-      "updated": "2026-12-02T13:00:00Z"
-    },
-    {
-      "id": "supreme-virgil-abloh-pan-african-bogo-hoodie",
-      "name": "Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Hooded Sweatshirt (White)",
-      "brand": "Supreme",
-      "collab": "Virgil Abloh Foundation",
-      "category": "Apparel",
-      "releaseDate": "2026-12-03",
-      "retail": 168,
-      "estResale": 260,
-      "shipping": 15,
-      "confidence": "medium",
-      "hype": 5,
-      "method": "FCFS",
-      "where": "Supreme online and Supreme stores, Week 16 (Thu Dec 3, 11am ET; Japan Dec 5)",
-      "buyLinks": [
-        {
-          "label": "Supreme",
-          "url": "https://www.supremenewyork.com/"
-        }
-      ],
-      "notes": "Released Dec 3 at a reported $168, then sold again at The Codes exhibition in New York for $250 on Dec 9. The extra supply has thinned the flip; at $250 it loses money.",
-      "resaleNote": "eBay asks have dropped to about $230-$300 (asking prices, not sales) while European resellers list around EUR 329-349; cut from $320.",
-      "sources": [
-        {
-          "label": "Hypebeast: The Codes NYC drop",
-          "url": "https://hypebeast.com/2026/12/virgil-abloh-pan-african-flag-supreme-box-logo-the-codes-nyc"
-        },
-        {
-          "label": "Hypebeast",
-          "url": "https://hypebeast.com/2026/12/supreme-virgil-abloh-foundation-release-rare-pan-african-box-logo-sweatshirt-info"
-        },
-        {
-          "label": "SupremeCommunity: item page",
-          "url": "https://www.supremecommunity.com/season/fall-winter2026/virgil-abloh-pan-african-flag-box-logo-sweatshirt/"
-        },
-        {
-          "label": "SupremeCommunity Week 16 droplist",
-          "url": "https://www.supremecommunity.com/season/fall-winter2026/droplist/2026-12-03/"
-        },
-        {
-          "label": "StockX: Box Logo Hoodie FW25 Black (comp)",
-          "url": "https://stockx.com/supreme-box-logo-hooded-sweatshirt-fw25-black"
-        },
-        {
-          "label": "StockX: Box Logo Hoodie FW25 White (comp)",
-          "url": "https://stockx.com/supreme-box-logo-hooded-sweatshirt-fw25-white"
-        }
-      ],
-      "firstSeen": "2026-12-03",
-      "updated": "2026-12-12T13:27:05Z"
-    },
-    {
       "id": "kobe6-protro-coals",
       "name": "Nike Kobe 6 Protro \"Coals\"",
       "brand": "Nike",
@@ -1556,10 +1469,14 @@
         {
           "label": "Sports Illustrated",
           "url": "https://www.si.com/fannation/sneakers/news/nike-kobe-6-coals-drops-on-christmas-day"
+        },
+        {
+          "label": "SneakerPulse – Kobe 6 resale history",
+          "url": "https://buttondown.com/sneaker-pulse/archive/which-kobe-protros-hold-their-value-kobe-6s/"
         }
       ],
       "firstSeen": "2026-12-04",
-      "updated": "2026-12-17T13:02:25Z"
+      "updated": "2026-12-18T14:08:58Z"
     },
     {
       "id": "tekken-nike-am1-low-poly-combo",
@@ -1675,7 +1592,7 @@
         }
       ],
       "firstSeen": "2026-12-05",
-      "updated": "2026-12-17T13:02:25Z"
+      "updated": "2026-12-18T14:08:58Z"
     },
     {
       "id": "foamposite-one-mummy-2026",
@@ -1763,7 +1680,7 @@
         }
       ],
       "firstSeen": "2026-12-06",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-18T14:08:58Z"
     },
     {
       "id": "kobe3-low-protro-brunson-arancia",
@@ -1834,7 +1751,7 @@
           "url": "https://www.nike.com/launch"
         }
       ],
-      "notes": "No confirmed date. Most outlets say Spring 2027 at $180, and Sneaktorious says February 2027. Watch for an official announcement.",
+      "notes": "No confirmed date. One release calendar lists Jan 1, 2027 at $180, but most outlets say Spring 2027; wait for an official announcement.",
       "resaleNote": "Rough guess from earlier Travis Scott and CPFM Nike collabs, which usually resell well above retail; no market data yet.",
       "sources": [
         {
@@ -1848,10 +1765,14 @@
         {
           "label": "House of Heat",
           "url": "https://houseofheat.co/nike/travis-scott-cactus-plant-flea-market-cpfm-nike-air-flea-1"
+        },
+        {
+          "label": "Drop-List – January 2027",
+          "url": "https://www.drop-list.com/sneakers/january-2027/"
         }
       ],
       "firstSeen": "2026-12-07",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-18T14:08:58Z"
     },
     {
       "id": "pokemon-flowing-fists-pc-etb",
@@ -1939,7 +1860,7 @@
         }
       ],
       "firstSeen": "2026-12-07",
-      "updated": "2026-12-07T13:00:00Z"
+      "updated": "2026-12-18T14:08:58Z"
     },
     {
       "id": "cpfm-air-flea-1-pack-2026",
@@ -2274,9 +2195,9 @@
       "category": "Sneakers",
       "releaseDate": "2026-12-18",
       "retail": 240,
-      "estResale": 310,
+      "estResale": 270,
       "shipping": 15,
-      "confidence": "medium",
+      "confidence": "low",
       "hype": 4,
       "method": "SNKRS",
       "where": "Nike SNKRS, Foot Locker and select retailers",
@@ -2290,8 +2211,8 @@
           "url": "https://www.footlocker.com/"
         }
       ],
-      "notes": "Moved from Nov 27 to Dec 18, the day Avengers: Doomsday opens, at $240. Some pairs may already have sold at WOODstack on Nov 27. About break-even after fees.",
-      "resaleNote": "StockX shows a $343 last sale and a $306 three-month average on pre-release trades (undated snapshot).",
+      "notes": "Drops today, Dec 18 (Avengers: Doomsday opening day), at $240 via SNKRS, Foot Locker, Hibbett, Shiekh and Shoe Palace. Sneaker Files calls it a general release, so expect plenty of supply and a loss after fees.",
+      "resaleNote": "Pre-release StockX trades averaged $306, but general-release Foamposite retros usually settle lower once pairs ship; set at $270.",
       "sources": [
         {
           "label": "Sneaker News",
@@ -2304,10 +2225,18 @@
         {
           "label": "Just Fresh Kicks",
           "url": "https://justfreshkicks.com/nike-air-foamposite-dr-doom-hf0794-003/"
+        },
+        {
+          "label": "Sneaker Files – general release",
+          "url": "https://www.sneakerfiles.com/nike-air-foamposite-pro-dr-doom-2026"
+        },
+        {
+          "label": "Hypebeast",
+          "url": "https://hypebeast.com/2026/12/nike-air-foamposite-pro-dr-doom-hf0794-003-2026-release-info"
         }
       ],
       "firstSeen": "2026-12-12",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-18T14:08:58Z"
     },
     {
       "collab": "Social Status",
@@ -2428,41 +2357,6 @@
       "updated": "2026-12-14T13:30:43Z"
     },
     {
-      "collab": "",
-      "id": "meta-muse-charm",
-      "name": "Meta Muse Charm (first run)",
-      "brand": "Meta",
-      "category": "Tech",
-      "releaseDate": "2026-12-03",
-      "retail": 299,
-      "estResale": 430,
-      "shipping": 12,
-      "confidence": "low",
-      "hype": 4,
-      "method": "FCFS",
-      "where": "Muse app orders (US, 18+) and Meta Lab stores while supplies last",
-      "buyLinks": [
-        {
-          "label": "Meta",
-          "url": "https://www.meta.com/muse-charm"
-        }
-      ],
-      "notes": "On sale since early December, with a first run Meta describes as limited. Regular production would erase the premium, so it's a quick flip only, sealed and never activated.",
-      "resaleNote": "Resell Calendar reports sealed units listed in the high $500s on eBay (Dec 6, single reseller source, mostly asks); cut hard for likely restocks.",
-      "sources": [
-        {
-          "label": "Resell Calendar",
-          "url": "https://resellcalendar.com/news/news/meta-muse-charm-reseller-ebay-prices-how-to-buy/"
-        },
-        {
-          "label": "Technology.org",
-          "url": "https://www.technology.org/2026/12/02/meta-muse-charm-on-sale-299-verizon-5g-meta-stores/"
-        }
-      ],
-      "firstSeen": "2026-12-12",
-      "updated": "2026-12-12T13:27:05Z"
-    },
-    {
       "collab": "Omega",
       "id": "moonswatch-silver-snowflake",
       "name": "Omega x Swatch MoonSwatch Mission to Earthphase \"Silver Snowflake\"",
@@ -2497,10 +2391,14 @@
         {
           "label": "999Precious",
           "url": "https://999precious.com/news/moonswatch-mission-to-earthphase-silver-snowflake-snow-rule"
+        },
+        {
+          "label": "Gear Patrol",
+          "url": "https://www.gearpatrol.com/watches/moonswatch-mission-to-earthphase-silver-snowflake/"
         }
       ],
       "firstSeen": "2026-12-12",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-18T14:08:58Z"
     },
     {
       "collab": "Glen E. Friedman",
@@ -2900,7 +2798,7 @@
       "category": "Sneakers",
       "releaseDate": "2026-12-19",
       "retail": 190,
-      "estResale": 250,
+      "estResale": 200,
       "shipping": 15,
       "confidence": "low",
       "hype": 3,
@@ -2912,8 +2810,8 @@
           "url": "https://www.nike.com/launch/t/kyle-wilson-x-nike-sb-air-max-95-blackstadium-greenlight-lemon-twistvarsity-maize-na"
         }
       ],
-      "notes": "Skate shops got it Dec 15; the wider SNKRS drop is Dec 19. SB pro colorways on the AM95 sell steadily but the run looks fairly wide, so the margin is thin.",
-      "resaleNote": "Estimate based on earlier SB Air Max 95 collabs settling modestly above retail; no post-release sales yet.",
+      "notes": "Skate shops got it Dec 15; the wider SNKRS drop is Dec 19. Comparable SB AM95s have sat near or below retail, so this is likely a pass.",
+      "resaleNote": "Lowered: comparable SB Air Max 95s on StockX sell near or below retail (Cactus Flower last $96, Koston range $95-$330); no StockX listing for this pair yet.",
       "sources": [
         {
           "label": "Sneaker Bar Detroit",
@@ -2922,10 +2820,14 @@
         {
           "label": "Sneaker News",
           "url": "https://sneakernews.com/2026/10/19/kyle-wilson-nike-sb-air-max-95-hf7545-003/"
+        },
+        {
+          "label": "StockX – SB AM95 Koston (comp)",
+          "url": "https://stockx.com/nike-air-max-95-sb-eric-koston-obsidian-speed-yellow"
         }
       ],
       "firstSeen": "2026-12-15",
-      "updated": "2026-12-15T14:06:45Z"
+      "updated": "2026-12-18T14:08:58Z"
     },
     {
       "id": "lil-uzi-vert-vans-old-skool-36-pink-cosmos",
@@ -3018,6 +2920,46 @@
       ],
       "firstSeen": "2026-12-17",
       "updated": "2026-12-17T13:02:25Z"
+    },
+    {
+      "id": "street-souk-af1-low-slime-green",
+      "name": "Street Souk x Nike Air Force 1 Low \"Slime Green\"",
+      "brand": "Nike",
+      "collab": "Street Souk",
+      "sku": "IO4366-300",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-21",
+      "retail": 130,
+      "estResale": 190,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 3,
+      "method": "SNKRS",
+      "where": "Street Souk in Lagos Dec 19, then Nike SNKRS worldwide Dec 21",
+      "buyLinks": [
+        {
+          "label": "Nike SNKRS",
+          "url": "https://www.nike.com/launch/r/IO4366-300"
+        }
+      ],
+      "notes": "Lagos label Street Souk's first Nike collab: green patent croc upper, debuting at its Lagos convention Dec 19 before a global SNKRS drop Dec 21 at $130. Run size unknown; a quick flip at best.",
+      "resaleNote": "Rough guess from first-time AF1 collabs with niche brands; no resale data yet, and $190 only clears about $12 net.",
+      "sources": [
+        {
+          "label": "Hypebeast",
+          "url": "https://hypebeast.com/2026/12/streetsouk-nike-air-force-1-low-collaboration-release-info"
+        },
+        {
+          "label": "Complex",
+          "url": "https://www.complex.com/sneakers/a/victor-deng/street-souk-nike-air-force-1-low-release-date-io4366-300"
+        },
+        {
+          "label": "Sole Retriever",
+          "url": "https://www.soleretriever.com/news/articles/street-souk-nike-air-force-1-release-date-december-2026"
+        }
+      ],
+      "firstSeen": "2026-12-18",
+      "updated": "2026-12-18T14:08:58Z"
     }
   ]
 }

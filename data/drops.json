@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-18T14:08:58Z",
-  "summary": "Best flips: the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$560, about $94 net, ~2,300 pairs mostly by raffle) and the Xbox Series X25 invite restocks ($899.99 → ~$1,400, about $220 net). The Kobe 6 Protro \"Coals\" (Dec 25, $190 → ~$300) clears about $44 net but under 20% ROI, while the Corteiz Shox R419 \"Black Widow\" (Dec 25, 4:19pm UK on corteiz.com) looks near break-even. New today: Street Souk x Nike AF1 \"Slime Green\" (Dec 21, thin margin); estimates cut on the Dr. Doom Foamposite (general release, out today) and Kyle Wilson SB AM95 (Dec 19), both now likely losses.",
+  "lastRun": "2026-12-19T14:00:00Z",
+  "summary": "Best flips: the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$560, about $94 net, ~2,300 pairs mostly by raffle) and the Xbox Series X25 invite restocks ($899.99 → ~$1,400, about $220 net). The Kobe 6 Protro \"Coals\" (Dec 25, $190 → ~$300) clears about $44 net but under 20% ROI, and the Corteiz Shox R419 \"Black Widow\" (Dec 25, 4:19pm UK on corteiz.com) looks near break-even. Quiet day otherwise: three early-December Pokémon items aged out, the AJ8 \"Knicks\" date is still unconfirmed (Dec 23 or 24), and no new limited art, LEGO or tech drops worth adding turned up.",
   "drops": [
     {
       "brand": "Jordan",
@@ -244,7 +244,7 @@
           "url": "https://captaincreps.com/corteiz-has-plans-for-your-christmas-afternoon-the-black-widow-shox-r419/"
         }
       ],
-      "updated": "2026-12-18T14:08:58Z",
+      "updated": "2026-12-19T14:00:00Z",
       "where": "Corteiz online only (register at r419.com first)",
       "id": "corteiz-shox-r419-black",
       "buyLinks": [
@@ -552,61 +552,6 @@
       "updated": "2026-12-14T13:30:43Z"
     },
     {
-      "id": "pokemon-unova-heavy-hitters",
-      "name": "Pokémon TCG Unova Heavy Hitters Premium Collection",
-      "brand": "Pokémon TCG",
-      "collab": "",
-      "category": "Trading cards",
-      "releaseDate": "2026-12-04",
-      "retail": 59.99,
-      "estResale": 115,
-      "shipping": 10,
-      "confidence": "low",
-      "hype": 4,
-      "method": "FCFS",
-      "where": "Target, Walmart, Amazon, local game stores",
-      "notes": "ICv2 reports a wide retail release on Dec 4, 2026 at $59.99 (12 Black Bolt/White Flare packs plus promos). A broad restock will pull prices down from today's level, so treat it as a quick flip only if you get it at list.",
-      "resaleNote": "The 2025 version trades around $160 on TCGplayer (CardTrack, Nov 13); estimate is cut hard for the much bigger Dec 4 retail run.",
-      "sources": [
-        {
-          "label": "ICv2",
-          "url": "https://icv2.com/articles/news/view/63405/pokemon-tcg-unova-heavy-hitters-premium-collection-incoming"
-        },
-        {
-          "label": "PokemonWizard price",
-          "url": "https://www.pokemonwizard.com/products/668632/unova-heavy-hitters-premium-collection"
-        },
-        {
-          "label": "PokeInvesting",
-          "url": "https://pokeinvesting.com/sealed/unova-heavy-hitters-premium-collection"
-        },
-        {
-          "label": "PokeInsider release calendar",
-          "url": "https://pokeinsider.com/pokemon-release-calendar/"
-        },
-        {
-          "label": "Celadon release calendar",
-          "url": "https://celadoninfo.com/us/releases"
-        },
-        {
-          "label": "CardTrack",
-          "url": "https://cardtrack.com/pokemon/sealed/unova-heavy-hitters-premium-collection"
-        }
-      ],
-      "buyLinks": [
-        {
-          "label": "Target",
-          "url": "https://www.target.com/p/-/A-1008355524"
-        },
-        {
-          "label": "Walmart",
-          "url": "https://www.walmart.com/ip/Pokemon-TCG-Unova-Heavy-Hitters-Premium-Collection/18962764923"
-        }
-      ],
-      "firstSeen": "2026-11-18",
-      "updated": "2026-12-05T13:00:00Z"
-    },
-    {
       "id": "pokemon-30th-celebration-upc",
       "name": "Pokémon TCG 30th Celebration Ultra-Premium Collection (Day / Night)",
       "brand": "Pokémon TCG",
@@ -710,57 +655,6 @@
       "updated": "2026-12-14T13:30:43Z"
     },
     {
-      "id": "pokemon-30th-celebration-binder",
-      "name": "Pokémon TCG 30th Celebration Binder Collection",
-      "brand": "The Pokémon Company",
-      "collab": "",
-      "category": "Trading cards",
-      "releaseDate": "2026-12-04",
-      "retail": 31.99,
-      "estResale": 60,
-      "shipping": 8,
-      "confidence": "low",
-      "hype": 3,
-      "method": "FCFS",
-      "where": "GameStop (in-store), Best Buy, Target, Pokémon Center and hobby shops",
-      "buyLinks": [
-        {
-          "label": "Best Buy",
-          "url": "https://www.bestbuy.com/product/pokemon-trading-card-game-30th-celebration-binder-collection/JJG2TL8245"
-        },
-        {
-          "label": "GameStop",
-          "url": "https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-30th-celebration-binder-collection/20036370.html"
-        }
-      ],
-      "notes": "Most calendars list Dec 4 at $31.99 (Pokénnoisseur shows $49.99 and an unsettled date). Five 30th Celebration packs plus a binder; a small quick flip, better in multiples.",
-      "resaleNote": "TCGplayer's buyer's guide had it at ~$74 in early September (pre-release); $60 assumes heavy discounting once wide retail stock lands.",
-      "sources": [
-        {
-          "label": "ICv2",
-          "url": "https://icv2.com/articles/news/view/63260/new-pokemon-tcg-30th-celebration-products-announced"
-        },
-        {
-          "label": "TCGplayer buyer's guide",
-          "url": "https://www.tcgplayer.com/content/article/Buyer-s-Guide-to-Pok%C3%A9mon-TCG-30th-Celebration/0d9be702-6afe-467a-9aeb-d531592d9889/"
-        },
-        {
-          "label": "Celadon release calendar",
-          "url": "https://celadoninfo.com/us/releases"
-        },
-        {
-          "label": "PokeInsider release calendar",
-          "url": "https://pokeinsider.com/pokemon-release-calendar/"
-        },
-        {
-          "label": "Pokénnoisseur calendar",
-          "url": "https://pokennoisseur.ca/tools/release-calendar"
-        }
-      ],
-      "firstSeen": "2026-11-20",
-      "updated": "2026-12-05T13:00:00Z"
-    },
-    {
       "id": "aj4-bin23-2026",
       "name": "Air Jordan 4 PRM \"BIN 23\"",
       "brand": "Jordan",
@@ -782,7 +676,7 @@
         }
       ],
       "notes": "Dec 26 at $355 (Kicksupply still calls date and price reported, not confirmed); about 2,300 numbered pairs, almost all via raffle on SNKRS and Tier-0 shops (Solebox, BSTN, END). Quick flip if you win, but odds are very low.",
-      "resaleNote": "StockX pre-release trades sat around $655-680, but outlets split on demand (Athlon expects weak resale, Yahoo expects day-one markups); trimmed to $560 to allow for a post-launch slide.",
+      "resaleNote": "StockX shows a $660 last sale but much higher pre-release averages on few trades, and outlets split on demand (Athlon expects weak resale, Yahoo expects day-one markups); trimmed to $560 to allow for a post-launch slide.",
       "sources": [
         {
           "label": "GOAT listing",
@@ -862,7 +756,7 @@
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-18T14:08:58Z"
+      "updated": "2026-12-19T14:00:00Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -1132,7 +1026,7 @@
           "url": "https://www.footlocker.com"
         }
       ],
-      "notes": "Christmas Eve drop per most outlets, but Jordan Brand hasn't confirmed and one earlier report said it was scrapped. Likely a sizable run, so a thin flip at best.",
+      "notes": "Listed for Dec 24 by most calendars but Dec 23 by at least one, and Jordan Brand hasn't confirmed (one earlier report said it was scrapped). Likely a sizable run, so a thin flip at best.",
       "resaleNote": "No reliable resale data yet; set just above retail based on how mid-tier AJ8 retros usually trade.",
       "sources": [
         {
@@ -1154,10 +1048,14 @@
         {
           "label": "Droplist",
           "url": "https://www.drop-list.com/sneakers/"
+        },
+        {
+          "label": "Respect My Region – week calendar",
+          "url": "https://respectmyregion.com/fit-check-sneaker-week-december-14-19/"
         }
       ],
       "firstSeen": "2026-11-25",
-      "updated": "2026-12-18T14:08:58Z"
+      "updated": "2026-12-19T14:00:00Z"
     },
     {
       "id": "jaide-aj1-low-og",
@@ -1238,53 +1136,6 @@
       ],
       "firstSeen": "2026-11-25",
       "updated": "2026-12-08T13:00:00Z"
-    },
-    {
-      "id": "pokemon-30th-celebration-ex-tins",
-      "name": "Pokémon TCG 30th Celebration ex Tins (Sylveon ex / Greninja ex)",
-      "brand": "The Pokémon Company",
-      "collab": "",
-      "category": "Trading cards",
-      "releaseDate": "2026-12-04",
-      "retail": 21.99,
-      "estResale": 42,
-      "shipping": 7,
-      "confidence": "low",
-      "hype": 3,
-      "method": "FCFS",
-      "where": "Pokémon Center, Target, Walmart, GameStop, Best Buy and hobby shops",
-      "buyLinks": [
-        {
-          "label": "Pokémon Center",
-          "url": "https://www.pokemoncenter.com"
-        },
-        {
-          "label": "Target",
-          "url": "https://www.target.com"
-        },
-        {
-          "label": "GameStop",
-          "url": "https://www.gamestop.com"
-        }
-      ],
-      "notes": "Expected Dec 4 (PokeInsider marks it 'expected', not confirmed): four 30th Celebration packs plus a foil promo for $21.99. Mass-retail tin with a big run, so only worth it in multiples at list price.",
-      "resaleNote": "No post-release data yet; estimate values the four packs near the ~$10-15/pack implied by 30th Celebration presales, discounted for tin-level supply.",
-      "sources": [
-        {
-          "label": "PokeInsider release calendar",
-          "url": "https://pokeinsider.com/pokemon-release-calendar/"
-        },
-        {
-          "label": "Samurai Sword Tokyo Q4 calendar",
-          "url": "https://samuraiswordtokyo.com/blogs/news/pokemon-tcg-english-release-calendar-q4-2026"
-        },
-        {
-          "label": "TCGplayer buyer's guide",
-          "url": "https://www.tcgplayer.com/content/article/Buyer-s-Guide-to-Pok%C3%A9mon-TCG-30th-Celebration/0d9be702-6afe-467a-9aeb-d531592d9889/"
-        }
-      ],
-      "firstSeen": "2026-11-27",
-      "updated": "2026-12-05T13:00:00Z"
     },
     {
       "id": "corteiz-shox-r419-game-royal",
@@ -1420,7 +1271,7 @@
         }
       ],
       "notes": "Dec 25 at 10am ET on SNKRS and at select Nike Basketball retailers. Members who were mailed a holiday card with a code get a 24-hour early window starting Dec 15. Quick flip at best.",
-      "resaleNote": "StockX asks still swing from about $254 to $400+ before release (Dec 17 snapshots); $300 allows for the wide Christmas release.",
+      "resaleNote": "StockX's lowest ask was about $386 on Dec 19 (pre-release asks run high; Dec 17 range was ~$254-$400+), and Kobe 6 Protros have historically resold near 2x retail; $300 allows for the wide Christmas release.",
       "sources": [
         {
           "label": "CartTactic",
@@ -1476,7 +1327,7 @@
         }
       ],
       "firstSeen": "2026-12-04",
-      "updated": "2026-12-18T14:08:58Z"
+      "updated": "2026-12-19T14:00:00Z"
     },
     {
       "id": "tekken-nike-am1-low-poly-combo",

@@ -1,50 +1,7 @@
 {
-  "lastRun": "2026-12-19T14:00:00Z",
-  "summary": "Best flips: the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$560, about $94 net, ~2,300 pairs mostly by raffle) and the Xbox Series X25 invite restocks ($899.99 → ~$1,400, about $220 net). The Kobe 6 Protro \"Coals\" (Dec 25, $190 → ~$300) clears about $44 net but under 20% ROI, and the Corteiz Shox R419 \"Black Widow\" (Dec 25, 4:19pm UK on corteiz.com) looks near break-even. Quiet day otherwise: three early-December Pokémon items aged out, the AJ8 \"Knicks\" date is still unconfirmed (Dec 23 or 24), and no new limited art, LEGO or tech drops worth adding turned up.",
+  "lastRun": "2026-12-20T13:05:25Z",
+  "summary": "Best flips: the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$560, about $94 net, ~2,300 pairs mostly by raffle) and the Xbox Series X25 invite restocks ($899.99 → ~$1,400, about $220 net). The Kobe 6 Protro \"Coals\" (Dec 25, $190 → ~$300) clears about $44 net but just under 20% ROI, the AJ8 \"Knicks\" is now confirmed for Dec 24 but looks like a loss after fees, and the Corteiz Shox R419 \"Black Widow\" (Dec 25) is near break-even. Added a GTA VI DualSense restock watch (thin margin); no LEGO, art or card drops cleared the bar today (the retiring Venator trades below retail).",
   "drops": [
-    {
-      "brand": "Jordan",
-      "category": "Sneakers",
-      "collab": "",
-      "confidence": "low",
-      "estResale": 200,
-      "firstSeen": "2026-11-18",
-      "hype": 2,
-      "method": "SNKRS",
-      "name": "Air Jordan 10 \"Sacramento\"",
-      "notes": "City-pack retro, general release.",
-      "releaseDate": "2026-12-05",
-      "resaleNote": "AJ10 retros rarely clear retail.",
-      "retail": 215,
-      "sources": [
-        {
-          "label": "House of Heat – Jordan 2026",
-          "url": "https://houseofheat.co/jordan/air-jordan-retros-returning-2026"
-        },
-        {
-          "label": "WWD: December 2026 Air Jordan calendar",
-          "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-release-date-calendar-december-2026-1239460421/"
-        },
-        {
-          "label": "Nice Kicks",
-          "url": "https://www.nicekicks.com/air-jordan-release-dates/"
-        }
-      ],
-      "updated": "2026-12-03T13:03:01Z",
-      "where": "Nike SNKRS, retailers",
-      "id": "aj10-sacramento",
-      "buyLinks": [
-        {
-          "label": "Nike SNKRS",
-          "url": "https://www.nike.com/launch"
-        },
-        {
-          "label": "Foot Locker",
-          "url": "https://www.footlocker.com"
-        }
-      ],
-      "shipping": 15
-    },
     {
       "brand": "Jordan",
       "category": "Sneakers",
@@ -244,7 +201,7 @@
           "url": "https://captaincreps.com/corteiz-has-plans-for-your-christmas-afternoon-the-black-widow-shox-r419/"
         }
       ],
-      "updated": "2026-12-19T14:00:00Z",
+      "updated": "2026-12-20T13:05:25Z",
       "where": "Corteiz online only (register at r419.com first)",
       "id": "corteiz-shox-r419-black",
       "buyLinks": [
@@ -299,37 +256,6 @@
       ],
       "shipping": 15,
       "sku": "IV5571-001"
-    },
-    {
-      "brand": "adidas",
-      "category": "Sneakers",
-      "collab": "Pharrell",
-      "confidence": "low",
-      "estResale": 280,
-      "firstSeen": "2026-11-18",
-      "hype": 2,
-      "method": "FCFS",
-      "name": "Adistar Jellyfish \"Auburn Timber\"",
-      "notes": "High retail limits the margin.",
-      "releaseDate": "2026-12-05",
-      "resaleNote": "Recent Pharrell Adistar pairs trade around or under retail.",
-      "retail": 300,
-      "sources": [
-        {
-          "label": "Sneaker Files calendar",
-          "url": "https://www.sneakerfiles.com/release-dates/"
-        }
-      ],
-      "updated": "2026-11-18T12:00:00Z",
-      "where": "adidas Confirmed",
-      "id": "pharrell-adistar-jellyfish",
-      "buyLinks": [
-        {
-          "label": "adidas releases",
-          "url": "https://www.adidas.com/us/release-dates"
-        }
-      ],
-      "shipping": 15
     },
     {
       "id": "switch2-zelda-40th",
@@ -408,7 +334,7 @@
         }
       ],
       "firstSeen": "2026-11-18",
-      "updated": "2026-12-17T13:02:25Z"
+      "updated": "2026-12-20T13:05:25Z"
     },
     {
       "id": "lego-city-tower",
@@ -675,7 +601,7 @@
           "url": "https://www.nike.com/launch"
         }
       ],
-      "notes": "Dec 26 at $355 (Kicksupply still calls date and price reported, not confirmed); about 2,300 numbered pairs, almost all via raffle on SNKRS and Tier-0 shops (Solebox, BSTN, END). Quick flip if you win, but odds are very low.",
+      "notes": "Dec 26 at $355 (Kicksupply still calls date and price reported, not confirmed); about 2,300 numbered pairs, almost all via raffle on SNKRS and Tier-0 shops (Solebox, BSTN, END). Quick flip if you win, but odds are very low. Dec 20: StockX shows asks around $660 but its 'last sale' figures look unreliable pre-release, so the estimate stays conservative.",
       "resaleNote": "StockX shows a $660 last sale but much higher pre-release averages on few trades, and outlets split on demand (Athlon expects weak resale, Yahoo expects day-one markups); trimmed to $560 to allow for a post-launch slide.",
       "sources": [
         {
@@ -753,10 +679,14 @@
         {
           "label": "SiteSupply",
           "url": "https://sitesupply.co/releases/air-jordan-4-retro-og-bin-23-ja3588-200"
+        },
+        {
+          "label": "Droplist",
+          "url": "https://www.drop-list.com/sneakers/ja3588-200/"
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-19T14:00:00Z"
+      "updated": "2026-12-20T13:05:25Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -943,7 +873,7 @@
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-12-18T14:08:58Z"
+      "updated": "2026-12-20T13:05:25Z"
     },
     {
       "id": "aj4-pink-thunder",
@@ -1012,7 +942,7 @@
       "retail": 215,
       "estResale": 235,
       "shipping": 15,
-      "confidence": "low",
+      "confidence": "medium",
       "hype": 3,
       "method": "SNKRS",
       "where": "Nike SNKRS and select Jordan retailers",
@@ -1026,7 +956,7 @@
           "url": "https://www.footlocker.com"
         }
       ],
-      "notes": "Listed for Dec 24 by most calendars but Dec 23 by at least one, and Jordan Brand hasn't confirmed (one earlier report said it was scrapped). Likely a sizable run, so a thin flip at best.",
+      "notes": "Dec 24 (Christmas Eve) at $215 is now the consensus date across Hypebeast, GOAT and Sneaker Files; SNKRS plus Foot Locker, Finish Line, Hibbett, DSG and Shiekh. Likely a sizable run, so a thin flip at best.",
       "resaleNote": "No reliable resale data yet; set just above retail based on how mid-tier AJ8 retros usually trade.",
       "sources": [
         {
@@ -1052,10 +982,18 @@
         {
           "label": "Respect My Region – week calendar",
           "url": "https://respectmyregion.com/fit-check-sneaker-week-december-14-19/"
+        },
+        {
+          "label": "Hypebeast",
+          "url": "https://hypebeast.com/2026/12/air-jordan-8-retro-knicks-ix8479-010-release-info"
+        },
+        {
+          "label": "Sneaker Files",
+          "url": "https://www.sneakerfiles.com/air-jordan-8-knicks-2026"
         }
       ],
       "firstSeen": "2026-11-25",
-      "updated": "2026-12-19T14:00:00Z"
+      "updated": "2026-12-20T13:05:25Z"
     },
     {
       "id": "jaide-aj1-low-og",
@@ -1198,54 +1136,6 @@
       "updated": "2026-12-13T13:42:07Z"
     },
     {
-      "id": "aj5-solefly-2026",
-      "name": "SoleFly x Air Jordan 5 Retro \"Black Aurora Green\"",
-      "brand": "Jordan",
-      "collab": "SoleFly",
-      "sku": "IU0734-001",
-      "category": "Sneakers",
-      "releaseDate": "2026-12-05",
-      "retail": 225,
-      "estResale": 300,
-      "shipping": 15,
-      "confidence": "low",
-      "hype": 3,
-      "method": "Raffle",
-      "where": "SoleFly raffle (opened Nov 27), possibly Nike SNKRS and select Jordan retailers",
-      "buyLinks": [
-        {
-          "label": "SoleFly",
-          "url": "https://solefly.com"
-        },
-        {
-          "label": "Nike SNKRS",
-          "url": "https://www.nike.com/launch"
-        }
-      ],
-      "notes": "Dec 5 date comes from Sole Retriever and House of Heat after earlier October reports; no Nike confirmation yet. Boutique collab with limited supply, but resale margin is thin at $225 retail.",
-      "resaleNote": "StockX shows a pre-release ask of ~$394 (undated snapshot); boutique Jordan 5 collabs usually settle well below early asks, so ~$300 is assumed.",
-      "sources": [
-        {
-          "label": "Sole Retriever – SoleFly AJ5 date",
-          "url": "https://www.soleretriever.com/news/articles/solefly-x-air-jordan-5-retro-release-date-december-2026"
-        },
-        {
-          "label": "House of Heat",
-          "url": "https://houseofheat.co/jordan/solefly-air-jordan-5-iu0734-001-release-date"
-        },
-        {
-          "label": "Sneaker News",
-          "url": "https://sneakernews.com/2026/11/09/solefly-air-jordan-5-black-aurora-green-anthracite-iu0734-001/"
-        },
-        {
-          "label": "Droplist",
-          "url": "https://www.drop-list.com/sneakers/"
-        }
-      ],
-      "firstSeen": "2026-12-02",
-      "updated": "2026-12-04T13:05:00Z"
-    },
-    {
       "id": "kobe6-protro-coals",
       "name": "Nike Kobe 6 Protro \"Coals\"",
       "brand": "Nike",
@@ -1327,7 +1217,7 @@
         }
       ],
       "firstSeen": "2026-12-04",
-      "updated": "2026-12-19T14:00:00Z"
+      "updated": "2026-12-20T13:05:25Z"
     },
     {
       "id": "tekken-nike-am1-low-poly-combo",
@@ -1444,42 +1334,6 @@
       ],
       "firstSeen": "2026-12-05",
       "updated": "2026-12-18T14:08:58Z"
-    },
-    {
-      "id": "foamposite-one-mummy-2026",
-      "name": "Nike Air Foamposite One \"Mummy\"",
-      "brand": "Nike",
-      "collab": "",
-      "sku": "IZ1476-001",
-      "category": "Sneakers",
-      "releaseDate": "2026-12-05",
-      "retail": 240,
-      "estResale": 270,
-      "shipping": 15,
-      "confidence": "low",
-      "hype": 3,
-      "method": "Raffle",
-      "where": "Hibbett app raffle (Dec 5, 9am CST), Feature and other Nike accounts",
-      "buyLinks": [
-        {
-          "label": "Hibbett",
-          "url": "https://www.hibbett.com/nike-air-foamposite-one-mummy-mens-shoe/55736465.html?cgid=men"
-        }
-      ],
-      "notes": "Releases today (Dec 5) through raffles. At $240 retail the margin is thin; only worth it at small or large sizes.",
-      "resaleNote": "No live resale data yet for IZ1476-001; the separate Foamposite Pro \"Mummy Duck\" averages about $378 on StockX, but general Foamposite Ones rarely clear retail by much.",
-      "sources": [
-        {
-          "label": "Hibbett – Foamposite One Mummy",
-          "url": "https://www.hibbett.com/nike-air-foamposite-one-mummy-mens-shoe/55736465.html?cgid=men"
-        },
-        {
-          "label": "DraftKings Network – December 2026 sneaker releases",
-          "url": "https://dknetwork.draftkings.com/2026/11/30/december-2026-sneaker-release-dates/"
-        }
-      ],
-      "firstSeen": "2026-12-05",
-      "updated": "2026-12-05T13:00:00Z"
     },
     {
       "id": "lego-76294-x-mansion",
@@ -2811,6 +2665,50 @@
       ],
       "firstSeen": "2026-12-18",
       "updated": "2026-12-18T14:08:58Z"
+    },
+    {
+      "id": "gta6-dualsense-limited",
+      "name": "DualSense Wireless Controller – Grand Theft Auto VI Limited Edition (Black / White)",
+      "brand": "Sony PlayStation",
+      "collab": "Rockstar Games – GTA VI",
+      "sku": "",
+      "category": "Tech",
+      "releaseDate": "",
+      "retail": 84.99,
+      "estResale": 125,
+      "shipping": 10,
+      "confidence": "low",
+      "hype": 3,
+      "method": "FCFS",
+      "where": "PlayStation Direct restocks (one tracker logged a Dec 19 restock) and select retailers",
+      "buyLinks": [
+        {
+          "label": "PlayStation Direct",
+          "url": "https://direct.playstation.com/en-us/"
+        }
+      ],
+      "notes": "Launched Nov 19 at $84.99 and has been mostly sold out since, with brief PlayStation Direct restocks. Restock watch only: margins are thin after fees, so only buy at retail.",
+      "resaleNote": "PriceCharting shows new white units around $147 and loose black around $97; Resell Calendar reported $130–150 asks, so $125 is a cautious median.",
+      "sources": [
+        {
+          "label": "PriceCharting – White",
+          "url": "https://www.pricecharting.com/game/playstation-5/dualsense-wireless-controller-grand-theft-auto-vi-limited-edition-white"
+        },
+        {
+          "label": "PriceCharting – Black",
+          "url": "https://www.pricecharting.com/game/playstation-5/dualsense-wireless-controller-grand-theft-auto-vi-limited-edition-black"
+        },
+        {
+          "label": "Resell Calendar",
+          "url": "https://resellcalendar.com/news/news/gta-6-controller-playstation-dualsense-reseller-sold-out/"
+        },
+        {
+          "label": "Typa PS5 restock tracker",
+          "url": "https://www.typa.app/brands/ps5"
+        }
+      ],
+      "firstSeen": "2026-12-20",
+      "updated": "2026-12-20T13:05:25Z"
     }
   ]
 }

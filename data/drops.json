@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-21T13:30:00Z",
-  "summary": "Best flips: the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$560, about $94 net, ~2,300 pairs mostly by raffle), Xbox Series X25 invite restocks at Best Buy/Amazon ($899.99 → ~$1,400, about $220 net), and the Pokémon 30th Celebration UPC if you catch it at $179.99 (~$285, about $46 net). The Kobe 6 Protro \"Coals\" (Dec 25) has cooled to roughly break-even as asks fell to ~$220-$240, and the Corteiz Shox R419 \"Black Widow\" (Dec 25, SNKRS Dec 30) is near break-even. New: the first Pokémon Valentine's Box (Jan 15, $14.99) is trading ~$53 in presale but likely settles lower, so it's a small multi-unit flip; no LEGO or art drops cleared the bar today.",
+  "lastRun": "2026-12-22T13:29:40Z",
+  "summary": "Best flips: the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$560, about $94 net, very low odds), the Topps Chrome Marvel Studios hobby box on Dec 23 ($339.99 → ~$530, about $89 net) if any list-price stock appears, and the Pokémon 30th Celebration UPC, but only at $179.99 (~$300, about $60 net). The Nike Caitlin 1 \"Christmas\" sold out Dec 18 and resells far above its $160 retail, so watch for leftover pairs; Xbox Series X25 invites could still net about $176, but on $899.99 that falls just short of a cop. The Kobe 6 \"Coals\" (Dec 25) is now a small loss, the Corteiz Shox \"Black Widow\" (Dec 25, SNKRS Dec 30) is near break-even, and no new art drops cleared the bar.",
   "drops": [
     {
       "brand": "Jordan",
@@ -151,9 +151,9 @@
       "hype": 4,
       "method": "Raffle",
       "name": "Shox R419 \"Black Widow\"",
-      "notes": "Corteiz drop Dec 25 at 4:19pm London / 11:19am ET on corteiz.com (register at r419.com first); trackers list a wider SNKRS raffle-style launch Dec 30. Price still unconfirmed ($180-$190 reported).",
+      "notes": "Corteiz drop Dec 25: the r419.com countdown points to 4:19pm London / 11:19am ET, but Sole Retriever says 2pm ET, so check early. SNKRS follows Dec 30 at 10am ET for $190 as a Let Everyone Order launch.",
       "releaseDate": "2026-12-25",
-      "resaleNote": "Pre-release asks were $286-$302 (GOAT, Dec 18) and StockX averaged about $240 on few sales; $255 is roughly break-even after fees, and a Dec 30 SNKRS restock could push it lower.",
+      "resaleNote": "Lowest GOAT ask was $302 on Dec 22 and an undated StockX snapshot showed a $290 last sale; $255 allows for the wider Dec 30 SNKRS launch and is about break-even.",
       "retail": 190,
       "sources": [
         {
@@ -207,9 +207,17 @@
         {
           "label": "SiteSupply – Dec 30 SNKRS",
           "url": "https://sitesupply.co/releases/corteiz-x-nike-shox-r419-black-iq9951-002"
+        },
+        {
+          "label": "Thick Accent",
+          "url": "https://www.thickaccent.com/2026/12/22/corteiz-and-nike-close-out-shox-r419-trilogy-with-black-widow-on-christmas-day/"
+        },
+        {
+          "label": "Just Drops",
+          "url": "https://justdrops.com/release/nike/corteiz-x-nike-shox-r419-black/IQ9951-002"
         }
       ],
-      "updated": "2026-12-21T13:30:00Z",
+      "updated": "2026-12-22T13:29:40Z",
       "where": "Corteiz online Dec 25 (register at r419.com first), then Nike SNKRS Dec 30 (reported)",
       "id": "corteiz-shox-r419-black",
       "buyLinks": [
@@ -283,8 +291,8 @@
       "hype": 5,
       "method": "FCFS",
       "where": "Nintendo Store, Best Buy, Target, Walmart",
-      "notes": "$519.99 in brief restocks; the Nintendo Store sold out within minutes about a week ago. Nintendo says more stock is coming in January 2027, so any premium should shrink. The Shortcut counted 10 Nintendo Store restocks between Dec 7 and Dec 10, each lasting about 20 minutes, so supply is loosening.",
-      "resaleNote": "Cut to $650 because frequent Nintendo Store restocks (10 in four days, per The Shortcut) are pulling resale down from earlier highs.",
+      "notes": "Nintendo's store now says more stock is coming in January 2027; add it to your Nintendo Store Wish List for an alert. More supply is likely to shrink the premium.",
+      "resaleNote": "StockX showed about $676 and a guide counted a $708 median on eBay in mid-November; $650 allows for the January restock.",
       "sources": [
         {
           "label": "Restockd tracker",
@@ -325,6 +333,10 @@
         {
           "label": "TrackaLacker restock",
           "url": "https://www.trackalacker.com/articles/news/nintendo-switch-2-zelda-40th-anniversary-restock"
+        },
+        {
+          "label": "Nintendo Insider",
+          "url": "https://www.nintendo-insider.com/zelda-switch-2-console-restock-january-2027/"
         }
       ],
       "buyLinks": [
@@ -346,7 +358,7 @@
         }
       ],
       "firstSeen": "2026-11-18",
-      "updated": "2026-12-20T13:05:25Z"
+      "updated": "2026-12-22T13:29:40Z"
     },
     {
       "id": "lego-city-tower",
@@ -497,7 +509,7 @@
       "category": "Trading cards",
       "releaseDate": "",
       "retail": 179.99,
-      "estResale": 285,
+      "estResale": 300,
       "shipping": 10,
       "confidence": "medium",
       "hype": 5,
@@ -521,8 +533,8 @@
           "url": "https://www.target.com"
         }
       ],
-      "notes": "Only worth it at $179.99. Amazon has restocked at that price many times since October, but stock lasts minutes; Target is $249.99, which loses money after fees. Flip quickly rather than hold.",
-      "resaleNote": "TCGplayer market price on Dec 12 was $284 (Day) and $305 (Night), per Swooper; both are down about half since mid-October, so $285 is used.",
+      "notes": "Only worth it at $179.99. Amazon has the lowest price but was last logged in stock at $179.99 on Nov 18; Walmart ran a $224.97 drawing on Dec 16, and Target's $249.99 loses money after fees. Flip quickly rather than hold.",
+      "resaleNote": "TCGplayer market price on Dec 21 was $316 (Day) and $349 (Night), per Swooper, a small bounce from mid-December but still down over 40% since October, so $300 is used.",
       "sources": [
         {
           "label": "Pokémon.com",
@@ -590,7 +602,7 @@
         }
       ],
       "firstSeen": "2026-11-19",
-      "updated": "2026-12-21T13:30:00Z"
+      "updated": "2026-12-22T13:29:40Z"
     },
     {
       "id": "aj4-bin23-2026",
@@ -613,8 +625,8 @@
           "url": "https://www.nike.com/launch"
         }
       ],
-      "notes": "Dec 26 at 10am ET for $355; about 2,300 pairs, almost all via raffle on SNKRS and Tier-0 shops (Solebox, BSTN, END). Quick flip if you win, but odds are very low.",
-      "resaleNote": "StockX lowest ask was still about $660 on Dec 21 but its pre-release 'last sale' data looks unreliable and Athlon expects weak resale, so $560 allows for a post-launch slide.",
+      "notes": "Dec 26 at 10am ET for $355; about 2,300 pairs reported. Just Drops lists SNKRS as a Let Everyone Order launch plus five retailers, including Feature. Quick flip if you win, but odds are very low.",
+      "resaleNote": "Lowest GOAT ask was $693 on Dec 22 and StockX about $660, but those are pre-release asks, so $560 allows for a post-launch slide.",
       "sources": [
         {
           "label": "GOAT listing",
@@ -695,10 +707,14 @@
         {
           "label": "Droplist",
           "url": "https://www.drop-list.com/sneakers/ja3588-200/"
+        },
+        {
+          "label": "Just Drops",
+          "url": "https://justdrops.com/release/nike/air-jordan-4-retro-4-bin-23/JA3588-200"
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-21T13:30:00Z"
+      "updated": "2026-12-22T13:29:40Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -742,7 +758,7 @@
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-18T14:08:58Z"
+      "updated": "2026-12-22T13:29:40Z"
     },
     {
       "id": "gt-30th-dualsense",
@@ -800,7 +816,7 @@
       "category": "Tech",
       "releaseDate": "",
       "retail": 899.99,
-      "estResale": 1400,
+      "estResale": 1350,
       "shipping": 40,
       "confidence": "low",
       "hype": 5,
@@ -820,8 +836,8 @@
           "url": "https://www.bestbuy.com"
         }
       ],
-      "notes": "Best Buy ran another invite-only restock around Dec 10-12 at $899.99 (24 hours to buy once invited); Amazon invite requests reported still open. Only 25,000 numbered units exist, so it's a quick flip if you get in.",
-      "resaleNote": "Resell Calendar (Dec 14) puts recent eBay sales at $1,200-$1,500, and StockX showed a $1,387 three-month average when last checked.",
+      "notes": "Best Buy opened invites Dec 10 and Amazon's invite request returned Dec 14 at $899.99; as of Dec 17 The Shortcut still listed both as invite-only. Only 25,000 units exist. Requesting doesn't guarantee one, so it's a quick flip only if you're picked.",
+      "resaleNote": "Resell Calendar put eBay sales at $1,300-$1,500 and PriceCharting shows eBay asks from about $1,212, so the estimate is trimmed to $1,350.",
       "sources": [
         {
           "label": "Resell Calendar – Microsoft invites",
@@ -882,10 +898,14 @@
         {
           "label": "Zalebs – Dec 11-12 Best Buy invites",
           "url": "https://zalebs.com/games/xbox-series-x25-restock-runs-december-1112-through-best-buy-invites/"
+        },
+        {
+          "label": "PriceCharting",
+          "url": "https://www.pricecharting.com/game/xbox-series-x/xbox-series-x25-limited-edition-console"
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-12-21T13:30:00Z"
+      "updated": "2026-12-22T13:29:40Z"
     },
     {
       "id": "aj4-pink-thunder",
@@ -952,7 +972,7 @@
       "category": "Sneakers",
       "releaseDate": "2026-12-24",
       "retail": 215,
-      "estResale": 235,
+      "estResale": 230,
       "shipping": 15,
       "confidence": "medium",
       "hype": 3,
@@ -968,8 +988,8 @@
           "url": "https://www.footlocker.com"
         }
       ],
-      "notes": "Dec 24 (Christmas Eve) at $215 is now the consensus date across Hypebeast, GOAT and Sneaker Files; SNKRS plus Foot Locker, Finish Line, Hibbett, DSG and Shiekh. Likely a sizable run, so a thin flip at best.",
-      "resaleNote": "No reliable resale data yet; set just above retail based on how mid-tier AJ8 retros usually trade.",
+      "notes": "Dec 24 at 10am ET for $215 on SNKRS and at about 19 retailers, including Champs Sports. Wide release and a loss after fees, so skip it as a flip.",
+      "resaleNote": "Lowest GOAT ask was only $234 on Dec 22, before the wide release.",
       "sources": [
         {
           "label": "Sneaker News",
@@ -1002,10 +1022,14 @@
         {
           "label": "Sneaker Files",
           "url": "https://www.sneakerfiles.com/air-jordan-8-knicks-2026"
+        },
+        {
+          "label": "Just Drops",
+          "url": "https://justdrops.com/release/nike/air-jordan-8-retro-knicks/IX8479-010"
         }
       ],
       "firstSeen": "2026-11-25",
-      "updated": "2026-12-20T13:05:25Z"
+      "updated": "2026-12-22T13:29:40Z"
     },
     {
       "id": "jaide-aj1-low-og",
@@ -1156,7 +1180,7 @@
       "category": "Sneakers",
       "releaseDate": "2026-12-25",
       "retail": 190,
-      "estResale": 250,
+      "estResale": 240,
       "shipping": 15,
       "confidence": "medium",
       "hype": 5,
@@ -1172,8 +1196,8 @@
           "url": "https://www.hibbett.com"
         }
       ],
-      "notes": "Dec 25 at 10am ET on SNKRS and at select Nike Basketball retailers (early-access codes went out Dec 15). Resale has cooled sharply; only worth it to wear or if asks recover.",
-      "resaleNote": "StockX asks fell to about $220-$240 by Dec 21 after the Dec 15 early-access window put pairs on the market; $250 assumes a small Christmas bump and is about break-even after fees.",
+      "notes": "Dec 25 at 10am ET for $190 on SNKRS and at about a dozen retailers, including Hibbett. Resale has cooled sharply, so it's a small loss after fees; only worth it to wear or if asks recover.",
+      "resaleNote": "Lowest GOAT ask was $233 on Dec 22; an undated StockX snapshot showed a $287 last sale. $240 assumes only a small Christmas bump.",
       "sources": [
         {
           "label": "CartTactic",
@@ -1229,7 +1253,7 @@
         }
       ],
       "firstSeen": "2026-12-04",
-      "updated": "2026-12-21T13:30:00Z"
+      "updated": "2026-12-22T13:29:40Z"
     },
     {
       "id": "tekken-nike-am1-low-poly-combo",
@@ -1296,7 +1320,7 @@
       "category": "Tech",
       "releaseDate": "",
       "retail": 99.99,
-      "estResale": 150,
+      "estResale": 140,
       "shipping": 10,
       "confidence": "low",
       "hype": 3,
@@ -1316,8 +1340,8 @@
           "url": "https://www.gamestop.com/gaming-accessories/controllers/nintendo-switch-2/products/nintendo-switch-2-pro-controller-the-legend-of-zelda---40th-anniversary-edition/20037855.html"
         }
       ],
-      "notes": "My Nintendo Store restocked it at $99.99 on Dec 4 (about 15-20 minutes) and again Dec 8; restocks keep coming on weekdays, so set alerts, but frequent restocks are softening resale.",
-      "resaleNote": "eBay sales ran $170-$200 in September and StockX last sold at $184, but those were pre-restock; $150 assumes prices soften with new supply.",
+      "notes": "Nintendo's store isn't expected to restock until January 2027, but Amazon has restocked repeatedly since Black Friday, most recently logged Dec 16. Frequent restocks leave almost no margin.",
+      "resaleNote": "eBay sales ran $140-$210 around Dec 1, per resell.ing; $140 allows for the frequent Amazon restocks.",
       "sources": [
         {
           "label": "Nintendo Insider – Zelda accessories restock",
@@ -1342,10 +1366,18 @@
         {
           "label": "The Shortcut restock tracker",
           "url": "https://www.theshortcut.com/p/zelda-switch-2-pro-controller-restock-tracker"
+        },
+        {
+          "label": "Restockd",
+          "url": "https://restockd.app/products/nintendo-switch-2-pro-controller-the-legend-of-zelda-40th-anniversary-edition"
+        },
+        {
+          "label": "resell.ing (eBay comp)",
+          "url": "https://www.resell.ing/blog/kirby-joy-con-2-price"
         }
       ],
       "firstSeen": "2026-12-05",
-      "updated": "2026-12-18T14:08:58Z"
+      "updated": "2026-12-22T13:29:40Z"
     },
     {
       "id": "lego-76294-x-mansion",
@@ -1692,7 +1724,7 @@
           "url": "https://kith.com"
         }
       ],
-      "notes": "Kith's main Kithmas collection came out Dec 4, but no date or price was found for this 992. Sneaker Freaker expects it closer to Dec 25.",
+      "notes": "Still no exact date or price: Sole Retriever only says December 2026, in Kith stores and online. Watch kith.com around Christmas.",
       "resaleNote": "Retail assumed near the $200-$210 Made in USA 992 price; earlier Kith 992 collabs resold modestly above retail, so likely only break-even after fees.",
       "sources": [
         {
@@ -1709,7 +1741,7 @@
         }
       ],
       "firstSeen": "2026-12-09",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-22T13:29:40Z"
     },
     {
       "id": "kobe-af1-low-protro-coals",
@@ -1768,7 +1800,7 @@
       "category": "Sneakers",
       "releaseDate": "2026-12-16",
       "retail": 140,
-      "estResale": 260,
+      "estResale": 230,
       "shipping": 15,
       "confidence": "low",
       "hype": 4,
@@ -1784,8 +1816,8 @@
           "url": "https://www.lapstoneandhammer.com/products/lil-yachty-x-nike-us-force-1-mid-concrete-boys-team-scarlet-deep-royal"
         }
       ],
-      "notes": "Dec 16 at 10am ET for $140 on SNKRS, plus select shops such as Lapstone & Hammer. Just Drops lists it as a Let Everyone Order launch, which usually means more pairs, so sell in the first days. Sneaker Files still says Dec 18.",
-      "resaleNote": "StockX on release day shows a $349 lowest ask, $365 last sale and a $300 top bid; set at $260 to allow for the wider Let Everyone Order launch.",
+      "notes": "Released Dec 16 at $140 on SNKRS and at about 14 retailers. Resale has slid since launch, so only buy leftover pairs at retail and sell right away.",
+      "resaleNote": "After release, GOAT's lowest ask was $249 (Dec 22) and StockX showed a $248 last sale with asks from $172, so the estimate is cut from $260 to $230.",
       "sources": [
         {
           "label": "Just Drops",
@@ -1817,43 +1849,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "updated": "2026-12-16T14:41:57Z"
-    },
-    {
-      "collab": "Virgil Abloh Archive",
-      "id": "vaa-af1-low-desert-sand",
-      "name": "Virgil Abloh Archive x Nike Air Force 1 Low \"Desert Sand\"",
-      "brand": "Nike",
-      "sku": "IV3991",
-      "category": "Sneakers",
-      "releaseDate": "2026-12-20",
-      "retail": 113.85,
-      "estResale": 350,
-      "shipping": 60,
-      "confidence": "low",
-      "hype": 5,
-      "method": "Raffle",
-      "where": "Online draw only, for Standard/VIP ticket holders of \"Virgil Abloh: The Codes\" at The Shed, New York",
-      "buyLinks": [
-        {
-          "label": "Official VAA draw",
-          "url": "https://vaa.runfair.com/en-US/us/air-force-1-low-x-vaa-desert-sand"
-        }
-      ],
-      "notes": "The draw closes Dec 20 at 11:59pm ET. You need a Standard or VIP ticket confirmation number for The Codes exhibition in New York and a US address; winners are charged $110 plus a $3.85 fee, all sales final. Don't buy a ticket only for the flip, since you may not win.",
-      "resaleNote": "A guess with no sales behind it: the 2025 Paris pair has five-figure asks but was far rarer. Shipping includes an assumed $45 exhibition ticket; the real price wasn't found.",
-      "sources": [
-        {
-          "label": "Just Fresh Kicks raffle guide",
-          "url": "https://justfreshkicks.com/virgil-abloh-archive-nike-air-force-1-low-desert-sand-iv3991/"
-        },
-        {
-          "label": "Sneaker News",
-          "url": "https://sneakernews.com/2026/12/03/virgil-abloh-archive-nike-air-force-1-new-york-release-date/"
-        }
-      ],
-      "firstSeen": "2026-12-12",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-22T13:29:40Z"
     },
     {
       "collab": "fragment design",
@@ -2137,7 +2133,7 @@
           "url": "https://obeygiant.com/"
         }
       ],
-      "notes": "Dec 19, $80, numbered edition of 500, 18x24 inches. Obey's site currently says it is signed by Shepard Fairey and photographer Glen E. Friedman. Sold at the Los Angeles gallery event; no online sale is mentioned, so it only works if you can be there.",
+      "notes": "The Dec 19 Los Angeles signing event has passed. It was an $80 numbered edition of 500; no online sale was found, so only watch Obey's site for leftovers.",
       "resaleNote": "No sold prices found for this print; a rough guess for a dual-signed Fairey print.",
       "sources": [
         {
@@ -2150,7 +2146,7 @@
         }
       ],
       "firstSeen": "2026-12-12",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-22T13:29:40Z"
     },
     {
       "collab": "Takashi Murakami",
@@ -2231,45 +2227,6 @@
       "updated": "2026-12-12T13:27:05Z"
     },
     {
-      "id": "barry-mcgee-untitled-head-figure",
-      "name": "Barry McGee \"Untitled\" Head Figure",
-      "brand": "AllRightsReserved",
-      "collab": "Barry McGee",
-      "category": "Art",
-      "releaseDate": "2026-12-13",
-      "retail": 501,
-      "estResale": 750,
-      "shipping": 40,
-      "confidence": "low",
-      "hype": 3,
-      "method": "Raffle",
-      "where": "DDT Store online draw (now closed)",
-      "buyLinks": [
-        {
-          "label": "DDT Store (draw closed)",
-          "url": "https://ddtstore.com/products/untitled-1"
-        }
-      ],
-      "notes": "The draw closed Dec 13, so you can't enter anymore. Edition of 300 at about $501, shipping around late May 2027; only relevant if you already entered and won.",
-      "resaleNote": "A guess with no sales behind it: the only comparison found is a dealer asking $1,950 for a 1999 McGee figure in an edition of 500.",
-      "sources": [
-        {
-          "label": "Hypebeast",
-          "url": "https://hypebeast.com/2026/12/allrightsreserved-barry-mcgee-untitled-figure-release-info"
-        },
-        {
-          "label": "SpankyStokes",
-          "url": "https://www.spankystokes.com/2026/12/heads-up-barry-mcgees-first-head-figure.html"
-        },
-        {
-          "label": "Jonathan LeVine – 1999 figure",
-          "url": "https://shop.jonathanlevineprojects.com/products/barry-mcgee-tokion-neo-graffiti-project-3d-1999"
-        }
-      ],
-      "firstSeen": "2026-12-13",
-      "updated": "2026-12-14T13:30:43Z"
-    },
-    {
       "id": "mtg-secret-lair-doomsdrop",
       "name": "Magic Secret Lair × Marvel: Doomsdrop",
       "brand": "Wizards of the Coast",
@@ -2289,8 +2246,8 @@
           "url": "https://secretlair.wizards.com/"
         }
       ],
-      "notes": "Dec 16, tied to Avengers: Doomsday. I still found no confirmed price or card list; 2026 drops are usually $29.99 non-foil and $39.99 foil. Decide once the card list is out.",
-      "resaleNote": "A guess based on typical Secret Lair drops; no market price exists yet.",
+      "notes": "Went on sale Dec 16: three drops at $29.99 non-foil or $39.99 foil, plus bundles. A tracker showed most of it sold out by Dec 17, so this only matters if you already bought.",
+      "resaleNote": "Still a guess based on typical Secret Lair drops; all 17 cards are reprints and no sealed sales were found.",
       "sources": [
         {
           "label": "BaseMTG schedule",
@@ -2303,10 +2260,14 @@
         {
           "label": "MTG Drops schedule",
           "url": "https://mtgdrops.com/secret-lair.html"
+        },
+        {
+          "label": "MTG Drops",
+          "url": "https://mtgdrops.com/p/secret-lair-marvel-doomsdrop.html"
         }
       ],
       "firstSeen": "2026-12-13",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-22T13:29:40Z"
     },
     {
       "id": "aj11-low-ie-doernbecher-2027",
@@ -2396,7 +2357,7 @@
       "category": "Collectibles",
       "releaseDate": "",
       "retail": 30,
-      "estResale": 180,
+      "estResale": 140,
       "shipping": 20,
       "confidence": "low",
       "hype": 5,
@@ -2408,8 +2369,8 @@
           "url": "https://www.target.com/p/lava-lamp-needoh-gwp-blue-lava/-/A-1011426606"
         }
       ],
-      "notes": "Restock watch: launched Nov 8 at $30 and sold out within about a day. Ask a Target employee to look up item 1011426606 (blue) or 1011426605 (pink). Sell before Christmas, since a big restock would sink prices.",
-      "resaleNote": "Resell Calendar reported steady sealed eBay sales at $250-$300 in early November; no newer sales were found, so this is cut to $180.",
+      "notes": "Restock watch: one stock tracker showed the pink lamp at 40 of 1,777 Target stores on Dec 19. Ask an employee to look up item 1011426606 (blue) or 1011426605 (pink). Gift demand ends this week, so sell fast.",
+      "resaleNote": "The last reported eBay sales ($250-$300) are from launch week in early November and no newer sales were found, so this is cut to $140.",
       "sources": [
         {
           "label": "Resell Calendar",
@@ -2422,10 +2383,14 @@
         {
           "label": "CartTactic restock report (unverified)",
           "url": "https://carttactic.com/target-needoh-lava-lamp-restock-reported-at-30-20261129/"
+        },
+        {
+          "label": "Squish Nearby",
+          "url": "https://squishnearby.com/"
         }
       ],
       "firstSeen": "2026-12-14",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-22T13:29:40Z"
     },
     {
       "id": "injustice-3-collectors-edition",
@@ -2567,8 +2532,8 @@
           "url": "https://www.vans.com/en-us/news/vans-x-lil-uzi-vert"
         }
       ],
-      "notes": "Lil Uzi Vert's first Vans collection drops today (Dec 17) on vans.com and at select retailers. Vans runs are usually large, so treat it as a small quick flip at best.",
-      "resaleNote": "StockX shows a $196 average and a $149-$375 range on the Old Skool, but those are thin pre-release sales; cut to $175 for Vans-size supply.",
+      "notes": "Released Dec 17 on vans.com and at select retailers. The matching Authentic 44 LX ($100) is reselling well, so check stores for leftover pairs of either; Vans restocks would end the premium.",
+      "resaleNote": "The sister Authentic averaged $194 across 10 eBay sales as of Dec 18; the Old Skool had only thin pre-release StockX sales, so it stays at $175.",
       "sources": [
         {
           "label": "Sneaker News",
@@ -2589,10 +2554,14 @@
         {
           "label": "Hypebae",
           "url": "https://hypebae.com/2026/12/vans-lil-uzi-vert-collab-authetic-44-lx-old-skool-36-sneakers-info-where-to-buy"
+        },
+        {
+          "label": "resell.ing releases",
+          "url": "https://www.resell.ing/releases"
         }
       ],
       "firstSeen": "2026-12-17",
-      "updated": "2026-12-17T13:02:25Z"
+      "updated": "2026-12-22T13:29:40Z"
     },
     {
       "id": "kobe5-protro-eagles",
@@ -2647,7 +2616,7 @@
       "category": "Sneakers",
       "releaseDate": "2026-12-21",
       "retail": 130,
-      "estResale": 190,
+      "estResale": 180,
       "shipping": 15,
       "confidence": "low",
       "hype": 3,
@@ -2659,8 +2628,8 @@
           "url": "https://www.nike.com/launch/r/IO4366-300"
         }
       ],
-      "notes": "Dropped Dec 21 on SNKRS (UK £134.99, EU €149.99, US $130) after a Lagos convention debut Dec 19. Stadium Goods already shows it sold out; run size unknown, quick flip at best.",
-      "resaleNote": "Rough guess from first-time AF1 collabs with niche brands; no resale data yet, and $190 only clears about $12 net.",
+      "notes": "Dropped Dec 21 at $130 on SNKRS and at about eight retailers after a Lagos convention debut Dec 19. Roughly break-even, so not worth chasing.",
+      "resaleNote": "Lowest ask was $193 on Flight Club on Dec 22, one day after release; trimmed to $180.",
       "sources": [
         {
           "label": "Hypebeast",
@@ -2677,10 +2646,14 @@
         {
           "label": "Stadium Goods",
           "url": "https://www.stadiumgoods.com/products/air-force-1-low-street-souk-rage-green-269149"
+        },
+        {
+          "label": "Just Drops",
+          "url": "https://justdrops.com/release/nike/nike-air-force-1-x-street-souk-slime-greens/IO4366-300"
         }
       ],
       "firstSeen": "2026-12-18",
-      "updated": "2026-12-21T13:30:00Z"
+      "updated": "2026-12-22T13:29:40Z"
     },
     {
       "id": "gta6-dualsense-limited",
@@ -2772,6 +2745,386 @@
       ],
       "firstSeen": "2026-12-21",
       "updated": "2026-12-21T13:30:00Z"
+    },
+    {
+      "id": "topps-chrome-marvel-studios-2026-hobby",
+      "name": "2026 Topps Chrome Marvel Studios Hobby Box",
+      "brand": "Topps",
+      "collab": "Marvel Studios",
+      "sku": "",
+      "category": "Trading cards",
+      "releaseDate": "2026-12-23",
+      "retail": 339.99,
+      "estResale": 530,
+      "shipping": 10,
+      "confidence": "low",
+      "hype": 4,
+      "method": "FCFS",
+      "where": "Topps.com (preorders reported sold out); hobby shops",
+      "buyLinks": [
+        {
+          "label": "Topps",
+          "url": "https://www.topps.com"
+        }
+      ],
+      "notes": "Releases Dec 23 with the first live-action Doctor Doom cards. Preorders at $339.99 are reported sold out, so it only works if Topps or a hobby shop has release-day stock at list price. Quick flip.",
+      "resaleNote": "Ten eBay presales averaged $578 as of Dec 17, per resell.ing; cut to $530 because prices often dip once boxes ship.",
+      "sources": [
+        {
+          "label": "resell.ing price guide",
+          "url": "https://www.resell.ing/blog/2026-topps-chrome-marvel-studios-hobby-box-price"
+        },
+        {
+          "label": "resell.ing releases",
+          "url": "https://www.resell.ing/releases"
+        },
+        {
+          "label": "Cardlines",
+          "url": "https://cardlines.com/2026-topps-chrome-marvel-studios/"
+        }
+      ],
+      "firstSeen": "2026-12-22",
+      "updated": "2026-12-22T13:29:40Z"
+    },
+    {
+      "id": "nike-caitlin-1-christmas",
+      "name": "Nike Caitlin 1 \"Christmas\"",
+      "brand": "Nike",
+      "collab": "Caitlin Clark",
+      "sku": "JA4289-300",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-18",
+      "retail": 160,
+      "estResale": 400,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 5,
+      "method": "SNKRS",
+      "where": "Sold out on Nike SNKRS; check Hibbett and other Nike Basketball stores for leftovers",
+      "buyLinks": [
+        {
+          "label": "Nike SNKRS",
+          "url": "https://www.nike.com/launch"
+        },
+        {
+          "label": "Hibbett",
+          "url": "https://www.hibbett.com"
+        }
+      ],
+      "notes": "Released Dec 18 at $160 and sold out the same morning. A restock or in-store watch only: no restock has been announced. Demand is Christmas-themed, so sell immediately if you find a pair.",
+      "resaleNote": "Ten eBay sales averaged $558 as of Dec 19 (median about $495 on launch day), per resell.ing; cut to $400 because holiday demand should fade.",
+      "sources": [
+        {
+          "label": "resell.ing price guide",
+          "url": "https://www.resell.ing/blog/nike-caitlin-1-christmas-price"
+        },
+        {
+          "label": "Just Drops",
+          "url": "https://justdrops.com/release/nike/nike-caitlin-1-christmas/JA4289-300"
+        }
+      ],
+      "firstSeen": "2026-12-22",
+      "updated": "2026-12-22T13:29:40Z"
+    },
+    {
+      "id": "panini-gta6-hobby-box",
+      "name": "Panini Grand Theft Auto VI Sports Trading Card Hobby Box",
+      "brand": "Panini",
+      "collab": "Rockstar Games",
+      "sku": "",
+      "category": "Trading cards",
+      "releaseDate": "2026-12-18",
+      "retail": 100,
+      "estResale": 185,
+      "shipping": 8,
+      "confidence": "low",
+      "hype": 4,
+      "method": "FCFS",
+      "where": "Sold out at Panini America; no restock announced",
+      "buyLinks": [
+        {
+          "label": "Panini America",
+          "url": "https://www.paniniamerica.net"
+        }
+      ],
+      "notes": "Released Dec 18 at $100 and sold out at Panini. Only a flip if Panini restocks at $100; GameStop's $299.99 and other shop prices are above resale. Prices are falling, so sell fast.",
+      "resaleNote": "resell.ing counted eBay sales of $179-$280 from Dec 19-21, mostly around $200 and down from $250 at launch; set at $185.",
+      "sources": [
+        {
+          "label": "resell.ing price guide",
+          "url": "https://www.resell.ing/blog/gta-6-trading-cards-panini-price"
+        },
+        {
+          "label": "GTA VI Insider",
+          "url": "https://gtaviinsider.com/panini-gta-6-trading-cards/"
+        }
+      ],
+      "firstSeen": "2026-12-22",
+      "updated": "2026-12-22T13:29:40Z"
+    },
+    {
+      "id": "one-piece-eb06-east-blue-box",
+      "name": "One Piece Card Game EB-06 East Blue Booster Box",
+      "brand": "Bandai",
+      "collab": "",
+      "sku": "EB-06",
+      "category": "Trading cards",
+      "releaseDate": "2027-01-29",
+      "retail": 119.76,
+      "estResale": 220,
+      "shipping": 10,
+      "confidence": "low",
+      "hype": 4,
+      "method": "FCFS",
+      "where": "Local game stores and card retailers; Bandai sets a price per pack, not per box",
+      "buyLinks": [
+        {
+          "label": "Bandai product page",
+          "url": "https://en.onepiece-cardgame.com/products/eb06.html"
+        }
+      ],
+      "notes": "Releases Jan 29, 2027 at $4.99 a pack, or $119.76 for 24 packs. Few shops sell full boxes at that price, so ask local stores about preorders now; don't pay the inflated online presale prices.",
+      "resaleNote": "TCGplayer presale listings started near $399, but the last two Extra Booster boxes sold for $211 and $272 on Nov 30, per NerdSnack, so $220 is used.",
+      "sources": [
+        {
+          "label": "NerdSnack EB-06 guide",
+          "url": "https://nerdsnack.com/one-piece-eb06-east-blue/"
+        },
+        {
+          "label": "Bandai",
+          "url": "https://en.onepiece-cardgame.com/products/eb06.html"
+        }
+      ],
+      "firstSeen": "2026-12-22",
+      "updated": "2026-12-22T13:29:40Z"
+    },
+    {
+      "id": "lorcana-into-the-inkdark-box",
+      "name": "Disney Lorcana: Into the Inkdark Booster Box",
+      "brand": "Ravensburger",
+      "collab": "Disney",
+      "sku": "",
+      "category": "Trading cards",
+      "releaseDate": "2027-02-12",
+      "retail": 143.76,
+      "estResale": 215,
+      "shipping": 10,
+      "confidence": "low",
+      "hype": 3,
+      "method": "FCFS",
+      "where": "Local game stores and major card retailers (local store prerelease Feb 5)",
+      "buyLinks": [
+        {
+          "label": "Disney Lorcana",
+          "url": "https://www.disneylorcana.com"
+        }
+      ],
+      "notes": "Wide release Feb 12, 2027, with prereleases at local stores from Feb 5. Only pays at the $143.76 list price; ask a local store to hold a box. Quick flip, since prices usually fall after release.",
+      "resaleNote": "TCGplayer presales run about $289-$297, but NerdSnack says that is above every Lorcana box already on the market, so it's cut to $215.",
+      "sources": [
+        {
+          "label": "NerdSnack",
+          "url": "https://nerdsnack.com/lorcana-into-the-inkdark-release-date/"
+        },
+        {
+          "label": "PHD Games",
+          "url": "https://www.phdgames.com/2026/11/16/disney-lorcana-into-the-inkdark-ravensburger/"
+        },
+        {
+          "label": "TCGplayer",
+          "url": "https://www.tcgplayer.com/search/lorcana-tcg/into-the-inkdark?productLineName=lorcana-tcg&setName=into-the-inkdark"
+        }
+      ],
+      "firstSeen": "2026-12-22",
+      "updated": "2026-12-22T13:29:40Z"
+    },
+    {
+      "id": "afgk-af1-01-gorge-green",
+      "name": "A Few Good Kids x Nike Air Force 1 '01 \"Gorge Green\"",
+      "brand": "Nike",
+      "collab": "A Few Good Kids",
+      "sku": "JJ9852-300",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-26",
+      "retail": 150,
+      "estResale": 215,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 3,
+      "method": "SNKRS",
+      "where": "Nike SNKRS; Lapstone & Hammer raffle (in-store pickup only); Feature",
+      "buyLinks": [
+        {
+          "label": "Nike SNKRS",
+          "url": "https://www.nike.com/launch"
+        },
+        {
+          "label": "Lapstone & Hammer",
+          "url": "https://www.lapstoneandhammer.com/products/a-few-good-kids-x-nike-air-force-1-01-gorge-green"
+        }
+      ],
+      "notes": "Dec 26 at 10am ET for $150 as a SNKRS Let Everyone Order launch, which usually means more pairs. Thin quick flip at best.",
+      "resaleNote": "StockX showed a $235 last sale and a $220 top bid before release; trimmed to $215 for the wider launch.",
+      "sources": [
+        {
+          "label": "Just Drops",
+          "url": "https://justdrops.com/release/nike/air-force-1-01-x-a-few-good-kids/JJ9852-300"
+        },
+        {
+          "label": "StockX",
+          "url": "https://stockx.com/nike-air-force-1-low-01-a-few-good-kids"
+        }
+      ],
+      "firstSeen": "2026-12-22",
+      "updated": "2026-12-22T13:29:40Z"
+    },
+    {
+      "id": "jjjjound-nb-990v3-beige-suede",
+      "name": "JJJJound x New Balance 990v3 \"Beige Suede\"",
+      "brand": "New Balance",
+      "collab": "JJJJound",
+      "sku": "U9904D8",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-22",
+      "retail": 219.99,
+      "estResale": 240,
+      "shipping": 15,
+      "confidence": "medium",
+      "hype": 3,
+      "method": "FCFS",
+      "where": "newbalance.com and select retailers, including END.",
+      "buyLinks": [
+        {
+          "label": "New Balance",
+          "url": "https://www.newbalance.com"
+        },
+        {
+          "label": "END.",
+          "url": "https://www.endclothing.com"
+        }
+      ],
+      "notes": "Wider release today, Dec 22, at 10am ET after an October drop on JJJJound's own site. Resale is barely above retail, so buy it to wear, not to flip.",
+      "resaleNote": "Lowest ask was $231 on GOAT on Dec 22, which is a loss after fees.",
+      "sources": [
+        {
+          "label": "Just Drops",
+          "url": "https://justdrops.com/release/new-balance/jjjjound-x-new-balance-990v3-beige-black/U9904D8"
+        },
+        {
+          "label": "Hypebeast",
+          "url": "https://hypebeast.com/2026/12/jjjjound-new-balance-990v3-beige-suede-u9904d8-general-release-info"
+        }
+      ],
+      "firstSeen": "2026-12-22",
+      "updated": "2026-12-22T13:29:40Z"
+    },
+    {
+      "id": "dune-trilogy-steelbook-library-case",
+      "name": "Dune Trilogy 4K Steelbook Library Case (numbered)",
+      "brand": "Warner Bros.",
+      "collab": "Dune",
+      "sku": "",
+      "category": "Collectibles",
+      "releaseDate": "",
+      "retail": 154.96,
+      "estResale": 250,
+      "shipping": 10,
+      "confidence": "low",
+      "hype": 4,
+      "method": "FCFS",
+      "where": "Walmart preorder (sold out Dec 18); an Amazon listing was also reported",
+      "buyLinks": [
+        {
+          "label": "Walmart",
+          "url": "https://www.walmart.com"
+        },
+        {
+          "label": "Amazon",
+          "url": "https://www.amazon.com"
+        }
+      ],
+      "notes": "Restock watch: Walmart's $154.96 preorder sold out the morning of Dec 18. Walmart lists a Sept 18, 2027 ship date that Warner Bros. hasn't confirmed, so money could be tied up for months.",
+      "resaleNote": "Six eBay presales averaged $335 as of Dec 19, per resell.ing; cut to $250 because the edition size is unknown and more preorders may open.",
+      "sources": [
+        {
+          "label": "resell.ing price guide",
+          "url": "https://www.resell.ing/blog/dune-trilogy-steelbook-library-case-price"
+        },
+        {
+          "label": "resell.ing releases",
+          "url": "https://www.resell.ing/releases"
+        }
+      ],
+      "firstSeen": "2026-12-22",
+      "updated": "2026-12-22T13:29:40Z"
+    },
+    {
+      "id": "balun-spd-01-ishowspeed",
+      "name": "Balun SPD-01 by iShowSpeed",
+      "brand": "Balun",
+      "collab": "iShowSpeed",
+      "sku": "",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-18",
+      "retail": 59.99,
+      "estResale": 105,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 3,
+      "method": "FCFS",
+      "where": "GoPuff same-day delivery in 22 US launch markets",
+      "buyLinks": [
+        {
+          "label": "GoPuff",
+          "url": "https://www.gopuff.com"
+        }
+      ],
+      "notes": "Sold out on GoPuff after its Dec 18 launch (limit two, final sale). Balun says restocks are coming, which would shrink the small premium. Watch out for lookalike Balun websites.",
+      "resaleNote": "Resell Calendar says most StockX sales land between $100 and $120, with a full range of $70-$200.",
+      "sources": [
+        {
+          "label": "Resell Calendar",
+          "url": "https://resellcalendar.com/news/news/ishowspeed-balun-spd-01-shoe-sold-out-reseller/"
+        },
+        {
+          "label": "Sole Retriever",
+          "url": "https://www.soleretriever.com/news/articles/where-to-buy-ishowspeed-balun-spd-01-us-drop-december-2026"
+        }
+      ],
+      "firstSeen": "2026-12-22",
+      "updated": "2026-12-22T13:29:40Z"
+    },
+    {
+      "id": "ken-carson-funko-3-pack",
+      "name": "Funko Pop! Ken Carson 3-Pack",
+      "brand": "Funko",
+      "collab": "Ken Carson",
+      "sku": "",
+      "category": "Toys & LEGO",
+      "releaseDate": "2027-03-05",
+      "retail": 300,
+      "estResale": 400,
+      "shipping": 10,
+      "confidence": "low",
+      "hype": 3,
+      "method": "FCFS",
+      "where": "Ken Carson's official store (preorder, one per customer)",
+      "buyLinks": [
+        {
+          "label": "Ken Carson store",
+          "url": "https://shop.kencarson.xyz"
+        }
+      ],
+      "notes": "Preorder opened Dec 18 and was still in stock Dec 19; the store says 500 units. Ships Mar 5, 2027 and is final sale, so it's a risky hold with a thin margin.",
+      "resaleNote": "No 3-pack sales yet; a guess based on the single ComplexCon figure, which sold for $390-$568 since November, per resell.ing.",
+      "sources": [
+        {
+          "label": "resell.ing price guide",
+          "url": "https://www.resell.ing/blog/ken-carson-funko-pop-3-pack-price"
+        }
+      ],
+      "firstSeen": "2026-12-22",
+      "updated": "2026-12-22T13:29:40Z"
     }
   ]
 }

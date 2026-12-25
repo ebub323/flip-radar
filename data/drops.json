@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-23T13:40:01Z",
-  "summary": "Best flips: the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$560, about $94 net, very low odds), and today's Topps Chrome Marvel Studios hobby box ($339.99 → ~$530, about $89 net) if you find one at list price. The Nike Caitlin 1 \"Christmas\" (Dec 18, $160 → ~$400, about $164 net) still showed stock at two tracked retailers this morning, so check stores quickly. The Pokémon 30th Celebration UPC now costs $189.77 at Amazon and still nets about $49; the Corteiz Shox \"Black Widow\" (Dec 25) has slipped to a small loss, and no new art drops cleared the bar.",
+  "lastRun": "2026-12-25T08:17:26Z",
+  "summary": "Best dated flip: the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$560, about $94 net), though it's a SNKRS draw with very low odds. The Xbox Series X25 by Amazon or Best Buy invite ($899.99 → ~$1,350, about $176 net but only a 17% return, just under our cop line) and any leftover Nike Caitlin 1 \"Christmas\" from Dec 18 ($160 → ~$330, about $103 net) are worth trying too, but Caitlin prices are falling. The Corteiz Shox and Kobe 6 \"Coals\" releasing today are small losses after fees, and no new art, LEGO or watch drops cleared the bar.",
   "drops": [
     {
       "brand": "Jordan",
@@ -157,7 +157,7 @@
       "name": "Shox R419 \"Black Widow\"",
       "notes": "Corteiz drop Dec 25: the r419.com countdown points to 4:19pm London / 11:19am ET, but Sole Retriever says 2pm ET, so check early. SNKRS follows Dec 30 at 10am ET for $190 as a Let Everyone Order launch.",
       "releaseDate": "2026-12-25",
-      "resaleNote": "Lowest GOAT ask fell from $302 to $254 by Dec 23, before either release; $235 allows for the wider Dec 30 SNKRS launch and is a small loss after fees.",
+      "resaleNote": "Lowest GOAT ask held at $254 on Dec 24 and StockX averaged about $240 over eight sales; $235 allows for the wider Dec 30 SNKRS launch and is a small loss after fees.",
       "retail": 190,
       "sources": [
         {
@@ -221,7 +221,7 @@
           "url": "https://justdrops.com/release/nike/corteiz-x-nike-shox-r419-black/IQ9951-002"
         }
       ],
-      "updated": "2026-12-23T13:40:01Z",
+      "updated": "2026-12-25T08:17:26Z",
       "where": "Corteiz online Dec 25 (register at r419.com first), then Nike SNKRS Dec 30 (reported)",
       "id": "corteiz-shox-r419-black",
       "buyLinks": [
@@ -251,7 +251,7 @@
       "hype": 3,
       "method": "SNKRS",
       "name": "Air Trainer SC Low",
-      "notes": "Releases today (Dec 17) at $120 on SNKRS; check the app for the exact time. Small-shop collab, but SNKRS stock could thin the margin.",
+      "notes": "Released Dec 17 at $120 on SNKRS. Small-shop collab, but SNKRS stock could thin the margin.",
       "releaseDate": "2026-12-17",
       "resaleNote": "StockX shows only two pre-release sales, both at $349; that's too few to trust, so this is cut to $185.",
       "retail": 120,
@@ -537,8 +537,8 @@
           "url": "https://www.target.com"
         }
       ],
-      "notes": "Amazon was last logged in stock on Dec 22 at $189.77, up from $179.99, and that is the only store price that leaves a real profit. Walmart ($224.97, by drawing) is thin and Target's $249.99 loses money after fees. Sell quickly rather than hold.",
-      "resaleNote": "TCGplayer market price on Dec 22 was $322 (Day) and $350 (Night), per Swooper, but both are down over 40% since mid-October, so $300 is used.",
+      "notes": "Amazon was last logged in stock on Dec 22 at $189.77, but that wasn't rechecked today. Target's $249.99 loses money after fees and marketplace sellers on Walmart ask over $300. Sell quickly rather than hold.",
+      "resaleNote": "PriceCharting logged a TCGplayer sale of the Day box at $299.98 on Dec 18, and the Night box's TCGplayer market price was about $323-$345, so $300 is used.",
       "sources": [
         {
           "label": "Pokémon.com",
@@ -606,7 +606,7 @@
         }
       ],
       "firstSeen": "2026-11-19",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "aj4-bin23-2026",
@@ -629,8 +629,8 @@
           "url": "https://www.nike.com/launch"
         }
       ],
-      "notes": "Dec 26 at 10am ET for $355; about 2,300 pairs reported. SNKRS is now listed as a draw, plus five tracked retailers (three first come, first served). Quick flip if you win, but odds are very low.",
-      "resaleNote": "Lowest GOAT ask was $678 on Dec 23 and StockX showed a $660 last sale, but those are pre-release prices, so $560 allows for a post-launch slide.",
+      "notes": "Dec 26 at 10am ET for $355; about 2,300 pairs reported. It's a SNKRS draw, plus a few tracked retailers (two first come, first served). Quick flip if you win, but odds are very low.",
+      "resaleNote": "Lowest GOAT ask was $668 on Dec 24 and StockX showed a $650 last sale, but those are pre-release prices, so $560 allows for a post-launch slide.",
       "sources": [
         {
           "label": "GOAT listing",
@@ -715,10 +715,14 @@
         {
           "label": "Just Drops",
           "url": "https://justdrops.com/release/nike/air-jordan-4-retro-4-bin-23/JA3588-200"
+        },
+        {
+          "label": "Just Drops",
+          "url": "https://justdrops.com/release/jordan/air-jordan-4-retro-og-bin-23/JA3588-200"
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -762,55 +766,7 @@
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-22T13:29:40Z"
-    },
-    {
-      "id": "gt-30th-dualsense",
-      "name": "DualSense Wireless Controller – Gran Turismo 30th Anniversary Limited Edition",
-      "brand": "Sony PlayStation",
-      "collab": "Gran Turismo",
-      "sku": "",
-      "category": "Tech",
-      "releaseDate": "2026-12-10",
-      "retail": 84.99,
-      "estResale": 110,
-      "shipping": 12,
-      "confidence": "low",
-      "hype": 2,
-      "method": "FCFS",
-      "where": "PlayStation Direct (pre-orders opened Oct 22, limited quantities) and select retailers",
-      "buyLinks": [
-        {
-          "label": "PlayStation Direct",
-          "url": "https://direct.playstation.com/en-us/"
-        },
-        {
-          "label": "PlayStation – GT Limited Edition page",
-          "url": "https://www.playstation.com/en-gb/accessories/dualsense-wireless-controller/buy-now/product/gran-turismo-limited-edition/"
-        }
-      ],
-      "notes": "Releases Dec 10 at $84.99 in limited quantities; no sell-out reports found yet. Only worth it if pre-orders sell out — otherwise skip. Nov 27: pre-orders reported gone at Amazon, MediaMarkt and others in Germany; Sony's own store still had stock.",
-      "resaleNote": "No resale data yet; based on the GTA 6 DualSense comp ($130–$150 on eBay) discounted for much lower hype.",
-      "sources": [
-        {
-          "label": "PlayStation LifeStyle",
-          "url": "https://www.playstationlifestyle.net/2026/10/14/gran-turismo-7-ps5-dualsense-controller-price-release-date"
-        },
-        {
-          "label": "Gematsu",
-          "url": "https://www.gematsu.com/2026/10/gran-turismo-limited-edition-dualsense-controller-announced"
-        },
-        {
-          "label": "Resell Calendar – GTA 6 DualSense comp",
-          "url": "https://resellcalendar.com/news/news/gta-6-controller-playstation-dualsense-reseller-sold-out/"
-        },
-        {
-          "label": "News Minimalist",
-          "url": "https://www.newsminimalist.com/articles/gran-turismo-ps5-controller-nearly-sold-out-before-december-release-c7086ad1"
-        }
-      ],
-      "firstSeen": "2026-11-23",
-      "updated": "2026-12-08T13:00:00Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "xbox-series-x25",
@@ -841,7 +797,7 @@
         }
       ],
       "notes": "Best Buy opened invites Dec 10 and Amazon's invite request returned Dec 14 at $899.99; as of Dec 17 The Shortcut still listed both as invite-only. Only 25,000 units exist. Requesting doesn't guarantee one, so it's a quick flip only if you're picked.",
-      "resaleNote": "Resell Calendar put eBay sales at $1,300-$1,500 and PriceCharting shows eBay asks from about $1,212, so the estimate is trimmed to $1,350.",
+      "resaleNote": "StockX showed a $1,470 last sale and a $1,387 three-month average, and Resell Calendar put eBay sales at $1,500-$1,800; prices are cooling, so $1,350 is used.",
       "sources": [
         {
           "label": "Resell Calendar – Microsoft invites",
@@ -909,7 +865,7 @@
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-12-22T13:29:40Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "aj4-pink-thunder",
@@ -976,7 +932,7 @@
       "category": "Sneakers",
       "releaseDate": "2026-12-24",
       "retail": 215,
-      "estResale": 220,
+      "estResale": 210,
       "shipping": 15,
       "confidence": "medium",
       "hype": 3,
@@ -992,8 +948,8 @@
           "url": "https://www.footlocker.com"
         }
       ],
-      "notes": "Dec 24 at 10am ET for $215 on SNKRS and at about 21 retailers. Wide release and a loss after fees, so skip it as a flip.",
-      "resaleNote": "Lowest GOAT ask was only $230 on Dec 23, before the wide release.",
+      "notes": "Released Dec 24 at $215 and still in stock at 26 of 29 tracked retailers that night. Easy to buy and a loss after fees, so skip it as a flip.",
+      "resaleNote": "Lowest ask was $229 on Flight Club on Dec 24 with stores still full, so it's trimmed to $210.",
       "sources": [
         {
           "label": "Sneaker News",
@@ -1033,7 +989,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "jaide-aj1-low-og",
@@ -1070,46 +1026,6 @@
         {
           "label": "Sneaker Bar Detroit",
           "url": "https://sneakerbardetroit.com/jaide-air-jordan-1-low-og/"
-        }
-      ],
-      "firstSeen": "2026-11-25",
-      "updated": "2026-12-08T13:00:00Z"
-    },
-    {
-      "id": "kobe10-protro-duke",
-      "name": "Nike Kobe 10 Protro \"Duke\" PE",
-      "brand": "Nike",
-      "collab": "",
-      "sku": "JW6581-001",
-      "category": "Sneakers",
-      "releaseDate": "2026-12-10",
-      "retail": 190,
-      "estResale": 260,
-      "shipping": 15,
-      "confidence": "low",
-      "hype": 3,
-      "method": "SNKRS",
-      "where": "Nike SNKRS and select retailers (limited)",
-      "buyLinks": [
-        {
-          "label": "Nike SNKRS",
-          "url": "https://www.nike.com/launch"
-        }
-      ],
-      "notes": "Black Duke PE coming to retail for Holiday 2026 via select retailers; the Dec 10 date comes from release calendars, not Nike. Quick flip if it's as limited as reported.",
-      "resaleNote": "No resale data yet; estimate based on Kobe Protro PEs usually trading $50-100 over retail.",
-      "sources": [
-        {
-          "label": "Sneaker News",
-          "url": "https://sneakernews.com/2026/11/18/nike-kobe-10-protro-duke-jw6581-001/"
-        },
-        {
-          "label": "Sole Retriever",
-          "url": "https://www.soleretriever.com/sneaker-release-dates/nike/kobe-10/nike-kobe-10-protro-duke-pe-jw6581-001"
-        },
-        {
-          "label": "Sneaker Files",
-          "url": "https://www.sneakerfiles.com/nike-kobe-10-protro-duke-pe/"
         }
       ],
       "firstSeen": "2026-11-25",
@@ -1200,8 +1116,8 @@
           "url": "https://www.hibbett.com"
         }
       ],
-      "notes": "Dec 25 at 10am ET for $190 on SNKRS and at about 15 retailers. Resale has cooled, so it's a small loss after fees; only worth it to wear or if asks recover.",
-      "resaleNote": "Lowest GOAT ask was $233 on Dec 23, and ten eBay sales of early pairs averaged $249, per resell.ing.",
+      "notes": "Dec 25 at 10am ET for $190 as a SNKRS Let Everyone Order launch and at about 13 retailers. Small loss after fees, so only worth it to wear.",
+      "resaleNote": "Lowest GOAT ask was still $233 on Dec 24, and ten eBay sales of early pairs averaged $249, per resell.ing.",
       "sources": [
         {
           "label": "CartTactic",
@@ -1254,10 +1170,14 @@
         {
           "label": "SneakerPulse – Kobe 6 resale history",
           "url": "https://buttondown.com/sneaker-pulse/archive/which-kobe-protros-hold-their-value-kobe-6s/"
+        },
+        {
+          "label": "Just Drops",
+          "url": "https://justdrops.com/release/nike/nike-kobe-6-protro-coals/IO6261-001"
         }
       ],
       "firstSeen": "2026-12-04",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "tekken-nike-am1-low-poly-combo",
@@ -1536,7 +1456,7 @@
       "category": "Trading cards",
       "releaseDate": "2027-02-06",
       "retail": 59.99,
-      "estResale": 105,
+      "estResale": 120,
       "shipping": 8,
       "confidence": "low",
       "hype": 4,
@@ -1553,7 +1473,7 @@
         }
       ],
       "notes": "Feb 6, 2027 release with prereleases from Jan 23; Pokémon Center preorders aren't open yet. A PC exclusive ETB at MSRP is the only version worth buying to flip.",
-      "resaleNote": "Standard-box preorders run from about $90 at Walmart to $131 on Tabletop Meta, but preorder prices usually fall after release, so $105 is a cautious estimate.",
+      "resaleNote": "UnboxTCG tracks this Pokémon Center box at $256 in presale, but the last four regular-set versions now sit at $109-$148, so $120 is used.",
       "sources": [
         {
           "label": "PokeInsider release calendar",
@@ -1574,10 +1494,14 @@
         {
           "label": "Walmart price drop report",
           "url": "https://www.newsminimalist.com/articles/pokemon-tcg-flowing-fists-elite-trainer-box-drops-to-record-low-dollar8988-at-walmart-79ffd9e6"
+        },
+        {
+          "label": "UnboxTCG",
+          "url": "https://unboxtcg.com/pages/pokemon-elite-trainer-boxes"
         }
       ],
       "firstSeen": "2026-12-07",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "lego-10307-eiffel-tower",
@@ -1788,7 +1712,7 @@
           "url": "https://www.timberland.com/"
         }
       ],
-      "notes": "Releases today, Dec 14, at $250 in Wheat and Black, with a matching 3-Eye Boat Shoe. Sold by Timberland and select shops; Sneaker Politics is running an online draw. Quick flip at best.",
+      "notes": "Released Dec 14 at $250 in Wheat and Black, with a matching 3-Eye Boat Shoe, at Timberland and select shops. Quick flip at best.",
       "resaleNote": "No sell-out reports or sales data found yet; assumes a moderate premium for a first fragment collab.",
       "sources": [
         {
@@ -1836,7 +1760,7 @@
           "url": "https://www.footlocker.com/"
         }
       ],
-      "notes": "Drops today, Dec 18 (Avengers: Doomsday opening day), at $240 via SNKRS, Foot Locker, Hibbett, Shiekh and Shoe Palace. Sneaker Files calls it a general release, so expect plenty of supply and a loss after fees.",
+      "notes": "Released Dec 18 at $240 via SNKRS, Foot Locker, Hibbett, Shiekh and Shoe Palace. Sneaker Files calls it a general release, so expect plenty of supply and a loss after fees.",
       "resaleNote": "Pre-release StockX trades averaged $306, but general-release Foamposite retros usually settle lower once pairs ship; set at $270.",
       "sources": [
         {
@@ -1870,7 +1794,7 @@
       "brand": "Jordan",
       "sku": "IU4982-600",
       "category": "Sneakers",
-      "releaseDate": "2026-12-18",
+      "releaseDate": "2026-12-26",
       "retail": 155,
       "estResale": 200,
       "shipping": 15,
@@ -1884,7 +1808,7 @@
           "url": "https://www.socialstatuspgh.com/"
         }
       ],
-      "notes": "Dates conflict: Sneaker Freaker and StockX list Dec 18, Sneaker Files says Dec 26, and Just Fresh Kicks only says December. Check Social Status before planning around it.",
+      "notes": "Sneaker Files and Street Radar both list Dec 26 at $155, while earlier listings said Dec 18. Check Social Status before planning around it.",
       "resaleNote": "No sales data found; based on typical modest premiums for boutique Jordan 1 Low collabs.",
       "sources": [
         {
@@ -1902,10 +1826,14 @@
         {
           "label": "Sneaker Files calendar",
           "url": "https://www.sneakerfiles.com/release-dates/"
+        },
+        {
+          "label": "Sneaker Files",
+          "url": "https://www.sneakerfiles.com/air-jordan-release-dates/"
         }
       ],
       "firstSeen": "2026-12-12",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "collab": "FromSoftware",
@@ -2020,10 +1948,14 @@
         {
           "label": "Gear Patrol",
           "url": "https://www.gearpatrol.com/watches/moonswatch-mission-to-earthphase-silver-snowflake/"
+        },
+        {
+          "label": "Teddy Baldassarre",
+          "url": "https://teddybaldassarre.com/blogs/watches/omega-swatch-moonswatch-mission-to-earthphase-silver-snowflake"
         }
       ],
       "firstSeen": "2026-12-12",
-      "updated": "2026-12-18T14:08:58Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "collab": "Glen E. Friedman",
@@ -2059,49 +1991,6 @@
       ],
       "firstSeen": "2026-12-12",
       "updated": "2026-12-22T13:29:40Z"
-    },
-    {
-      "collab": "Takashi Murakami",
-      "id": "murakami-dodgers-ohtani-jersey-2026",
-      "name": "Takashi Murakami x Dodgers \"Superbloom\" Ohtani Stadium Jersey",
-      "brand": "Nike / MLB",
-      "category": "Apparel",
-      "releaseDate": "2026-12-10",
-      "retail": 315,
-      "estResale": 430,
-      "shipping": 15,
-      "confidence": "low",
-      "hype": 4,
-      "method": "FCFS",
-      "where": "Complex, Fanatics, MLB Shop and the Dodger Stadium team store",
-      "buyLinks": [
-        {
-          "label": "Complex",
-          "url": "https://www.complex.com/shop/artists/takashi%20murakami"
-        },
-        {
-          "label": "Fanatics",
-          "url": "https://www.fanatics.com/"
-        },
-        {
-          "label": "MLB Shop",
-          "url": "https://www.mlbshop.com/"
-        }
-      ],
-      "notes": "Released Dec 10. Complex still showed the white $315 Ohtani jersey in stock when last read, so there's no rush premium yet. Wait for a sell-out before treating it as a flip.",
-      "resaleNote": "Last year's $250 Ohtani version resold for $400-$500, and presale asks for this one sit around $450; retail is higher this time.",
-      "sources": [
-        {
-          "label": "Complex",
-          "url": "https://www.complex.com/sports/a/oruny-choi/takashi-murakami-dodgers-superbloom-release-date"
-        },
-        {
-          "label": "Resell Calendar",
-          "url": "https://resellcalendar.com/news/news/takashi-murakami-dodgers-collab-superbloom-2026-reseller/"
-        }
-      ],
-      "firstSeen": "2026-12-12",
-      "updated": "2026-12-12T13:27:05Z"
     },
     {
       "collab": "Dune: Part Three",
@@ -2242,7 +2131,7 @@
           "url": "https://www.nike.com/launch"
         }
       ],
-      "notes": "Reported as a limited two-pair set for $500 on Feb 1, 2027, though Complex says spring and Jordan Brand has not confirmed anything. Expensive to hold if the run turns out large.",
+      "notes": "Reported as a limited two-pair set for $500. Sneaker Files says Feb 1, 2027, claqa says Feb 28 and Complex says spring; Jordan Brand hasn't confirmed anything. Expensive to hold if the run is large.",
       "resaleNote": "A guess: a modest premium for a reported limited pack, with no sales data yet.",
       "sources": [
         {
@@ -2256,10 +2145,14 @@
         {
           "label": "Yahoo Shopping",
           "url": "https://shopping.yahoo.com/style/shoes/articles/air-jordan-4-laser-pack-174047558.html"
+        },
+        {
+          "label": "claqa",
+          "url": "https://claqa.com/releases"
         }
       ],
       "firstSeen": "2026-12-13",
-      "updated": "2026-12-14T13:30:43Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "needoh-lava-lamp-target",
@@ -2517,7 +2410,7 @@
         }
       ],
       "firstSeen": "2026-12-17",
-      "updated": "2026-12-17T13:02:25Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "street-souk-af1-low-slime-green",
@@ -2528,7 +2421,7 @@
       "category": "Sneakers",
       "releaseDate": "2026-12-21",
       "retail": 130,
-      "estResale": 170,
+      "estResale": 165,
       "shipping": 15,
       "confidence": "low",
       "hype": 3,
@@ -2540,8 +2433,8 @@
           "url": "https://www.nike.com/launch/r/IO4366-300"
         }
       ],
-      "notes": "Dropped Dec 21 at $130 and was still in stock at 4 of 8 tracked retailers on Dec 23. No rush and no profit, so skip it as a flip.",
-      "resaleNote": "Lowest GOAT ask slipped to $185 on Dec 23; trimmed to $170 because stores still have pairs.",
+      "notes": "Dropped Dec 21 at $130 and was still in stock at 2 of 6 tracked retailers on Dec 24. No profit after fees, so skip it as a flip.",
+      "resaleNote": "Lowest GOAT ask slipped again to $179 on Dec 24, so the estimate is trimmed to $165.",
       "sources": [
         {
           "label": "Hypebeast",
@@ -2562,10 +2455,14 @@
         {
           "label": "Just Drops",
           "url": "https://justdrops.com/release/nike/nike-air-force-1-x-street-souk-slime-greens/IO4366-300"
+        },
+        {
+          "label": "Just Drops",
+          "url": "https://justdrops.com/release/nike/nike-air-force-1-low-x-street-souk/IO4366-300"
         }
       ],
       "firstSeen": "2026-12-18",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "gta6-dualsense-limited",
@@ -2679,8 +2576,8 @@
           "url": "https://www.topps.com"
         }
       ],
-      "notes": "Releases today, Dec 23, with the first live-action Doctor Doom cards. Preorders at $339.99 were reported sold out, so it only works if Topps or a hobby shop has stock at list price. Quick flip.",
-      "resaleNote": "Ten eBay presales averaged $578 as of Dec 17, per resell.ing, and Hobby Monitor showed about $580 in listings on Dec 21; cut to $530 because prices often dip once boxes ship.",
+      "notes": "Released Dec 23. Topps.com presales at $339.99 were reported sold out and hobby shops now ask $550-$700, so it only works if you find one near list price. Quick flip.",
+      "resaleNote": "Ten eBay presales averaged $578 as of Dec 17, per resell.ing, and Hobby Monitor showed $580 in listings on Dec 21; $530 allows for a dip now that boxes have shipped.",
       "sources": [
         {
           "label": "resell.ing price guide",
@@ -2693,10 +2590,14 @@
         {
           "label": "Cardlines",
           "url": "https://cardlines.com/2026-topps-chrome-marvel-studios/"
+        },
+        {
+          "label": "Hobby Monitor",
+          "url": "https://www.hobbymonitor.com/breaks/2026-topps-chrome-marvel-studios-hobby-box"
         }
       ],
       "firstSeen": "2026-12-22",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "nike-caitlin-1-christmas",
@@ -2707,7 +2608,7 @@
       "category": "Sneakers",
       "releaseDate": "2026-12-18",
       "retail": 160,
-      "estResale": 400,
+      "estResale": 330,
       "shipping": 15,
       "confidence": "low",
       "hype": 5,
@@ -2723,8 +2624,8 @@
           "url": "https://www.hibbett.com"
         }
       ],
-      "notes": "Released Dec 18 at $160 and sold out on SNKRS the same morning. Just Drops showed stock at 2 of 5 tracked retailers early on Dec 23, so check Hibbett and other stores for your size. Demand is Christmas-themed, so sell immediately.",
-      "resaleNote": "Lowest GOAT ask was $449 on Dec 23, and ten eBay sales averaged $558 as of Dec 19, per resell.ing; cut to $400 because holiday demand should fade.",
+      "notes": "Released Dec 18 at $160 and sold out on SNKRS the same morning. Just Drops still listed it as available on Dec 24 and tracks three retailers, so check Hibbett for your size. Holiday demand is about to fade, so sell immediately.",
+      "resaleNote": "Lowest ask fell to $422 on Flight Club by Dec 24 (from $449 a day earlier) and StockX showed one sale at $235, so this is cut from $400 to $330.",
       "sources": [
         {
           "label": "resell.ing price guide",
@@ -2736,7 +2637,7 @@
         }
       ],
       "firstSeen": "2026-12-22",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "panini-gta6-hobby-box",
@@ -2796,7 +2697,7 @@
         }
       ],
       "notes": "Releases Jan 29, 2027 at $4.99 a pack, or $119.76 for 24 packs. Few shops sell full boxes at that price, so ask local stores about preorders now; don't pay the inflated online presale prices.",
-      "resaleNote": "TCGplayer presale listings started near $399, but the last two Extra Booster boxes sold for $211 and $272 on Nov 30, per NerdSnack, so $220 is used.",
+      "resaleNote": "The lowest TCGplayer presale was $279.97 on Dec 23, down from about $399, and the last two Extra Booster boxes sold for $211 and $272, per NerdSnack, so $220 is used.",
       "sources": [
         {
           "label": "NerdSnack EB-06 guide",
@@ -2805,10 +2706,14 @@
         {
           "label": "Bandai",
           "url": "https://en.onepiece-cardgame.com/products/eb06.html"
+        },
+        {
+          "label": "Shonen TCG",
+          "url": "https://www.shonentcg.com/blog/one-piece-eb-06-box-price"
         }
       ],
       "firstSeen": "2026-12-22",
-      "updated": "2026-12-22T13:29:40Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "lorcana-into-the-inkdark-box",
@@ -2885,10 +2790,14 @@
         {
           "label": "StockX",
           "url": "https://stockx.com/nike-air-force-1-low-01-a-few-good-kids"
+        },
+        {
+          "label": "Complex",
+          "url": "https://www.complex.com/sneakers/a/victor-deng/sneaker-release-guide-12-22-26-nike-kobe-6-coals"
         }
       ],
       "firstSeen": "2026-12-22",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "jjjjound-nb-990v3-beige-suede",
@@ -3077,10 +2986,14 @@
         {
           "label": "Sole Retriever",
           "url": "https://www.soleretriever.com/news/articles/nike-caitlin-1-3x-black-official-images"
+        },
+        {
+          "label": "Just Drops",
+          "url": "https://justdrops.com/release/nike/nike-caitlin-1-triple-black/IH7423-001"
         }
       ],
       "firstSeen": "2026-12-23",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "kobe6-vapor-edge-cleats-coals",
@@ -3103,16 +3016,20 @@
           "url": "https://www.nike.com/launch"
         }
       ],
-      "notes": "Dec 25 at 10am ET for $210 as a SNKRS Let Everyone Order launch. Fewer stores carry it than the basketball shoe, but football cleats have a much smaller pool of buyers.",
-      "resaleNote": "Lowest GOAT ask was $599 on Dec 23; cut in half because it is a pre-release ask and no sales were found.",
+      "notes": "Dec 25 at 10am ET for $210 as a SNKRS Let Everyone Order launch, plus about five tracked retailers. Cleats have a small pool of buyers, so treat it as a gamble.",
+      "resaleNote": "The lowest GOAT ask was $599 on Dec 24, but that is a pre-release ask and not a sale, so the estimate stays at $300.",
       "sources": [
         {
           "label": "Just Drops",
           "url": "https://justdrops.com/release/nike/nike-vapor-edge-kobe-6-se-coals/FQ7645-001"
+        },
+        {
+          "label": "Just Drops",
+          "url": "https://justdrops.com/release/nike/nike-vapor-edge-kobe-6-se-black-and-venom-green-football-cleats-coals/FQ7645-001"
         }
       ],
       "firstSeen": "2026-12-23",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "nike-mind-001-light-orewood",
@@ -3216,7 +3133,7 @@
         }
       ],
       "firstSeen": "2026-12-23",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "topps-bowman-draft-2026-hobby",
@@ -3252,7 +3169,7 @@
         }
       ],
       "firstSeen": "2026-12-23",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "topps-finest-football-2026-hobby",
@@ -3312,7 +3229,7 @@
         }
       ],
       "notes": "Game, SteelBook and Samus amiibo, out Jan 28, 2027. Preorders are reported sold out and past restocks went quickly, so set alerts and only buy at $119.99. Sell at launch, before more stock arrives.",
-      "resaleNote": "eBay presales ran $170-$300 in mid-November, down from about $272 on average in October, per resell.ing; no December figures were found.",
+      "resaleNote": "Reported eBay sales range from $230 to $325, though those reports date from the fall; $215 allows for a drop once copies ship and restocks land.",
       "sources": [
         {
           "label": "Resell.ing breakdown",
@@ -3321,10 +3238,14 @@
         {
           "label": "TrackaLacker",
           "url": "https://www.trackalacker.com/articles/news/metroid-ravenous-special-edition-switch-2-restock"
+        },
+        {
+          "label": "Restock tracker",
+          "url": "https://metroidravenous.org/restock-tracker/"
         }
       ],
       "firstSeen": "2026-12-23",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-25T08:17:26Z"
     },
     {
       "id": "kith-lotr-middle-earth-quarter-zip",
@@ -3347,8 +3268,8 @@
           "url": "https://kith.com"
         }
       ],
-      "notes": "Dropped Dec 21 at $195 and sold out online within about an hour; no restock is announced. Only worth it if a Kith shop still has one or sizes return online. Final sale.",
-      "resaleNote": "Ten eBay sales averaged $642 as of Dec 22, up from about $499 on drop day, per resell.ing; cut to $420 because launch-week prices usually fade.",
+      "notes": "Released Dec 21 at $195 and sold out in every size on kith.com when checked Dec 25. Only a flip if you already have one or Kith restocks; all sales are final.",
+      "resaleNote": "Resell Calendar reported sales upwards of $500 a day after launch, and StockX showed a single sale of the sister Trilogy zip at £392; $420 allows for early hype fading.",
       "sources": [
         {
           "label": "Resell.ing breakdown",
@@ -3357,10 +3278,129 @@
         {
           "label": "Resell.ing releases",
           "url": "https://www.resell.ing/releases"
+        },
+        {
+          "label": "Resell Calendar",
+          "url": "https://resellcalendar.com/news/news/kith-lord-of-the-rings-lotr-collection-reseller/"
         }
       ],
       "firstSeen": "2026-12-23",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-25T08:17:26Z"
+    },
+    {
+      "id": "well-off-forever-air-dt-proto-92",
+      "name": "Well Off Forever x Nike Air DT Proto '92",
+      "brand": "Nike",
+      "collab": "Well Off Forever (Deion Sanders Jr.)",
+      "sku": "JF7593-100",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-30",
+      "retail": 180,
+      "estResale": 260,
+      "shipping": 15,
+      "confidence": "low",
+      "hype": 3,
+      "method": "SNKRS",
+      "where": "Nike SNKRS and one or two select retailers",
+      "buyLinks": [
+        {
+          "label": "Nike SNKRS launches",
+          "url": "https://www.nike.com/launch"
+        }
+      ],
+      "notes": "Dec 30 at 10am ET for $180 as a SNKRS Let Everyone Order launch, after earlier reports of Nov 30. Few stores carry it, but the size of the run is unknown. Quick flip at best.",
+      "resaleNote": "The only price found is a $1,050 Flight Club ask from before release, which isn't reliable; $260 is a guess, with no sales data.",
+      "sources": [
+        {
+          "label": "Just Drops",
+          "url": "https://justdrops.com/release/nike/well-off-forever-x-nike-air-dt-proto-92-white-metallic-gold/JF7593-100"
+        },
+        {
+          "label": "Because Sneakers",
+          "url": "https://becausesneakers.com/nike-air-dt-proto-92-well-off-forever-off-noir-white/"
+        }
+      ],
+      "firstSeen": "2026-12-25",
+      "updated": "2026-12-25T08:17:26Z"
+    },
+    {
+      "id": "nike-caitlin-1-sea-of-red",
+      "name": "Nike Caitlin 1 \"Sea of Red\"",
+      "brand": "Nike",
+      "collab": "Caitlin Clark",
+      "sku": "IH7423-601",
+      "category": "Sneakers",
+      "releaseDate": "2026-12-21",
+      "retail": 140,
+      "estResale": 190,
+      "shipping": 15,
+      "confidence": "medium",
+      "hype": 4,
+      "method": "SNKRS",
+      "where": "Sold out at Nike; check Hibbett, Foot Locker and DICK'S for leftovers",
+      "buyLinks": [
+        {
+          "label": "Nike SNKRS launches",
+          "url": "https://www.nike.com/launch"
+        },
+        {
+          "label": "Hibbett",
+          "url": "https://www.hibbett.com"
+        }
+      ],
+      "notes": "Released Dec 21 and reported sold out at Nike within minutes. Just Drops and StockX list retail at $140, while Sports Illustrated says $160. Roughly break-even after fees, so only buy at $140 or less.",
+      "resaleNote": "StockX averaged $201, per Sports Illustrated, and the lowest GOAT ask was $206 on Dec 24; trimmed to $190.",
+      "sources": [
+        {
+          "label": "Sports Illustrated",
+          "url": "https://www.si.com/fannation/sneakers/news/nike-caitlin-1-sea-of-red-sold-out-heres-where-to-buy-it"
+        },
+        {
+          "label": "Just Drops",
+          "url": "https://justdrops.com/release/nike/nike-caitlin-1-sea-of-red/IH7423-601"
+        }
+      ],
+      "firstSeen": "2026-12-25",
+      "updated": "2026-12-25T08:17:26Z"
+    },
+    {
+      "id": "pokemon-day-2027-collection",
+      "name": "Pokémon TCG Pokémon Day 2027 Collection",
+      "brand": "Pokémon",
+      "collab": "",
+      "category": "Trading cards",
+      "releaseDate": "2027-01-29",
+      "retail": 14.99,
+      "estResale": 28,
+      "shipping": 7,
+      "confidence": "low",
+      "hype": 3,
+      "method": "FCFS",
+      "where": "Miniature Market, Best Buy, GameStop and other Pokémon TCG retailers",
+      "buyLinks": [
+        {
+          "label": "Miniature Market",
+          "url": "https://www.miniaturemarket.com/Pokemon-TCG-Pokemon-Day-2027-Collection-Preorder/PKU10731"
+        },
+        {
+          "label": "Pokémon Center",
+          "url": "https://www.pokemoncenter.com"
+        }
+      ],
+      "notes": "Jan 29, 2027 at $14.99 with a foil Pikachu promo and three packs. Miniature Market listed it at $14.99, six per customer; Best Buy was reported sold out. About break-even one at a time, so skip marked-up shops.",
+      "resaleNote": "Based on shop preorders of $20-$40, not confirmed sales; $28 is a cautious middle.",
+      "sources": [
+        {
+          "label": "Screen Rant",
+          "url": "https://screenrant.com/pokemon-day-2027-collection-january-release/"
+        },
+        {
+          "label": "Restock Buddy",
+          "url": "https://restockbuddy.app/p/pokemon-day-2027-collection"
+        }
+      ],
+      "firstSeen": "2026-12-25",
+      "updated": "2026-12-25T08:17:26Z"
     }
   ]
 }

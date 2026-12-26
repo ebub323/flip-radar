@@ -1,111 +1,7 @@
 {
-  "lastRun": "2026-12-25T08:17:26Z",
-  "summary": "Best dated flip: the Air Jordan 4 \"BIN 23\" on Dec 26 ($355 → ~$560, about $94 net), though it's a SNKRS draw with very low odds. The Xbox Series X25 by Amazon or Best Buy invite ($899.99 → ~$1,350, about $176 net but only a 17% return, just under our cop line) and any leftover Nike Caitlin 1 \"Christmas\" from Dec 18 ($160 → ~$330, about $103 net) are worth trying too, but Caitlin prices are falling. The Corteiz Shox and Kobe 6 \"Coals\" releasing today are small losses after fees, and no new art, LEGO or watch drops cleared the bar.",
+  "lastRun": "2026-12-26T11:20:32Z",
+  "summary": "Best live flip today: the Air Jordan 4 \"BIN 23\" at 10am ET ($355 → ~$560, about $94 net), though it's a SNKRS draw with very low odds. Leftover Nike Caitlin 1 \"Christmas\" pairs from Dec 18 ($160 → ~$330, about $103 net) are still worth a check at Hibbett, and 2026 Topps Chrome Marvel Studios boxes now sell higher than before release ($349.99 → ~$620, about $158 net), but Topps' draw has closed. Next up are Topps Star Wars Masterwork on Dec 30 and L.A.B. Golf's NBA headcovers on Jan 7, both just under our cop line; no new art or watch drops cleared the bar.",
   "drops": [
-    {
-      "brand": "Jordan",
-      "category": "Sneakers",
-      "collab": "",
-      "confidence": "medium",
-      "estResale": 265,
-      "firstSeen": "2026-11-18",
-      "hype": 4,
-      "method": "SNKRS",
-      "name": "Air Jordan 11 \"Space Jam\" (2026)",
-      "notes": "Released Dec 12 at $235 on SNKRS and at major Jordan retailers. Huge holiday run, so it loses a little after fees; no confirmed sell-out found.",
-      "releaseDate": "2026-12-12",
-      "resaleNote": "Ten eBay sales averaged $266 as of Dec 19, per resell.ing, which is a loss after fees.",
-      "retail": 235,
-      "sku": "CT8012-900",
-      "sources": [
-        {
-          "label": "DraftKings Network",
-          "url": "https://dknetwork.draftkings.com/2026/12/11/air-jordan-11-space-jam-2026-release-date-price-where-to-buy/"
-        },
-        {
-          "label": "StockX",
-          "url": "https://stockx.com/air-jordan-11-retro-space-jam-2026"
-        },
-        {
-          "label": "Sole Retriever",
-          "url": "https://www.soleretriever.com/news/articles/air-jordan-11-retro-space-jam-retailer-images-release-date-december-2026"
-        },
-        {
-          "label": "Sneaker News",
-          "url": "https://sneakernews.com/2026/08/20/space-jam-jordan-11/"
-        },
-        {
-          "label": "House of Heat – Jordan release dates",
-          "url": "https://houseofheat.co/jordan-release-dates"
-        },
-        {
-          "label": "Nice Kicks",
-          "url": "https://www.nicekicks.com/shoes/air-jordan-11-space-jam-ct8012-900/"
-        },
-        {
-          "label": "WWD: December 2026 Air Jordan calendar",
-          "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-release-date-calendar-december-2026-1239460421/"
-        },
-        {
-          "label": "SoleGRIND",
-          "url": "https://solegrind.com/2026/09/26/air-jordan-11-space-jam-2026-30th-anniversary/"
-        },
-        {
-          "label": "Droplist",
-          "url": "https://www.drop-list.com/sneakers/ct8012-900/"
-        },
-        {
-          "label": "Complex: December 2026 Air Jordan calendar",
-          "url": "https://www.complex.com/sneakers/a/victor-deng/air-jordan-release-dates-december-2026-space-jam-jordan-11"
-        },
-        {
-          "label": "Athlon Sports",
-          "url": "https://athlonsports.com/kicks/air-jordan-11-space-jam-release-date-2026-where-to-buy"
-        },
-        {
-          "label": "StockX – AJ11 Space Jam (2026)",
-          "url": "https://stockx.com/air-jordan-11-retro-space-jam-2026"
-        },
-        {
-          "label": "Sneaker News – releases Dec 6-12",
-          "url": "https://sneakernews.com/2026/12/06/sneaker-releases-december-6-december-12-2026/"
-        },
-        {
-          "label": "DraftKings Network – December 2026 calendar",
-          "url": "https://dknetwork.draftkings.com/2026/11/30/december-2026-sneaker-release-dates/"
-        },
-        {
-          "label": "Can You Kick It – Space Jam price history",
-          "url": "https://www.canyoukicksit.com/blog/jordan-11-space-jam-price/"
-        },
-        {
-          "label": "GOAT release guide",
-          "url": "https://www.goat.com/editorial/air-jordan-11-retro-space-jam-2026-ct8012-900-release-guide"
-        },
-        {
-          "label": "Resell.ing releases",
-          "url": "https://www.resell.ing/releases"
-        }
-      ],
-      "updated": "2026-12-23T13:40:01Z",
-      "where": "Nike SNKRS, DICK'S, Foot Locker",
-      "id": "aj11-space-jam-2026",
-      "buyLinks": [
-        {
-          "label": "Nike SNKRS",
-          "url": "https://www.nike.com/launch"
-        },
-        {
-          "label": "Foot Locker",
-          "url": "https://www.footlocker.com"
-        },
-        {
-          "label": "DICK'S",
-          "url": "https://www.dickssportinggoods.com"
-        }
-      ],
-      "shipping": 15
-    },
     {
       "brand": "Nike",
       "category": "Apparel",
@@ -362,7 +258,7 @@
         }
       ],
       "firstSeen": "2026-11-18",
-      "updated": "2026-12-22T13:29:40Z"
+      "updated": "2026-12-26T11:20:32Z"
     },
     {
       "id": "lego-city-tower",
@@ -622,15 +518,15 @@
       "confidence": "low",
       "hype": 4,
       "method": "Raffle",
-      "where": "Nike SNKRS plus raffles at select Tier-0 retailers (Solebox, BSTN, END. reported)",
+      "where": "Nike SNKRS draw, plus select retailers including Feature",
       "buyLinks": [
         {
           "label": "Nike SNKRS",
           "url": "https://www.nike.com/launch"
         }
       ],
-      "notes": "Dec 26 at 10am ET for $355; about 2,300 pairs reported. It's a SNKRS draw, plus a few tracked retailers (two first come, first served). Quick flip if you win, but odds are very low.",
-      "resaleNote": "Lowest GOAT ask was $668 on Dec 24 and StockX showed a $650 last sale, but those are pre-release prices, so $560 allows for a post-launch slide.",
+      "notes": "Today, Dec 26 at 10am ET for $355; about 2,300 pairs reported. It's a SNKRS draw, plus four tracked retailers including Feature (three first come, first served). Quick flip if you win, but odds are very low.",
+      "resaleNote": "Lowest GOAT ask was $661 on Dec 25, per Just Drops; StockX's pre-release sales are scattered, so $560 allows for a post-launch slide.",
       "sources": [
         {
           "label": "GOAT listing",
@@ -722,7 +618,7 @@
         }
       ],
       "firstSeen": "2026-11-22",
-      "updated": "2026-12-25T08:17:26Z"
+      "updated": "2026-12-26T11:20:32Z"
     },
     {
       "id": "fty-aj3-2026",
@@ -796,7 +692,7 @@
           "url": "https://www.bestbuy.com"
         }
       ],
-      "notes": "Best Buy opened invites Dec 10 and Amazon's invite request returned Dec 14 at $899.99; as of Dec 17 The Shortcut still listed both as invite-only. Only 25,000 units exist. Requesting doesn't guarantee one, so it's a quick flip only if you're picked.",
+      "notes": "Best Buy and Amazon both sell it by invite at $899.99, and a stock tracker logged Best Buy units on Dec 20. Only 25,000 units reported, and requesting doesn't guarantee one, so it's a quick flip only if you're picked.",
       "resaleNote": "StockX showed a $1,470 last sale and a $1,387 three-month average, and Resell Calendar put eBay sales at $1,500-$1,800; prices are cooling, so $1,350 is used.",
       "sources": [
         {
@@ -862,10 +758,14 @@
         {
           "label": "PriceCharting",
           "url": "https://www.pricecharting.com/game/xbox-series-x/xbox-series-x25-limited-edition-console"
+        },
+        {
+          "label": "NowInStock history",
+          "url": "https://www.nowinstock.net/videogaming/consoles/microsoftxboxseriesx/full_history/"
         }
       ],
       "firstSeen": "2026-11-24",
-      "updated": "2026-12-25T08:17:26Z"
+      "updated": "2026-12-26T11:20:32Z"
     },
     {
       "id": "aj4-pink-thunder",
@@ -922,114 +822,6 @@
       ],
       "firstSeen": "2026-11-24",
       "updated": "2026-12-18T14:08:58Z"
-    },
-    {
-      "id": "aj8-knicks-2026",
-      "name": "Air Jordan 8 Retro \"Knicks\"",
-      "brand": "Jordan",
-      "collab": "",
-      "sku": "IX8479-010",
-      "category": "Sneakers",
-      "releaseDate": "2026-12-24",
-      "retail": 215,
-      "estResale": 210,
-      "shipping": 15,
-      "confidence": "medium",
-      "hype": 3,
-      "method": "SNKRS",
-      "where": "Nike SNKRS and select Jordan retailers",
-      "buyLinks": [
-        {
-          "label": "Nike SNKRS",
-          "url": "https://www.nike.com/launch"
-        },
-        {
-          "label": "Foot Locker",
-          "url": "https://www.footlocker.com"
-        }
-      ],
-      "notes": "Released Dec 24 at $215 and still in stock at 26 of 29 tracked retailers that night. Easy to buy and a loss after fees, so skip it as a flip.",
-      "resaleNote": "Lowest ask was $229 on Flight Club on Dec 24 with stores still full, so it's trimmed to $210.",
-      "sources": [
-        {
-          "label": "Sneaker News",
-          "url": "https://sneakernews.com/2026/10/21/air-jordan-8-knicks-ix8479-010-release-date/"
-        },
-        {
-          "label": "Sole Retriever",
-          "url": "https://www.soleretriever.com/news/articles/air-jordan-8-retro-knicks-official-images"
-        },
-        {
-          "label": "WWD Footwear News",
-          "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-release-date-calendar-december-2026-1239460421/"
-        },
-        {
-          "label": "Nice Kicks",
-          "url": "https://www.nicekicks.com/air-jordan-release-dates/"
-        },
-        {
-          "label": "Droplist",
-          "url": "https://www.drop-list.com/sneakers/"
-        },
-        {
-          "label": "Respect My Region – week calendar",
-          "url": "https://respectmyregion.com/fit-check-sneaker-week-december-14-19/"
-        },
-        {
-          "label": "Hypebeast",
-          "url": "https://hypebeast.com/2026/12/air-jordan-8-retro-knicks-ix8479-010-release-info"
-        },
-        {
-          "label": "Sneaker Files",
-          "url": "https://www.sneakerfiles.com/air-jordan-8-knicks-2026"
-        },
-        {
-          "label": "Just Drops",
-          "url": "https://justdrops.com/release/nike/air-jordan-8-retro-knicks/IX8479-010"
-        }
-      ],
-      "firstSeen": "2026-11-25",
-      "updated": "2026-12-25T08:17:26Z"
-    },
-    {
-      "id": "jaide-aj1-low-og",
-      "name": "JAIDE x Air Jordan 1 Low OG SP (Women's)",
-      "brand": "Jordan",
-      "collab": "JAIDE",
-      "sku": "JA5925-100",
-      "category": "Sneakers",
-      "releaseDate": "2026-12-11",
-      "retail": 150,
-      "estResale": 200,
-      "shipping": 15,
-      "confidence": "low",
-      "hype": 3,
-      "method": "SNKRS",
-      "where": "Nike SNKRS and select Jordan retailers",
-      "buyLinks": [
-        {
-          "label": "Nike SNKRS",
-          "url": "https://www.nike.com/launch"
-        }
-      ],
-      "notes": "Women's collab in White/Black-Fiberglass, listed for Dec 11 by several outlets (House of Heat still says TBA). Small collab run, but the margin after fees is thin.",
-      "resaleNote": "Rough estimate from how recent women's AJ1 Low collabs have traded; no pre-release data found.",
-      "sources": [
-        {
-          "label": "Sneaker News",
-          "url": "https://sneakernews.com/2026/08/04/jaide-air-jordan-1-retro-low-og-sp-ja5925-100/"
-        },
-        {
-          "label": "Sneaker Files",
-          "url": "https://www.sneakerfiles.com/jaide-air-jordan-1-low-og/"
-        },
-        {
-          "label": "Sneaker Bar Detroit",
-          "url": "https://sneakerbardetroit.com/jaide-air-jordan-1-low-og/"
-        }
-      ],
-      "firstSeen": "2026-11-25",
-      "updated": "2026-12-08T13:00:00Z"
     },
     {
       "id": "corteiz-shox-r419-game-royal",
@@ -1356,54 +1148,6 @@
       "updated": "2026-12-18T14:08:58Z"
     },
     {
-      "id": "kobe3-low-protro-brunson-arancia",
-      "name": "Nike Kobe 3 Low Protro \"Arancia\" (Jalen Brunson PE)",
-      "brand": "Nike",
-      "collab": "Jalen Brunson",
-      "sku": "JA7845-800",
-      "category": "Sneakers",
-      "releaseDate": "2026-12-11",
-      "retail": 200,
-      "estResale": 215,
-      "shipping": 15,
-      "confidence": "low",
-      "hype": 3,
-      "method": "SNKRS",
-      "where": "Nike SNKRS and select retailers (Foot Locker did an NYC-only early drop Oct 20)",
-      "buyLinks": [
-        {
-          "label": "Nike SNKRS",
-          "url": "https://www.nike.com/launch"
-        },
-        {
-          "label": "Foot Locker",
-          "url": "https://www.footlocker.com"
-        }
-      ],
-      "notes": "Wide SNKRS release Dec 11 at 10am ET; most outlets say $200, a few say $190. Already sold in NYC in October, so supply is wider than a typical PE. Likely a pass.",
-      "resaleNote": "Reports say some sizes already trade near retail on StockX/GOAT after the October NYC drop; $215 assumes a small bump at best.",
-      "sources": [
-        {
-          "label": "Sneaker News",
-          "url": "https://sneakernews.com/2026/01/20/jalen-brunson-nike-kobe-3-low-protro/"
-        },
-        {
-          "label": "Sole Retriever – Foot Locker early release",
-          "url": "https://www.soleretriever.com/news/articles/foot-locker-jalen-brunson-nike-kobe-3-low-protro-arancia-pe-early-release"
-        },
-        {
-          "label": "Yahoo Shopping",
-          "url": "https://shopping.yahoo.com/style/shoes/articles/nike-kobe-3-low-protro-080101955.html"
-        },
-        {
-          "label": "Sneaker News – releases Dec 6-12",
-          "url": "https://sneakernews.com/2026/12/06/sneaker-releases-december-6-december-12-2026/"
-        }
-      ],
-      "firstSeen": "2026-12-07",
-      "updated": "2026-12-08T13:00:00Z"
-    },
-    {
       "id": "travis-cpfm-air-flea-1",
       "name": "Travis Scott x CPFM x Nike Air Flea 1",
       "brand": "Nike",
@@ -1473,7 +1217,7 @@
         }
       ],
       "notes": "Feb 6, 2027 release with prereleases from Jan 23; Pokémon Center preorders aren't open yet. A PC exclusive ETB at MSRP is the only version worth buying to flip.",
-      "resaleNote": "UnboxTCG tracks this Pokémon Center box at $256 in presale, but the last four regular-set versions now sit at $109-$148, so $120 is used.",
+      "resaleNote": "Only a few TCGplayer presale listings exist, from about $195 up, but the previous set's version fell from about $370 to $142 after launch, so $120 is used.",
       "sources": [
         {
           "label": "PokeInsider release calendar",
@@ -1498,10 +1242,18 @@
         {
           "label": "UnboxTCG",
           "url": "https://unboxtcg.com/pages/pokemon-elite-trainer-boxes"
+        },
+        {
+          "label": "NerdSnack price guide",
+          "url": "https://nerdsnack.com/pokemon-flowing-fists-release-date/"
+        },
+        {
+          "label": "TCGplayer",
+          "url": "https://www.tcgplayer.com/product/735049"
         }
       ],
       "firstSeen": "2026-12-07",
-      "updated": "2026-12-25T08:17:26Z"
+      "updated": "2026-12-26T11:20:32Z"
     },
     {
       "id": "lego-10307-eiffel-tower",
@@ -1636,7 +1388,7 @@
       "category": "Sneakers",
       "releaseDate": "2026-12-16",
       "retail": 140,
-      "estResale": 230,
+      "estResale": 245,
       "shipping": 15,
       "confidence": "low",
       "hype": 4,
@@ -1653,7 +1405,7 @@
         }
       ],
       "notes": "Released Dec 16 at $140 on SNKRS and at about 14 retailers. Resale has slid since launch, so only buy leftover pairs at retail and sell right away.",
-      "resaleNote": "After release, GOAT's lowest ask was $249 (Dec 22) and StockX showed a $248 last sale with asks from $172, so the estimate is cut from $260 to $230.",
+      "resaleNote": "Ten recent eBay sales averaged $281 as of Dec 23, per resell.ing, but GOAT's lowest ask was $249 on Dec 22, so $245 is used.",
       "sources": [
         {
           "label": "Just Drops",
@@ -1682,10 +1434,14 @@
         {
           "label": "News USA Today – Dec 16 drop",
           "url": "https://news-usa.today/concrete-boys-x-nike-air-force-1-mid-forever-i-love-atlanta-drops-dec-16-for-140/"
+        },
+        {
+          "label": "resell.ing releases",
+          "url": "https://www.resell.ing/releases"
         }
       ],
       "firstSeen": "2026-12-11",
-      "updated": "2026-12-22T13:29:40Z"
+      "updated": "2026-12-26T11:20:32Z"
     },
     {
       "collab": "fragment design",
@@ -2233,90 +1989,6 @@
       "updated": "2026-12-14T13:30:43Z"
     },
     {
-      "id": "ald-nb-993-horween-2026",
-      "name": "993 Made in USA \"Horween Leather\" Pack",
-      "brand": "New Balance",
-      "collab": "Aimé Leon Dore",
-      "sku": "U993359 / U9938EE",
-      "category": "Sneakers",
-      "releaseDate": "2026-12-15",
-      "retail": 399.99,
-      "estResale": 430,
-      "shipping": 15,
-      "confidence": "low",
-      "hype": 3,
-      "method": "FCFS",
-      "where": "New Balance online; Aimé Leon Dore had early access Dec 4",
-      "buyLinks": [
-        {
-          "label": "New Balance",
-          "url": "https://www.newbalance.com"
-        },
-        {
-          "label": "Aimé Leon Dore",
-          "url": "https://www.aimeleondore.com/products/ald-new-balance-993-3"
-        }
-      ],
-      "notes": "Black and brown pairs go wide Dec 15 at 10am ET for $400 each. The high retail leaves no room after fees, so skip it as a flip.",
-      "resaleNote": "No Horween sales found; older Aimé Leon Dore 993 listings top out around $490, so a small bump over retail is assumed.",
-      "sources": [
-        {
-          "label": "Footwear Magazine",
-          "url": "https://footwearmagazine.com/aime-leon-dore-new-balance-993-horween-december-15-2026/"
-        },
-        {
-          "label": "Sneaker Bar Detroit",
-          "url": "https://sneakerbardetroit.com/aime-leon-dore-new-balance-993-horween-leather-pack/"
-        },
-        {
-          "label": "Sole Retriever",
-          "url": "https://www.soleretriever.com/news/articles/aime-leon-dore-new-balance-993-made-in-usa-horween-leather-pack-release-date-december-2026"
-        }
-      ],
-      "firstSeen": "2026-12-14",
-      "updated": "2026-12-15T14:06:45Z"
-    },
-    {
-      "id": "kyle-wilson-sb-am95",
-      "name": "Nike SB Air Max 95 \"Kyle Wilson\"",
-      "brand": "Nike SB",
-      "collab": "Kyle Wilson",
-      "sku": "HF7545-003",
-      "category": "Sneakers",
-      "releaseDate": "2026-12-19",
-      "retail": 190,
-      "estResale": 200,
-      "shipping": 15,
-      "confidence": "low",
-      "hype": 3,
-      "method": "SNKRS",
-      "where": "Select skate shops Dec 15, then SNKRS Dec 19",
-      "buyLinks": [
-        {
-          "label": "Nike SNKRS",
-          "url": "https://www.nike.com/launch/t/kyle-wilson-x-nike-sb-air-max-95-blackstadium-greenlight-lemon-twistvarsity-maize-na"
-        }
-      ],
-      "notes": "Skate shops got it Dec 15; the wider SNKRS drop is Dec 19. Comparable SB AM95s have sat near or below retail, so this is likely a pass.",
-      "resaleNote": "Lowered: comparable SB Air Max 95s on StockX sell near or below retail (Cactus Flower last $96, Koston range $95-$330); no StockX listing for this pair yet.",
-      "sources": [
-        {
-          "label": "Sneaker Bar Detroit",
-          "url": "https://sneakerbardetroit.com/kyle-wilson-nike-sb-air-max-95-black-varsity-maize-hf7545-003/"
-        },
-        {
-          "label": "Sneaker News",
-          "url": "https://sneakernews.com/2026/10/19/kyle-wilson-nike-sb-air-max-95-hf7545-003/"
-        },
-        {
-          "label": "StockX – SB AM95 Koston (comp)",
-          "url": "https://stockx.com/nike-air-max-95-sb-eric-koston-obsidian-speed-yellow"
-        }
-      ],
-      "firstSeen": "2026-12-15",
-      "updated": "2026-12-18T14:08:58Z"
-    },
-    {
       "id": "lil-uzi-vert-vans-old-skool-36-pink-cosmos",
       "name": "Vans LX Old Skool 36 & Authentic 44 \"Pink Cosmos\"",
       "brand": "Vans",
@@ -2563,21 +2235,21 @@
       "sku": "",
       "category": "Trading cards",
       "releaseDate": "2026-12-23",
-      "retail": 339.99,
-      "estResale": 530,
+      "retail": 349.99,
+      "estResale": 620,
       "shipping": 10,
       "confidence": "low",
       "hype": 4,
       "method": "FCFS",
-      "where": "Topps.com (preorders reported sold out); hobby shops",
+      "where": "Topps.com (release-day draw closed Dec 23); hobby shops",
       "buyLinks": [
         {
           "label": "Topps",
           "url": "https://www.topps.com"
         }
       ],
-      "notes": "Released Dec 23. Topps.com presales at $339.99 were reported sold out and hobby shops now ask $550-$700, so it only works if you find one near list price. Quick flip.",
-      "resaleNote": "Ten eBay presales averaged $578 as of Dec 17, per resell.ing, and Hobby Monitor showed $580 in listings on Dec 21; $530 allows for a dip now that boxes have shipped.",
+      "notes": "Released Dec 23 at $349.99 through a Topps draw that has closed. It only works if you won the draw or find a box near list price; sell quickly.",
+      "resaleNote": "Fourteen US eBay sales on Dec 24-25 ran $607-$800 delivered, with a middle price of $689, per resell.ing; $620 allows for a dip as more boxes ship.",
       "sources": [
         {
           "label": "resell.ing price guide",
@@ -2597,7 +2269,7 @@
         }
       ],
       "firstSeen": "2026-12-22",
-      "updated": "2026-12-25T08:17:26Z"
+      "updated": "2026-12-26T11:20:32Z"
     },
     {
       "id": "nike-caitlin-1-christmas",
@@ -2624,8 +2296,8 @@
           "url": "https://www.hibbett.com"
         }
       ],
-      "notes": "Released Dec 18 at $160 and sold out on SNKRS the same morning. Just Drops still listed it as available on Dec 24 and tracks three retailers, so check Hibbett for your size. Holiday demand is about to fade, so sell immediately.",
-      "resaleNote": "Lowest ask fell to $422 on Flight Club by Dec 24 (from $449 a day earlier) and StockX showed one sale at $235, so this is cut from $400 to $330.",
+      "notes": "Released Dec 18 at $160 and sold out on SNKRS the same morning. Just Drops tracked it at two retailers on Dec 25, so check Hibbett for your size. Holiday demand is about to fade, so sell immediately.",
+      "resaleNote": "Flight Club's lowest ask was $422 on Dec 25, while StockX's single logged sale was $235; launch-day eBay sales near $495 are already old, so $330 is used.",
       "sources": [
         {
           "label": "resell.ing price guide",
@@ -2637,7 +2309,7 @@
         }
       ],
       "firstSeen": "2026-12-22",
-      "updated": "2026-12-25T08:17:26Z"
+      "updated": "2026-12-26T11:20:32Z"
     },
     {
       "id": "panini-gta6-hobby-box",
@@ -2648,7 +2320,7 @@
       "category": "Trading cards",
       "releaseDate": "2026-12-18",
       "retail": 100,
-      "estResale": 185,
+      "estResale": 170,
       "shipping": 8,
       "confidence": "low",
       "hype": 4,
@@ -2661,7 +2333,7 @@
         }
       ],
       "notes": "Released Dec 18 at $100 and sold out at Panini. Only a flip if Panini restocks at $100; GameStop's $299.99 and other shop prices are above resale. Prices are falling, so sell fast.",
-      "resaleNote": "resell.ing counted eBay sales of $179-$280 from Dec 19-21, mostly around $200 and down from $250 at launch; set at $185.",
+      "resaleNote": "Ten recent eBay sales averaged $180 as of Dec 25, per resell.ing, down from about $250 at launch; set at $170 because prices are still falling.",
       "sources": [
         {
           "label": "resell.ing price guide",
@@ -2670,10 +2342,18 @@
         {
           "label": "GTA VI Insider",
           "url": "https://gtaviinsider.com/panini-gta-6-trading-cards/"
+        },
+        {
+          "label": "resell.ing releases",
+          "url": "https://www.resell.ing/releases"
+        },
+        {
+          "label": "Resell Calendar",
+          "url": "https://resellcalendar.com/news/news/panini-gta-6-trading-cards-sell-out-reseller/"
         }
       ],
       "firstSeen": "2026-12-22",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-26T11:20:32Z"
     },
     {
       "id": "one-piece-eb06-east-blue-box",
@@ -2972,7 +2652,7 @@
           "url": "https://www.finishline.com"
         }
       ],
-      "notes": "Expected Jan 5 at 10am ET for $140 at about eight retailers; Nike hasn't confirmed the date. Regular Caitlin 1 colors have been selling out quickly, so it could be a small quick flip.",
+      "notes": "Date is disputed: Just Drops and Sneaker Files say Jan 5 at $140, while Sneaker News and Hypebeast now point to Jan 28, and Nike hasn't confirmed either. Could be a small quick flip.",
       "resaleNote": "The lowest GOAT ask was $528 on Dec 23, but that is pre-release; the similar \"Sea of Red\" pair fell to a $210 ask two days after launch, so $210 is used.",
       "sources": [
         {
@@ -2990,10 +2670,18 @@
         {
           "label": "Just Drops",
           "url": "https://justdrops.com/release/nike/nike-caitlin-1-triple-black/IH7423-001"
+        },
+        {
+          "label": "Sneaker News",
+          "url": "https://sneakernews.com/2026/12/24/nike-caitlin-1-triple-black-ih7423-001/"
+        },
+        {
+          "label": "Hypebeast",
+          "url": "https://hypebeast.com/2026/9/nike-caitlin-1-3x-black-ih7423-001-first-look-release-info"
         }
       ],
       "firstSeen": "2026-12-23",
-      "updated": "2026-12-25T08:17:26Z"
+      "updated": "2026-12-26T11:20:32Z"
     },
     {
       "id": "kobe6-vapor-edge-cleats-coals",
@@ -3169,7 +2857,7 @@
         }
       ],
       "firstSeen": "2026-12-23",
-      "updated": "2026-12-25T08:17:26Z"
+      "updated": "2026-12-26T11:20:32Z"
     },
     {
       "id": "topps-finest-football-2026-hobby",
@@ -3205,7 +2893,7 @@
         }
       ],
       "firstSeen": "2026-12-23",
-      "updated": "2026-12-23T13:40:01Z"
+      "updated": "2026-12-26T11:20:32Z"
     },
     {
       "id": "metroid-ravenous-special-edition",
@@ -3216,7 +2904,7 @@
       "category": "Collectibles",
       "releaseDate": "2027-01-28",
       "retail": 119.99,
-      "estResale": 215,
+      "estResale": 200,
       "shipping": 12,
       "confidence": "low",
       "hype": 3,
@@ -3229,7 +2917,7 @@
         }
       ],
       "notes": "Game, SteelBook and Samus amiibo, out Jan 28, 2027. Preorders are reported sold out and past restocks went quickly, so set alerts and only buy at $119.99. Sell at launch, before more stock arrives.",
-      "resaleNote": "Reported eBay sales range from $230 to $325, though those reports date from the fall; $215 allows for a drop once copies ship and restocks land.",
+      "resaleNote": "eBay presales ran $170-$300 from Nov 14 to 21, down from an average of $272 in October, per resell.ing; $200 allows for the usual launch slide.",
       "sources": [
         {
           "label": "Resell.ing breakdown",
@@ -3245,7 +2933,7 @@
         }
       ],
       "firstSeen": "2026-12-23",
-      "updated": "2026-12-25T08:17:26Z"
+      "updated": "2026-12-26T11:20:32Z"
     },
     {
       "id": "kith-lotr-middle-earth-quarter-zip",
@@ -3401,6 +3089,286 @@
       ],
       "firstSeen": "2026-12-25",
       "updated": "2026-12-25T08:17:26Z"
+    },
+    {
+      "collab": "Star Wars",
+      "sku": "",
+      "firstSeen": "2026-12-26",
+      "updated": "2026-12-26T11:20:32Z",
+      "id": "topps-star-wars-masterwork-2026-hobby",
+      "name": "2026 Topps Star Wars Masterwork Hobby Box",
+      "brand": "Topps",
+      "category": "Trading cards",
+      "releaseDate": "2026-12-30",
+      "retail": 499.99,
+      "estResale": 710,
+      "shipping": 10,
+      "confidence": "low",
+      "hype": 4,
+      "method": "Raffle",
+      "where": "Topps EQL draw; hobby shops charge well above list",
+      "buyLinks": [
+        {
+          "label": "Topps launches",
+          "url": "https://launches.topps.com"
+        }
+      ],
+      "notes": "Releases Dec 30. The Dec 2 preorder draw has closed; one guide says release day also runs through EQL, so check Topps for a second draw. Don't pay shop prices near $860.",
+      "resaleNote": "Ten eBay presales averaged $773 as of Dec 25 and last year's box mostly sells around $750, per resell.ing; $710 allows for a release-week dip.",
+      "sources": [
+        {
+          "label": "resell.ing price guide",
+          "url": "https://www.resell.ing/blog/2026-topps-star-wars-masterwork-hobby-box-price"
+        },
+        {
+          "label": "resell.ing releases",
+          "url": "https://www.resell.ing/releases"
+        },
+        {
+          "label": "Filthbomb Breaks guide",
+          "url": "https://filthbombbreaks.com/guides/2026-topps-star-wars-masterwork"
+        },
+        {
+          "label": "Steel City Collectibles",
+          "url": "https://www.steelcitycollectibles.com/i/2026-topps-star-wars-masterwork-hobby-box"
+        }
+      ]
+    },
+    {
+      "collab": "World Baseball Classic",
+      "sku": "",
+      "firstSeen": "2026-12-26",
+      "updated": "2026-12-26T11:20:32Z",
+      "id": "topps-museum-wbc-2026-hobby",
+      "name": "2026 Topps Museum Collection World Baseball Classic Hobby Box",
+      "brand": "Topps",
+      "category": "Trading cards",
+      "releaseDate": "2027-01-06",
+      "retail": 439.99,
+      "estResale": 580,
+      "shipping": 10,
+      "confidence": "low",
+      "hype": 3,
+      "method": "Raffle",
+      "where": "Topps EQL draw; hobby shops",
+      "buyLinks": [
+        {
+          "label": "Topps launches",
+          "url": "https://launches.topps.com"
+        }
+      ],
+      "notes": "Topps says it's available Jan 6 on EQL after a Dec 7 preorder draw that has closed. A lot of money tied up for a small margin; quick flip only.",
+      "resaleNote": "Nine eBay presales averaged $627 as of Dec 20, but the regular Museum box sells around $545, per resell.ing, so $580 is used.",
+      "sources": [
+        {
+          "label": "resell.ing price guide",
+          "url": "https://www.resell.ing/blog/2026-topps-museum-collection-world-baseball-classic-price"
+        },
+        {
+          "label": "resell.ing releases",
+          "url": "https://www.resell.ing/releases"
+        }
+      ]
+    },
+    {
+      "collab": "MLS",
+      "sku": "",
+      "firstSeen": "2026-12-26",
+      "updated": "2026-12-26T11:20:32Z",
+      "id": "topps-mls-black-white-2026-hobby",
+      "name": "2026 Topps MLS Black and White Soccer Hobby Box",
+      "brand": "Topps",
+      "category": "Trading cards",
+      "releaseDate": "2027-01-27",
+      "retail": 149.99,
+      "estResale": 270,
+      "shipping": 10,
+      "confidence": "low",
+      "hype": 4,
+      "method": "Raffle",
+      "where": "Topps EQL draw (preorder round closed Nov 30)",
+      "buyLinks": [
+        {
+          "label": "Topps launches",
+          "url": "https://launches.topps.com"
+        }
+      ],
+      "notes": "Moved from Dec 28 to Jan 27, 2027. The preorder draw is closed, so it only works if you already won or Topps runs another draw at $149.99. Quick flip.",
+      "resaleNote": "Ten eBay presales averaged $326 as of Dec 25, per resell.ing; cut to $270 because presale prices usually fall once boxes ship.",
+      "sources": [
+        {
+          "label": "resell.ing price guide",
+          "url": "https://www.resell.ing/blog/2026-topps-mls-black-and-white-soccer-hobby-box-price"
+        },
+        {
+          "label": "resell.ing releases",
+          "url": "https://www.resell.ing/releases"
+        },
+        {
+          "label": "CartTactic",
+          "url": "https://carttactic.com/2026-topps-mls-black-and-white-soccer-hobby-box-raffle-at-149-99-20261130/"
+        }
+      ]
+    },
+    {
+      "collab": "",
+      "sku": "",
+      "firstSeen": "2026-12-26",
+      "updated": "2026-12-26T11:20:32Z",
+      "id": "topps-t205-2026-master-box",
+      "name": "2026 Topps T205 Baseball Master Box",
+      "brand": "Topps",
+      "category": "Trading cards",
+      "releaseDate": "2027-01-27",
+      "retail": 219.99,
+      "estResale": 320,
+      "shipping": 10,
+      "confidence": "low",
+      "hype": 3,
+      "method": "Raffle",
+      "where": "Topps EQL draw (closed Dec 7); $64.99 mini boxes sold out on Topps.com",
+      "buyLinks": [
+        {
+          "label": "Topps launches",
+          "url": "https://launches.topps.com"
+        },
+        {
+          "label": "Topps",
+          "url": "https://www.topps.com"
+        }
+      ],
+      "notes": "Moved from Jan 7 to Jan 27, 2027. The master box draw is closed, so watch for a release-day sale or a restock. Quick flip with a modest margin.",
+      "resaleNote": "Ten eBay presales averaged $375 as of Dec 20, per resell.ing; trimmed to $320 for the usual drop once boxes ship.",
+      "sources": [
+        {
+          "label": "resell.ing price guide",
+          "url": "https://www.resell.ing/blog/2026-topps-t205-baseball-master-box-price"
+        },
+        {
+          "label": "resell.ing releases",
+          "url": "https://www.resell.ing/releases"
+        }
+      ]
+    },
+    {
+      "collab": "NBA",
+      "sku": "",
+      "firstSeen": "2026-12-26",
+      "updated": "2026-12-26T11:20:32Z",
+      "id": "lab-golf-nba-headcover",
+      "name": "L.A.B. Golf x NBA Putter Headcover (Lakers, Knicks, Warriors and more)",
+      "brand": "L.A.B. Golf",
+      "category": "Collectibles",
+      "releaseDate": "2027-01-07",
+      "retail": 100,
+      "estResale": 170,
+      "shipping": 10,
+      "confidence": "low",
+      "hype": 3,
+      "method": "FCFS",
+      "where": "labgolf.com only for headcovers",
+      "buyLinks": [
+        {
+          "label": "L.A.B. Golf NBA",
+          "url": "https://labgolf.com/nba"
+        }
+      ],
+      "notes": "Goes live Jan 7 in eight team versions; the run size isn't announced. Stick to the $100 headcovers for popular teams and skip the $1,500 putters, which are generally final sale. Quick flip.",
+      "resaleNote": "No sales yet; L.A.B.'s $100 Uncrustables headcovers resold for as much as $250 after July's drop, per Resell Calendar, so $170 is a cautious guess.",
+      "sources": [
+        {
+          "label": "Resell Calendar",
+          "url": "https://resellcalendar.com/news/news/lab-golf-nba-putter-headcover-collab-reseller/"
+        },
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/golf/articles/l-b-golf-nba-announce-214059797.html"
+        }
+      ]
+    },
+    {
+      "collab": "Oakley",
+      "sku": "",
+      "firstSeen": "2026-12-26",
+      "updated": "2026-12-26T11:20:32Z",
+      "id": "palace-oakley-scar-sunglasses-2026",
+      "name": "Palace x Oakley Scar Sunglasses",
+      "brand": "Palace",
+      "category": "Accessories",
+      "releaseDate": "2026-12-26",
+      "retail": 198,
+      "estResale": 265,
+      "shipping": 10,
+      "confidence": "low",
+      "hype": 4,
+      "method": "FCFS",
+      "where": "Palace web shop and stores; US drop today at 11am ET",
+      "buyLinks": [
+        {
+          "label": "Palace",
+          "url": "https://www.palaceskateboards.com"
+        }
+      ],
+      "notes": "Sold out on Palace's UK web shop within seven minutes today at £168; the US drop is at 11am ET. The US price wasn't confirmed, so $198 is an estimate from the €198 EU price.",
+      "resaleNote": "Rough guess with no sales data for this pair; older Palace x Oakley sunglasses are listed much higher on StockX, but those are asking prices.",
+      "sources": [
+        {
+          "label": "MNEEMO UK prices and sellouts",
+          "url": "https://www.mneemo.com/blog/palace-oakley-collection-boxing-day/"
+        },
+        {
+          "label": "PalaceCommunity",
+          "url": "https://www.palacecmty.com/"
+        },
+        {
+          "label": "Just Fresh Kicks",
+          "url": "https://justfreshkicks.com/palace-oakley-snowboarding-collection/"
+        },
+        {
+          "label": "StockX Palace sunglasses",
+          "url": "https://stockx.com/brands/palace?category=sunglasses"
+        }
+      ]
+    },
+    {
+      "collab": "",
+      "sku": "",
+      "firstSeen": "2026-12-26",
+      "updated": "2026-12-26T11:20:32Z",
+      "id": "metro-2039-collectors-edition",
+      "name": "Metro 2039 Collector's Edition (wearable Spartan helmet)",
+      "brand": "Deep Silver",
+      "category": "Collectibles",
+      "releaseDate": "2027-02-04",
+      "retail": 299.99,
+      "estResale": 430,
+      "shipping": 20,
+      "confidence": "low",
+      "hype": 4,
+      "method": "FCFS",
+      "where": "Amazon and GameStop reported; GameStop showed it unavailable in the fall",
+      "buyLinks": [
+        {
+          "label": "GameStop",
+          "url": "https://www.gamestop.com"
+        },
+        {
+          "label": "Amazon",
+          "url": "https://www.amazon.com"
+        }
+      ],
+      "notes": "Out Feb 4, 2027. Stock is hard to find and wasn't rechecked today, so treat it as a restock watch and only buy at $299.99. Sell around launch; the helmet makes it bulky to ship.",
+      "resaleNote": "Five PS5 eBay presales in November ran $434-$650, down from $494-$770 in October, per resell.ing, so the low end is used.",
+      "sources": [
+        {
+          "label": "resell.ing price guide",
+          "url": "https://www.resell.ing/blog/metro-2039-collectors-edition-resale"
+        },
+        {
+          "label": "resell.ing releases",
+          "url": "https://www.resell.ing/releases"
+        }
+      ]
     }
   ]
 }
